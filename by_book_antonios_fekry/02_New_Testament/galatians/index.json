@@ -1,0 +1,33 @@
+{
+  "book_id": 52,
+  "book_title": "تفسير الرسالة إلى غلاطية",
+  "testament": "New Testament",
+  "chapters_count": 6,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "التحية"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "اللقاء الثاني مع القديس بطرس"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "خبرة الغلاطيين بالإنجيل"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "التمتع بنوال التبني"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "خطورة الحرفية على الحرية المسيحية"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "اللطف والتواضع في التعامل مع الضعفاء"
+    }
+  ]
+}

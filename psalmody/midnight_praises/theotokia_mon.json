@@ -1,0 +1,148 @@
+{
+  "id": "cr_theotokia_mon",
+  "category": "daily_theotokia",
+  "titleAr": "ثيؤطوكية وإبصالية يوم الإثنين (نغمة آدام)",
+  "titleCop": "Ϯⲑⲉⲟ̀ⲧⲟⲕⲓⲁ",
+  "titleEn": "Theotokia & Psali - Monday",
+  "dayOfWeek": 1,
+  "tune": "آدام",
+  "sections": [
+    {
+      "order": 1,
+      "sectionKey": "the_monday_theotokia_1",
+      "title": "ثاؤطوكية يوم الاثنين (1)",
+      "titleEn": "The Monday Theotokia (1)",
+      "items": [
+        671,
+        672
+      ]
+    },
+    {
+      "order": 2,
+      "sectionKey": "the_monday_theotokia_2",
+      "title": "ثاؤطوكية يوم الاثنين (2)",
+      "titleEn": "The Monday Theotokia (2)",
+      "items": [
+        673,
+        674,
+        675,
+        672
+      ]
+    },
+    {
+      "order": 3,
+      "sectionKey": "the_monday_theotokia_3",
+      "title": "ثاؤطوكية يوم الاثنين (3)",
+      "titleEn": "The Monday Theotokia (3)",
+      "items": [
+        676,
+        677,
+        672
+      ]
+    },
+    {
+      "order": 4,
+      "sectionKey": "the_monday_theotokia_4",
+      "title": "ثاؤطوكية يوم الاثنين (4)",
+      "titleEn": "The Monday Theotokia (4)",
+      "items": [
+        678,
+        679,
+        680,
+        681,
+        672
+      ]
+    },
+    {
+      "order": 5,
+      "sectionKey": "the_monday_theotokia_5",
+      "title": "ثاؤطوكية يوم الاثنين (5)",
+      "titleEn": "The Monday Theotokia (5)",
+      "items": [
+        682,
+        683,
+        684,
+        672
+      ]
+    },
+    {
+      "order": 6,
+      "sectionKey": "the_monday_theotokia_6",
+      "title": "ثاؤطوكية يوم الاثنين (6)",
+      "titleEn": "The Monday Theotokia (6)",
+      "items": [
+        685,
+        686,
+        687,
+        688,
+        672
+      ]
+    },
+    {
+      "order": 7,
+      "sectionKey": "the_monday_theotokia_7",
+      "title": "ثاؤطوكية يوم الاثنين (7)",
+      "titleEn": "The Monday Theotokia (7)",
+      "items": [
+        689,
+        690,
+        691,
+        692,
+        672
+      ]
+    },
+    {
+      "order": 8,
+      "sectionKey": "the_monday_theotokia_8",
+      "title": "ثاؤطوكية يوم الاثنين (8)",
+      "titleEn": "The Monday Theotokia (8)",
+      "items": [
+        693,
+        694,
+        695,
+        696,
+        697,
+        672
+      ]
+    },
+    {
+      "order": 9,
+      "sectionKey": "the_monday_theotokia_9",
+      "title": "ثاؤطوكية يوم الاثنين (9)",
+      "titleEn": "The Monday Theotokia (9)",
+      "items": [
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        672
+      ]
+    },
+    {
+      "order": 10,
+      "sectionKey": "the_adam_lobsh",
+      "title": "لبش آدام",
+      "titleEn": "The Adam Lobsh",
+      "items": [
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719
+      ]
+    }
+  ]
+}

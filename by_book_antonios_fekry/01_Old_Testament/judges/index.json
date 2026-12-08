@@ -1,0 +1,93 @@
+{
+  "book_id": 4,
+  "book_title": "تفسير سفر القضاة",
+  "testament": "Old Testament",
+  "chapters_count": 21,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "الاستيلاء على بقية كنعان"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "مقدمة في لاهوتيات السفر"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "عثنيئيل بن قناز"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "دبورة النبية وباراق"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "تسبحة دبورة"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "ملاك الرب وجدعون"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "جدعون والمديانيون"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "قتل زبح وصلمناع"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "فتنة أبيمالك"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "انحراف إسرائيل"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "إقامة يفتاح قاضيًا"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "حرب يفتاح مع أفرايم"
+    },
+    {
+      "chapter_id": 13,
+      "topic": "شمشون"
+    },
+    {
+      "chapter_id": 14,
+      "topic": "زواج شمشون بأممية"
+    },
+    {
+      "chapter_id": 15,
+      "topic": "صراع شمشون"
+    },
+    {
+      "chapter_id": 16,
+      "topic": "شمشون ودليلة"
+    },
+    {
+      "chapter_id": 17,
+      "topic": "تمثال ميخا"
+    },
+    {
+      "chapter_id": 18,
+      "topic": "اغتصاب التمثالين"
+    },
+    {
+      "chapter_id": 19,
+      "topic": "اللاوي وسريته"
+    },
+    {
+      "chapter_id": 20,
+      "topic": "حرب ضد سبط بنيامين"
+    },
+    {
+      "chapter_id": 21,
+      "topic": "القضاة 21"
+    }
+  ]
+}

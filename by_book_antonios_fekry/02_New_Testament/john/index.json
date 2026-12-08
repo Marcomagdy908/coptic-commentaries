@@ -1,0 +1,93 @@
+{
+  "book_id": 47,
+  "book_title": "تفسير إنجيل يوحنا",
+  "testament": "New Testament",
+  "chapters_count": 21,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "الكلمة المتجسد"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "العريس مفرح النفوس"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "المعلم واهب الميلاد الجديد"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "لقاء مع السامرية"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "شفاء مريض بيت حسدا"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "المسيح خبز الحياة"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "حديث عن حلول الروح القدس"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "المسيح نور العالم"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "تفتيح عيني المولود أعمى"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "الراعي الصالح"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "إقامة لعازر"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "عشاء في بيت لحم"
+    },
+    {
+      "chapter_id": 13,
+      "topic": "خدمة غسل الأرجل"
+    },
+    {
+      "chapter_id": 14,
+      "topic": "المعزي الآخر"
+    },
+    {
+      "chapter_id": 15,
+      "topic": "حديث وداعي"
+    },
+    {
+      "chapter_id": 16,
+      "topic": "إرسال المعزي"
+    },
+    {
+      "chapter_id": 17,
+      "topic": "الصلاة الوداعية"
+    },
+    {
+      "chapter_id": 18,
+      "topic": "محاكمة يسوع دينيًا ومدنيًا"
+    },
+    {
+      "chapter_id": 19,
+      "topic": "صلب يسوع المسيح"
+    },
+    {
+      "chapter_id": 20,
+      "topic": "القيامة"
+    },
+    {
+      "chapter_id": 21,
+      "topic": ""
+    }
+  ]
+}

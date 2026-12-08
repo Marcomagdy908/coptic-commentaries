@@ -1,0 +1,154 @@
+{
+  "id": "cr_theotokia_sat",
+  "category": "daily_theotokia",
+  "titleAr": "ثيؤطوكية وإبصالية يوم السبت (نغمة واطس)",
+  "titleCop": "Ϯⲑⲉⲟ̀ⲧⲟⲕⲓⲁ",
+  "titleEn": "Theotokia & Psali - Saturday",
+  "dayOfWeek": 6,
+  "tune": "واطس",
+  "sections": [
+    {
+      "order": 1,
+      "sectionKey": "the_saturday_theotokia_1",
+      "title": "ثاؤطوكية يوم السبت (1)",
+      "titleEn": "The Saturday Theotokia (1)",
+      "items": [
+        913,
+        914,
+        915
+      ]
+    },
+    {
+      "order": 2,
+      "sectionKey": "the_saturday_theotokia_2",
+      "title": "ثاؤطوكية يوم السبت (2)",
+      "titleEn": "The Saturday Theotokia (2)",
+      "items": [
+        916,
+        917,
+        915
+      ]
+    },
+    {
+      "order": 3,
+      "sectionKey": "the_saturday_theotokia_3",
+      "title": "ثاؤطوكية يوم السبت (3)",
+      "titleEn": "The Saturday Theotokia (3)",
+      "items": [
+        918,
+        919,
+        915
+      ]
+    },
+    {
+      "order": 4,
+      "sectionKey": "the_saturday_theotokia_4",
+      "title": "ثاؤطوكية يوم السبت (4)",
+      "titleEn": "The Saturday Theotokia (4)",
+      "items": [
+        920,
+        921,
+        915
+      ]
+    },
+    {
+      "order": 5,
+      "sectionKey": "the_saturday_theotokia_5",
+      "title": "ثاؤطوكية يوم السبت (5)",
+      "titleEn": "The Saturday Theotokia (5)",
+      "items": [
+        922,
+        923,
+        915
+      ]
+    },
+    {
+      "order": 6,
+      "sectionKey": "the_saturday_theotokia_6",
+      "title": "ثاؤطوكية يوم السبت (6)",
+      "titleEn": "The Saturday Theotokia (6)",
+      "items": [
+        924,
+        925,
+        926,
+        927,
+        928,
+        915
+      ]
+    },
+    {
+      "order": 7,
+      "sectionKey": "the_saturday_theotokia_7",
+      "title": "ثاؤطوكية يوم السبت (7)",
+      "titleEn": "The Saturday Theotokia (7)",
+      "items": [
+        929,
+        930,
+        915
+      ]
+    },
+    {
+      "order": 8,
+      "sectionKey": "the_saturday_theotokia_8",
+      "title": "ثاؤطوكية يوم السبت (8)",
+      "titleEn": "The Saturday Theotokia (8)",
+      "items": [
+        931,
+        932,
+        933,
+        915
+      ]
+    },
+    {
+      "order": 9,
+      "sectionKey": "the_saturday_theotokia_9",
+      "title": "ثاؤطوكية يوم السبت (9)",
+      "titleEn": "The Saturday Theotokia (9)",
+      "items": [
+        934,
+        935,
+        915
+      ]
+    },
+    {
+      "order": 10,
+      "sectionKey": "the_watos_lobsh_first_shiraat",
+      "title": "لبش واطس",
+      "titleEn": "The Watos Lobsh (First Shiraat)",
+      "items": [
+        936,
+        937,
+        938,
+        939,
+        940,
+        941,
+        942,
+        943,
+        944,
+        945,
+        946,
+        250
+      ]
+    },
+    {
+      "order": 11,
+      "sectionKey": "the_watos_lobsh_second_shiraat",
+      "title": "لبش واطس",
+      "titleEn": "The Watos Lobsh (Second Shiraat)",
+      "items": [
+        947,
+        948,
+        949,
+        950,
+        951,
+        952,
+        953,
+        954,
+        955,
+        912,
+        249,
+        250
+      ]
+    }
+  ]
+}

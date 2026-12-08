@@ -1,0 +1,73 @@
+{
+  "book_id": 49,
+  "book_title": "تفسير الرسالة إلى رومية",
+  "testament": "New Testament",
+  "chapters_count": 16,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "مقدمة الرسالة"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "حاجة اليهودي للخلاص"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "حاجة الكل للخلاص"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "إبراهيم دعي في الغُرْلة"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "بنوّتنا لآدم الواحد"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "بنوّة المؤمنين لله"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "الناموس فاضح الخطيّة"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "ناموس الروح وبرّ المسيح"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "اختيار الأمم أيضًا"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "سرّ الجحود"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "اختيار الأمم أيضًا"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "المؤمن والحياة اليومية"
+    },
+    {
+      "chapter_id": 13,
+      "topic": "المؤمن والحياة اليومية"
+    },
+    {
+      "chapter_id": 14,
+      "topic": "المؤمن والإخوة"
+    },
+    {
+      "chapter_id": 15,
+      "topic": "المؤمن والضعفاء"
+    },
+    {
+      "chapter_id": 16,
+      "topic": "أصحاح ختامي"
+    }
+  ]
+}

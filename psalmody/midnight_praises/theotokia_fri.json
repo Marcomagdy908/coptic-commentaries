@@ -1,0 +1,114 @@
+{
+  "id": "cr_theotokia_fri",
+  "category": "daily_theotokia",
+  "titleAr": "ثيؤطوكية وإبصالية يوم الجمعة (نغمة واطس)",
+  "titleCop": "Ϯⲑⲉⲟ̀ⲧⲟⲕⲓⲁ",
+  "titleEn": "Theotokia & Psali - Friday",
+  "dayOfWeek": 5,
+  "tune": "واطس",
+  "sections": [
+    {
+      "order": 1,
+      "sectionKey": "the_friday_theotokia_1",
+      "title": "ثاؤطوكية يوم الجمعة (1)",
+      "titleEn": "The Friday Theotokia (1)",
+      "items": [
+        880,
+        881,
+        882
+      ]
+    },
+    {
+      "order": 2,
+      "sectionKey": "the_friday_theotokia_2",
+      "title": "ثاؤطوكية يوم الجمعة (2)",
+      "titleEn": "The Friday Theotokia (2)",
+      "items": [
+        883,
+        884,
+        885,
+        886
+      ]
+    },
+    {
+      "order": 3,
+      "sectionKey": "the_friday_theotokia_3",
+      "title": "ثاؤطوكية يوم الجمعة (3)",
+      "titleEn": "The Friday Theotokia (3)",
+      "items": [
+        887,
+        888,
+        889,
+        886
+      ]
+    },
+    {
+      "order": 4,
+      "sectionKey": "the_friday_theotokia_4",
+      "title": "ثاؤطوكية يوم الجمعة (4)",
+      "titleEn": "The Friday Theotokia (4)",
+      "items": [
+        890,
+        891,
+        892,
+        893,
+        894,
+        886
+      ]
+    },
+    {
+      "order": 5,
+      "sectionKey": "the_friday_theotokia_5",
+      "title": "ثاؤطوكية يوم الجمعة (5)",
+      "titleEn": "The Friday Theotokia (5)",
+      "items": [
+        895,
+        896,
+        897,
+        882
+      ]
+    },
+    {
+      "order": 6,
+      "sectionKey": "the_friday_theotokia_6",
+      "title": "ثاؤطوكية يوم الجمعة (6)",
+      "titleEn": "The Friday Theotokia (6)",
+      "items": [
+        898,
+        899,
+        886
+      ]
+    },
+    {
+      "order": 7,
+      "sectionKey": "the_friday_theotokia_7",
+      "title": "ثاؤطوكية يوم الجمعة (7)",
+      "titleEn": "The Friday Theotokia (7)",
+      "items": [
+        900,
+        901,
+        886
+      ]
+    },
+    {
+      "order": 8,
+      "sectionKey": "the_watos_lobsh",
+      "title": "لبش واطس",
+      "titleEn": "The Watos Lobsh",
+      "items": [
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        908,
+        909,
+        910,
+        911,
+        912,
+        250
+      ]
+    }
+  ]
+}

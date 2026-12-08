@@ -1,0 +1,29 @@
+{
+  "book_id": 63,
+  "book_title": "تفسير رسالة بطرس الأولى",
+  "testament": "New Testament",
+  "chapters_count": 5,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "حب الآب المُعلَن في اختياره للإنسان."
+    },
+    {
+      "chapter_id": 2,
+      "topic": "الجانب السلبي"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "بالاتكال على الله، فلا تبالي بكلام الناس بل برضاء الله."
+    },
+    {
+      "chapter_id": 4,
+      "topic": "زيارة المدافن."
+    },
+    {
+      "chapter_id": 5,
+      "topic": "لأنها رعاية نفوس ثمينة هكذا إذ مات المسيح عنها!"
+    }
+  ]
+}

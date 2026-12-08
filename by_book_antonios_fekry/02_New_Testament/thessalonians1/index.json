@@ -1,0 +1,29 @@
+{
+  "book_id": 54,
+  "book_title": "تفسير الرسالة الأولى إلى أهل تسالونيكي",
+  "testament": "New Testament",
+  "chapters_count": 5,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "مقدمة الرسالة"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "أبوة الرسول"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "إرسال تيموثاوس"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "مفهوم الحياة الفاضلة"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "حياة السهر"
+    }
+  ]
+}

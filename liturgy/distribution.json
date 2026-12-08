@@ -1,0 +1,828 @@
+{
+  "id": "distribution",
+  "titleAr": "صلوات التوزيع والختام",
+  "titleCop": "Ⲡⲓⲱⲣϫ ⲛ̀ⲧⲉ ⲛⲓⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲉⲑⲟⲩⲁⲃ",
+  "titleEn": "Distribution of the Holy Mysteries and Conclusion",
+  "sections": [
+    {
+      "order": 1,
+      "sectionKey": "psalm_150",
+      "title": "توزيع الأسرار والمزمور 150",
+      "titleEn": "Distribution of the Holy Mysteries & Psalm 150",
+      "items": [
+        {
+          "role": "priest",
+          "info": "ثم يرتل الشعب المزمور المائة والخمسين (هلليلويا سبحوا الله) ثم يرتلون ما يلائم. ولكل أيام ما يناسبها.\nيقبِّل الكاهن الجسد المقدس بفمه ويتناول منه. ثم يناول الكاهن الشريك إن وُجد، والشماس الخديم، وبقية المتناولين.\nوإذا ناول الكاهن الشريك والخدام وجميع الشعب الجسد الطاهر بدون الدم يقول: ”الجسد الذي لعمانوئيل إلهنا هذا هو بالحقيقةِ. آمين.“وإذا ناول الدم الكريم يقول: ”الدم الذي لعمانوئيل إلهنا هذا هو بالحقيقة. آمين.“ وإذا ناول الجسد مصبوغاً بالدم (كما في حالات المرضى) يقول: ”الجسد والدم الذي لعمانوئيل إلهنا هذا هو بالحقيقة. آمين.“ فيقول المتناول في كل مرة: ”آمين.“\nثم يذهب فيناول الشعب إذ يلتفت الكاهن حامل الصينية بجسد المسيح إلى الغرب. ويبارك الشعب مثال الصليب بالصينية ويقول:",
+          "text": {
+            "ar": "القُدْسات للقديسين. مباركٌ الربُّ يسوعُ المسيحُ ابنُ اللهِ، وقدوسٌ الروحُ القُدُسِ. آمين.",
+            "cop": "Ⲧⲁ ⲁ̀ⲅⲓⲁ ⲧⲓⲥ ⲁ̀ⲅⲓⲥ. Ⲉⲩⲗⲟⲅⲏⲧⲟⲥ Ⲕⲩⲣⲓⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲭⲣⲓⲥⲧⲟⲥ Ⲩⲓⲟⲥ Ⲑⲉⲟⲩ ⲁ̀ⲅⲓⲁⲥⲙⲟⲥ Ⲡⲛⲉⲩⲙⲁ ⲁ̀ⲅⲓⲟⲛ: ⲁ̀ⲙⲏⲛ.",
+            "ar_cop": "تا آجيا تيس آجيس. إيڤلوجيتوس كيريوس إييسوس خريستوس إييوس ثيو آجيازموس بنيڤما آجيون: آمين.",
+            "en": "The Holies for the holy. Blessed be the Lord Jesus Christ, the Son of God; the sanctification is by the Holy Spirit. Amen."
+          },
+          "id": "distribution_sec1_item1"
+        },
+        {
+          "role": "congregation",
+          "info": "فيسجدون جميعهم ويقول الشماس والشعب:",
+          "text": {
+            "ar": "مباركٌ الآتي باسمِ الربِ.",
+            "cop": "Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲫⲏⲉⲑⲛⲏⲟⲩ ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡϭⲟⲓⲥ.",
+            "ar_cop": "ف إسمارووت إن جي فييثنيؤي خين إفران إم بتشويس.",
+            "en": "Blessed is He who comes in the name of the Lord."
+          },
+          "id": "distribution_sec1_item2"
+        },
+        {
+          "role": "priest",
+          "info": "وبعدما يتناول الجميع، يعود الكاهن إلى المذبح ويرشم الشعب بالصينية وهو يقول:",
+          "text": {
+            "ar": "جَسَدٌ مقدسٌ ودمٌ كريمٌ حقيقيٌ، ليسوعَ المسيحِ ابنِ إلهِنا. آمين.",
+            "cop": "Ⲥⲱⲙⲁ ⲁ̀ⲅⲓⲟⲛ ⲕⲉ ⲉ̀ⲙⲁ ⲧⲓⲙⲓⲟⲛ ⲁ̀ⲗⲏⲑⲓⲛⲟⲛ Ⲓⲏⲥⲟⲩ Ⲭⲣⲓⲥⲧⲟⲩ ⲧⲟⲩ Ⲩⲓⲟⲩ ⲧⲟⲩ Ⲑⲉⲟⲩ ⲏ̀ⲙⲱⲛ: ⲁ̀ⲙⲏⲛ.",
+            "ar_cop": "سوما آجيون كي إي ما تيميون آليثينون إييسو خريستو تو إييو تو ثيو إيمون: آمين.",
+            "en": "The holy Body and the precious, true Blood of Jesus Christ, the Son of our God. Amen."
+          },
+          "id": "distribution_sec1_item3"
+        },
+        {
+          "role": "congregation",
+          "info": "ثم يضع الصينية على المذبح، ويتناول مع الخدام ما يتبقى من الجسد المقدس. وأيضاً بعدما يتناول الجميع من الدم الكريم، فإن الكاهن يوزّع ويشرب ما يتبقى في الكأس. ثم يغسل الأواني ويشرب ماء الغسيل، معطياً أيضاً للخدام.\nوفي أثناء التناول يقول الشعب المزمور المائة والخمسين وهو هذا:\nيرتل مزمور 150 باللحن السنوي:",
+          "text": {
+            "ar": "سَبَحُوا اَللَّهُ فِي جَمِيعِ قِدِّيسِيهِ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲁϥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي فنوتي خين نييثواب تيرو إنتا ف: ألليلويا.",
+            "en": "Praise God, in all His saints. Alleluia."
+          },
+          "id": "distribution_sec1_item4"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبِّحُوهُ فِي جَلَدِ قُوَّتِهِ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲡⲓⲧⲁϫⲣⲟ ⲛ̀ⲧⲉ ⲧⲉϥϫⲟⲙ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف خين بي تاجرو إن تي تيف جوم: ألليلويا.",
+            "en": "Praise Him, in the firmament of His power. Alleluia."
+          },
+          "id": "distribution_sec1_item5"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبِّحُوهُ عَلَى مَقْدِرَتِهِ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ⲉ̀ϩ̀ⲣⲏⲓ ϩⲓϫⲉⲛ ⲧⲉϥⲙⲉⲧϫⲱⲣⲓ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف إي إهـري هيجين تيف ميت جوري: ألليلويا.",
+            "en": "Praise Him, for His mighty acts. Alleluia."
+          },
+          "id": "distribution_sec1_item6"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبَّحُوهُ كَكَثْرَةِ عَظَمَتِهِ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ⲕⲁⲧⲁ ⲡ̀ⲁ̀ϣⲁⲓ ⲛ̀ⲧⲉ ⲧⲉϥⲙⲉⲧⲛⲓϣϯ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف كاتا إبآشاي إن تي تيف ميت ني شتي: ألليلويا.",
+            "en": "Praise Him, according to the multitudes of His greatness. Alleluia."
+          },
+          "id": "distribution_sec1_item7"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبِّحُوهُ بِصَوْتِ اَلْبُوقِ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲟⲩⲥ̀ⲙⲏ ⲛ̀ⲥⲁⲗⲡⲓⲅⲅⲟⲥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف خين أو إسمي إن سالبينغوس: ألليلويا.",
+            "en": "Praise Him, with the sound of the trumpet. Alleluia."
+          },
+          "id": "distribution_sec1_item8"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبِّحُوهُ بِمِزْمَارٍ وَقِيثَارٍ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲟⲩⲯⲁⲗⲧⲏⲣⲓⲟⲛ ⲛⲉⲙ ⲟⲩⲕⲩⲑⲁⲣⲁ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف خين أوبسالتيريون نيم أوكيثارا: ألليلويا.",
+            "en": "Praise Him, with psaltery and harp. Alleluia."
+          },
+          "id": "distribution_sec1_item9"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبِّحُوهُ بِدُفُوفٍ وَصُفُوفٍ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲉⲙⲕⲉⲙ ⲛⲉⲙ ϩⲁⲛⲭⲟⲣⲟⲥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف خين هانكيمكيم نيم هانخوروس: ألليلويا.",
+            "en": "Praise Him, with timbrel and chorus. Alleluia."
+          },
+          "id": "distribution_sec1_item10"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبَّحُوهُ بِأَوْتَارٍ وَأُرْغُن. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲁⲡ ⲛⲉⲙ ⲟⲩⲟⲣⲅⲁⲛⲟⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف خين هانكاب نيم أوورغانون: ألليلويا.",
+            "en": "Praise Him, with strings and organs. Alleluia."
+          },
+          "id": "distribution_sec1_item11"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبِّحُوهُ بِصُنُوجِ حُسْنَةَ الصُّوْتِ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲩⲙⲃⲁⲗⲟⲛ ⲉ̀ⲛⲉⲥⲉ ⲧⲟⲩⲥ̀ⲙⲏ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف خين هانكيمڤالون إي نيس إي تو إسمي: ألليلويا.",
+            "en": "Praise Him, with pleasant sounding cymbals. Alleluia."
+          },
+          "id": "distribution_sec1_item12"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "سَبِّحُوهُ بِصُنُوجِ اَلتَّهْلِيلِ. هَلِّليلُويَا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲣⲟϥ ϧⲉⲛ ϩⲁⲛⲕⲩⲙⲃⲁⲗⲟⲛ ⲛ̀ⲧⲉ ⲟⲩⲉ̀ϣ̀ⲗⲏⲗⲟⲩⲓ̀: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "زمو إي روف خين هانكيمڤالون إن تي أوإِ إشليلوإِ: ألليلويا.",
+            "en": "Praise Him, upon the cymbals of joy. Alleluia."
+          },
+          "id": "distribution_sec1_item13"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "كُلُّ نَسَمَةٍ فَلْتُسَبِح اِسْمَ اَلرَّبِّ إِلَهِنَا. هَلِّليلُويَا.",
+            "cop": "Ⲛⲓϥⲓ ⲛⲓⲃⲉⲛ ⲙⲁⲣⲟⲩⲥ̀ⲙⲟⲩ ⲧⲏⲣⲟⲩ ⲉ̀ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "نيفي ني ڤين مارو إزمو تيرو إي إفران إم بتشويس بيننوتي: ألليلويا.",
+            "en": "Let everything that has breath praise the name of the Lord our God. Alleluia."
+          },
+          "id": "distribution_sec1_item14"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "الْمَجْدُ لِلَآبِ وَالْاِبْنِ وَالرُّوْحِ الْقُدُسِ. هَلِّليلُويَا.",
+            "cop": "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "ذوكسا باتري كي إييو كي آجيو إبنيڤماتي: ألليلويا.",
+            "en": "Glory to the Father, and to the Son, and to the Holy Spirit. Alleluia."
+          },
+          "id": "distribution_sec1_item15"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "الَآنَ وَكُلُّ أوَانٍ وَإِلَى دَهْرِ الدُّهورِ. آمين. هَلِّليلُويَا.",
+            "cop": "Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ: ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "كي نين كي آإِ كي إيستوس إي أوناس تون إي أونون: آمين ألليلويا.",
+            "en": "Now and ever and unto the ages of the ages. Amen. Alleluia."
+          },
+          "id": "distribution_sec1_item16"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "هَلِّليلُويَا. هَلِّليلُويَا. الْمَجْدُ هُوَ لِإلَهِنَا. هَلِّليلُويَا.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲇⲟⲝⲁ ⲥⲓ ⲟ̀ Ⲑⲉⲟⲥ ⲏ̀ⲙⲱⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "ألليلويا: ألليلويا: ذوكسا سي أو ثيوس إيمون: ألليلويا.",
+            "en": "Alleluia. Alleluia. Glory to You, our God. Alleluia."
+          },
+          "id": "distribution_sec1_item17"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "هَلِّليلُويَا. هَلِّليلُويَا. الْمَجْدُ هُوَ لِإلَهِنَا. هَلِّليلُويَا.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ: ⲡⲓⲱ̀ⲟⲩ ⲫⲁ Ⲡⲉⲛⲛⲟⲩϯ ⲡⲉ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar_cop": "ألليلويا: ألليلويا: بي أوو فا بيننوتي بي: ألليلويا.",
+            "en": "Alleluia. Alleluia. Glory be to our God. Alleluia."
+          },
+          "id": "distribution_sec1_item18"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "يَا يَسُوعِ الْمَسِيحِ اِبْنَ اللهِ، اِسْمَعْنَا وإِرْحمنَا.",
+            "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar_cop": "إييسوس بي إخريستوس بشيري إم فتي سوتيم إي رون أووه ناي نان.",
+            "en": "O Jesus Christ, the Son of God, hear us and have mercy upon us."
+          },
+          "id": "distribution_sec1_item19"
+        },
+        {
+          "role": "congregation",
+          "info": "يقال أيضاً ما يلي:\nفي الأيام السنوية وأيام الأصوام:",
+          "text": {
+            "ar": "مبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لأنك [أتيت] وخلصتنا.",
+            "cop": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ ⲁⲕⲓ̀ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+            "ar_cop": "ك إسمارووت آليثوس: نيم بيكيوت إن آغاثوس: نيم بي إبنيڤما إيثواب: جي أكإِ أكسوتي إم مون.",
+            "en": "Blessed are You indeed, with Your good Father, and the Holy Spirit, for You have come and saved us."
+          },
+          "id": "distribution_sec1_item20"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "sectionKey": "the_bread_of_life",
+      "title": "لحن خبز الحياة (The Bread of Life)",
+      "titleEn": "The Bread of Life",
+      "isOptional": true,
+      "items": [
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "خبز الحياة الذي نزل لنا من السماء، وهب الحياة للعالم",
+            "cop": "Ⲡⲓⲱⲓⲕ ⲛ̀ⲧⲉ ⲡ̀ⲱⲛϧ: ⲉ̀ⲧⲁϥⲓ̀ ⲉ̀ⲡⲉⲥⲏⲧ: ⲛⲁⲛ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲧ̀ⲫⲉ: ⲁϥϯ ⲙ̀ⲡ̀ⲱⲛϧ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+            "ar_cop": "بيويك إن تي إبأونخ: إيطاف إي إي بيس إيت: نان إيڤولخين إتفي: أفتي إم إبأونخ إمبي كوزموس.",
+            "en": "The Bread of Life, who came down for us from heaven, has given life to the world."
+          },
+          "id": "distribution_sec2_item1"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "وأنت أيضاً يا مريم حملت في بطنك المن العقلي الذي أتى من الآب",
+            "cop": "Ⲛⲑⲟ ϩⲱⲓ Ⲙⲁⲣⲓⲁ: ⲁ̀ⲣⲉϥⲁⲓ ϧⲉⲛ ⲧⲉⲛⲉϫⲓ: ⲙ̀ⲡⲓⲙⲁⲛⲛⲁ ⲛ̀ⲛⲟⲏ̀ⲧⲟⲛ: ⲉ̀ⲧⲁϥⲓ̀ ⲉ̀ⲃⲟⲗϧⲉⲛ Ⲫⲓⲱⲧ.",
+            "ar_cop": "نثو هوي ماريا: آريفاي خين تين إيجي: إمبي ماننا إن نوإِتون: إيطاف إي إيڤولخين فيوت.",
+            "en": "And you too, O Mary, have borne in your womb the rational Manna, which came from the Father."
+          },
+          "id": "distribution_sec2_item2"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "ولدته بغير دنس واعطانا جسده ودمه الكريم فحيينا إلى الأبد",
+            "cop": "Ⲁⲣⲉⲙⲁⲥϥ ⲁϭⲛⲉ ⲑⲱⲗⲉⲃ: ⲁϥϯ ⲛⲁⲛ ⲙ̀ⲡⲉϥⲥⲱⲙⲁ: ⲛⲉⲙ ⲡⲉϥⲥ̀ⲛⲟϥ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ: ⲁⲛⲱⲛϧ ϣⲁ ⲉ̀ⲛⲉϩ.",
+            "ar_cop": "أريماسف أتشني ثوليب: أفتي نان إمبيف سوما: نيم بيف إسنوف إت تاييؤيت: أنونخ شا إي نيه.",
+            "en": "You have brought Him forth without blemish; He gave us His Body and His precious Blood, and we live forever."
+          },
+          "id": "distribution_sec2_item3"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "يقوم حولك الشاروبيم والسيرافيم ولا يستطيعون أن ينظروك",
+            "cop": "Ⲥⲉⲧⲱⲟⲩⲛⲟⲩ ϩⲁⲣⲟⲕ: ⲛ̀ϫⲉ ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ: ⲛⲉⲙ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ: ⲥⲉϣ̀ⲛⲁⲩ ⲉ̀ⲣⲟⲕ ⲁⲛ.",
+            "ar_cop": "سيتوونو هاروك: إن جي ني خيروڤيم: نيم ني سيرافيم: سي إشناڤ إي روك أن.",
+            "en": "Around You stand the cherubim and the seraphim, and they cannot look at You."
+          },
+          "id": "distribution_sec2_item4"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "ونحن ننظرك كل يوم على المذبح ونتناول من جسدك ودمك الكريم",
+            "cop": "Ⲧⲉⲛⲛⲁⲩ ⲉ̀ⲣⲟⲕ ⲙ̀ⲙⲏⲛⲓ: ϩⲓϫⲉⲛ ⲡⲓⲙⲁⲛ̀ⲉⲣϣⲱⲟⲩϣⲓ: ⲧⲉⲛϭⲓ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲉⲕⲥⲱⲙⲁ: ⲛⲉⲙ ⲡⲉⲕⲥ̀ⲛⲟϥ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ.",
+            "ar_cop": "تينناڤ إي روك إم ميني: هيجين بي ما إنيرشووشي: تين تشي إيڤولخين بيك سوما: نيم بيك إسنوف إت تاييؤيت.",
+            "en": "We behold You upon the altar, and we partake of Your Body and Your precious Blood."
+          },
+          "id": "distribution_sec2_item5"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "من أجل هذا نعظمك بأستحقاق بتماجيد نبوية",
+            "cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛϭⲓⲥⲓ: ⲙ̀ⲙⲟ ⲁⲝⲓⲱⲥ: ϧⲉⲛ ϩⲁⲛ ⲩⲙⲛⲟⲗⲟⲅⲓⲁ: ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ.",
+            "ar_cop": "إيثڤي فاي تين تشيسي: إم مو أكسيوس: خين هان إيمنولوجيا: إم إبروفيتيكون.",
+            "en": "Therefore we exalt you befittingly, with prophetic hymnology."
+          },
+          "id": "distribution_sec2_item6"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "لأنهم تكلموا من أجلك بأعمال كريمة أيتها المدينة المقدسة التي للملك العظيم",
+            "cop": "Ϫⲉ ⲁⲩⲥⲁϫⲓ ⲉⲑⲃⲏϯ: ⲛ̀ϩⲁⲛϩ̀ⲃⲏⲟⲩⲓ ⲉⲩⲧⲁⲓⲏⲟⲩⲧ: ϯⲃⲁⲕⲓ ⲉⲑⲟⲩⲁⲃ: ⲛ̀ⲧⲉ ⲡⲓⲛⲓϣϯ ⲛ̀ⲟⲩⲣⲟ.",
+            "ar_cop": "جي آڤساجي إيثڤيتي: إن هان إهڤيؤي إيڤتاييؤيت: تي ڤاكي إيثواب: إن تي بي ني شتي إن أورو.",
+            "en": "For they spoke of you with great honor, O Holy City of the great King."
+          },
+          "id": "distribution_sec2_item7"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "نسأل ونطلب أن نفوز برحمة بشفاعاتك عند محب البشر",
+            "cop": "Ⲧⲉⲛϯϩⲟ ⲧⲉⲛⲧⲱⲃϩ: ⲉⲑⲣⲉⲛϣⲁϣⲛⲓ ⲉⲩⲛⲁⲓ: ϩⲓⲧⲉⲛ ⲛⲉⲡ̀ⲣⲉⲥⲃⲓⲁ: ⲛ̀ⲧⲟⲧϥ ⲙ̀ⲡⲓⲙⲁⲓⲣⲱⲙⲓ.",
+            "ar_cop": "تينتيهو تين توبه: إيثرين شاشني إيڤناي: هيتين ني إبريسڤيا: إن توتف إمبي مايرومي.",
+            "en": "We entreat and pray that we may win mercy, through your intercessions with the Lover of Mankind."
+          },
+          "id": "distribution_sec2_item8"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "بشفاعات والدة الإله القديسة مريم يارب انعم لنا بغفران خطايانا",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ: ⲛ̀ⲧⲉ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ: ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar_cop": "هيتين ني إبريسڤيا: إن تي تي ثيؤتوكوس إيثواب ماريا: بتشويس آري إهموت نان: إمبي خو إي ڤول إن تي نين نوڤي.",
+            "en": "Through the intercessions of the Theotokos, Saint Mary, O Lord, grant us the forgiveness of our sins."
+          },
+          "id": "distribution_sec2_item9"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "بشفاعات رئيسي الملائكة المقدسين ميخائيل وغبريال يارب انعم لنا بغفران خطايانا",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲛⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲓⲭⲁⲏⲗ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar_cop": "هيتين ني إبريسڤيا إن تي ني أرشيانجيلوس إيثواب ميخايل نيم غابرييل: بتشويس آري إهموت نان إمبي خو إي ڤول إن تي نين نوڤي.",
+            "en": "Through the intercessions of the holy archangels Michael and Gabriel, O Lord, grant us the forgiveness of our sins."
+          },
+          "id": "distribution_sec2_item10"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "لأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+            "cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+            "ar_cop": "جي إف إسمارووت إن جي فيوت نيم بشيري: نيم بي إبنيڤما إيثواب: تي إترياس إت جيك إي ڤول: تين أووشت إم موس تين تي أوو ناس.",
+            "en": "Blessed be the Father and the Son / and the Holy Spirit / the perfect Trinity / we worship Him and glorify Him."
+          },
+          "id": "distribution_sec2_item11"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "sectionKey": "laying_of_hands",
+      "title": "صلاة وضع اليد للبركة بعد التناول",
+      "titleEn": "Laying-on of the Hands",
+      "isOptional": true,
+      "items": [
+        {
+          "role": "deacon",
+          "info": "تقال ألحان التوزيع.",
+          "text": {
+            "ar": "احنوا رؤوسَكم للربِّ.",
+            "cop": "Ⲧⲁⲥ ⲕⲉⲫⲁⲗⲁⲥ ⲩ̀ⲙⲱⲛ ⲧⲱ Ⲕⲩⲣⲓⲱ ⲕ̀ⲗⲓⲛⲁⲧⲉ.",
+            "ar_cop": "تاس كيفالاس إيمون تو كيريو إكليناتي.",
+            "en": "Bow your heads to the Lord."
+          },
+          "id": "distribution_sec3_item1"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "أمامَكَ ياربُّ.",
+            "cop": "Ⲉⲛⲱⲡⲓⲟⲛ ⲥⲟⲩ Ⲕⲩⲣⲓⲉ.",
+            "ar_cop": "إينوبيون سو كيريي.",
+            "en": "Before You, O Lord."
+          },
+          "id": "distribution_sec3_item2"
+        },
+        {
+          "role": "priest",
+          "info": "وبعد نهاية هذه الصلاة وغسل الآنية يُصَبُّ ماءٌ للكاهن في يديه، فيَرُشُّ منه قليلاً على المائدة ويقول هذا الربع:",
+          "text": {
+            "ar": "يا ملاكَ هذه الصعيدةِ الطائر إلى العلو بهذه التسبحةِ، أذكرنا قدام الربِّ ليغفرَ لنا خطايانا.",
+            "cop": "Ⲡⲁⲅⲅⲉⲗⲟⲥ ⲛ̀ⲧⲉ ⲧⲁⲓⲑⲩⲥⲓⲁ: ⲉⲧϩⲏⲗ ⲉ̀ⲡ̀ϭⲓⲥⲓ ⲛⲉⲙ ⲡⲁⲓϩⲩⲙⲛⲟⲥ: ⲁ̀ⲣⲓⲡⲉⲛⲙⲉⲩⲓ̀ ϧⲁⲧ̀ϩⲏ ⲙ̀Ⲡϭⲟⲓⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "ar_cop": "بانجيلوس إن تي تايثيسيا: إت هيل إي إبتشيسي نيم بايهيمنوس: آري بين ميڤإِ خا إتهي إم بتشويس: إنتي فخا نين نوڤي نان إي ڤول.",
+            "en": "O angel of this sacrifice, flying up to the heights with this hymn, remember us before the Lord, that He may forgive us our sins."
+          },
+          "id": "distribution_sec3_item3"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "sectionKey": "conclusion_dismissal",
+      "title": "قانون ختام الصلوات والبركة وصرف الشعب",
+      "titleEn": "Concluding Hymn, Blessing & Dismissal",
+      "items": [
+        {
+          "role": "congregation",
+          "info": "ثم يمسح وجهه بيديه ويلتفت إلى أخوته الكهنة فوق وأسفل ويشاركهم بيديه. وكل من شاركه يمسح هو بيديه على وجهه. وهم أيضاً يعملون كذلك. ثم يضع يده على رؤوس الشعب ويباركهم (ولكن هذا يكون حالياً عن طريق رشِّهم بماء مقدس بدلاً من وضع اليد على كلِّ واحد) ثم يعطيهم التسريح.\nويختم ذلك بقراءة البركة.",
+          "text": {
+            "ar": "امين هلليلويا. المجْدُ للآبِ والابنِ والرّوحِ القُدُسِ.",
+            "cop": "Ⲁⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡⲛⲉⲩⲙⲁⲧⲓ:",
+            "ar_cop": "أمين: ألليلويا ذوكسا باتري كي إييو كي آجيو بنيڤماتي:",
+            "en": "Amen. Alleluia. Glory to the Father, and to the Son, and to the Holy Spirit."
+          },
+          "id": "distribution_sec4_item1"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "الْآنَ وَكُلَّ أَوَانٍ وَإِلَى دَهْرِ الدُّهُورِ. آمِينَ.",
+            "cop": "Ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ: ⲁ̀ⲙⲏⲛ.",
+            "ar_cop": "كي نين كي آإِ كي إيس تو س إي أوناس تون إي أونون: آمين.",
+            "en": "Now and ever and unto the ages of the ages. Amen."
+          },
+          "id": "distribution_sec4_item2"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "نصرخ قائلين يا ربنا يسوع المسيح",
+            "cop": "Ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲱ̀ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar_cop": "تينوش إي ڤول إينجو إم موس: جي أو بينتشويس إييسوس بي إخريستوس.",
+            "en": "We proclaim and say, O our Lord Jesus Christ,"
+          },
+          "id": "distribution_sec4_item3"
+        },
+        {
+          "role": "congregation",
+          "info": "من 11 طوبة إلى 11 بؤونة:",
+          "text": {
+            "ar": "بارك اهوية السماء ولتكن رحمتك وسلامك حصنا لشعبك. خَلِّصْنا وارحَمْنا.",
+            "cop": "Ⲥⲙⲟⲩ ⲉ̀ⲛⲓⲁ̀ⲏⲣ ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ: ⲙⲁⲣⲉ ⲡⲉⲕⲛⲁⲓ ⲛⲉⲙ ⲧⲉⲕϩⲓⲣⲏⲛⲏ ⲟⲓ ⲛ̀ⲥⲟⲃⲧ ⲙ̀ⲡⲉⲕⲗⲁⲟⲥ: ⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar_cop": "زمو إي ني آير إن تي إتفي: ماري بيك ناي نيم تيك هيريني أوي إن سوبت إمبيك لاوس: سوتي إم مون أووه ناي نان.",
+            "en": "Bless the air of heaven. May Your mercy and peace be a fortress unto Your people: Save us and have mercy on us."
+          },
+          "id": "distribution_sec4_item4"
+        },
+        {
+          "role": "congregation",
+          "info": "في وجود البابا أو المطران أو الأسقف، يضاف ما يلي.",
+          "text": {
+            "ar": "نلت نعمة موسى وكهنوت ملكي صادق",
+            "cop": "Ⲁⲕϭⲓ ⲧ̀ⲭⲁⲣⲓⲥ ⲙ̀Ⲙⲱⲩ̀ⲥⲏⲥ: ϯⲙⲉⲧⲟⲩⲏⲃ ⲛ̀ⲧⲉ Ⲙⲉⲗⲭⲓⲥⲉⲇⲉⲕ:",
+            "ar_cop": "أكتشي إتخاريس إم مويسيس: تي ميت أويب إن تي ميلشيسيذيك:",
+            "en": "You have received the grace of Moses, the priesthood of Melchizedek,"
+          },
+          "id": "distribution_sec4_item5",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "وشيخوخة يعقوب وطول عمر متوشالح",
+            "cop": "Ϯⲙⲉⲧϧⲉⲗⲗⲟ ⲛ̀ⲧⲉ Ⲓⲁⲕⲱⲃ: ⲡⲓⲛⲟϫ ⲛ̀ⲁ̀ϩⲓ ⲛ̀ⲧⲉ Ⲙⲁⲑⲟⲩⲥⲁⲗⲁ:",
+            "ar_cop": "تيميتخيللو إن تي إياكوب: بي نوج إن آهي إن تي ماثوسالا:",
+            "en": "The old age of Jacob, the long life of Methuselah,"
+          },
+          "id": "distribution_sec4_item6",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "و الفهم المختار الذي لداود وحكمة سليمان:",
+            "cop": "Ⲡⲓⲕⲁϯ ⲉⲧⲥⲱⲧⲡ ⲛ̀ⲧⲉ Ⲇⲁⲩⲓⲇ: ϯⲥⲟⲫⲓⲁ ⲛ̀ⲧⲉ Ⲥⲟⲗⲟⲙⲱⲛ:",
+            "ar_cop": "بيكاتي إت سوتب إن تي داڤيد: تي سوفيا إن تي سولومون:",
+            "en": "The excellent understanding of David, the wisdom of Solomon,"
+          },
+          "id": "distribution_sec4_item7",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "والروح القدس الذي حل علي الرسل.",
+            "cop": "Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ⲉ̀ϫⲉⲛ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ.",
+            "ar_cop": "بي إبنيڤما إم باراكليتون في إيطاف إي إي جين ني آبوستولوس.",
+            "en": "And the Spirit, the Paraclete, who came upon the apostles."
+          },
+          "id": "distribution_sec4_item8",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "الرب يحفظ حياة وقيام أبينا المكرم رئيس الكهنة البابا أنبا (...):",
+            "cop": "Ⲡϭⲟⲓⲥ ⲉ̀ϥⲉ̀ⲁ̀ⲣⲉϩ ⲉ̀ⲡ̀ⲱⲛϧ ⲛⲉⲙ ⲡ̀ⲧⲁϩⲟ ⲉ̀ⲣⲁⲧϥ ⲙ̀ⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲛ̀ⲁⲣⲭⲓⲉ̀ⲣⲉⲩⲥ ⲡⲁⲡⲁ ⲁⲃⲃⲁ (..):",
+            "ar_cop": "بتشويس إي فإِأَريه إي إبأونخ نيم إبتاهو إي راتف إمبين إيوت إت تاييؤيت إن أرشيإِريڤس بابا أبڤا (..):",
+            "en": "May the Lord preserve the life and rising of our honored father, the archpriest Pope Abba (...)."
+          },
+          "id": "distribution_sec4_item9",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "info": "إذا كان المطران أو الأسقف حاضراً، يضاف الربع التالي.",
+          "text": {
+            "ar": "و أبينا الأسقف (المطران) (...) أو ( أبائنا الأساقفة الكائنين معنا)",
+            "cop": "Ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲓⲉ (ⲛⲉⲛⲓⲟϯ) ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ (ⲙ̀ⲙⲏⲧⲣⲟⲡⲟⲗⲓⲧⲏⲥ) ⲁⲃⲃⲁ (..) ⲓⲉ (ⲛⲏⲉⲧⲭⲏ ⲛⲉⲙⲁⲛ)",
+            "ar_cop": "نيم بين إيوت إيي (نين إيوتي) إن إي بي سكوبوس (إم ميتروبوليتيس) أبڤا (..) إيي (ني إت خي نيمان)",
+            "en": "and our father(s) the bishop(s) (metropolitan) Abba (...), (who are with us.)"
+          },
+          "id": "distribution_sec4_item10",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "info": "ثم يتابع بما يلي.",
+          "text": {
+            "ar": "إله السماء يثبته (يثبتهم) علي كرسيه (كراسيهم) سنين كثيرة وأزمنة سلامية.",
+            "cop": "Ⲫϯ ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ ⲉϥⲉ̀ⲧⲁϫⲣⲟϥ (ⲉϥⲉ̀ⲧⲁϫⲣⲱⲟⲩ) ϩⲓϫⲉⲛ ⲡⲉϥⲑ̀ⲣⲟⲛⲟⲥ (ⲛⲟⲩⲑ̀ⲣⲟⲛⲟⲥ): ⲛ̀ϩⲁⲛⲙⲏϣ ⲛ̀ⲣⲟⲙⲡⲓ ⲛⲉⲙ ϩⲁⲛⲥⲏⲟⲩ ⲛ̀ϩⲓⲣⲏⲛⲓⲕⲟⲛ.",
+            "ar_cop": "فتي إن تي إتفي إف إتاجروف (إف إتاجروو) هيجين بيف إثرونوس (نو إثرونوس): إن هانميش إن رومبي نيم هانسيؤي إن هيرينيكون.",
+            "en": "May the God of heaven confirm him (them) on his (their) throne(s) for many years and peaceful times."
+          },
+          "id": "distribution_sec4_item11",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "ويخضع جميع أعدائه (أعدائهم) تحت قدميه (أقدامهم) سريعاً.",
+            "cop": "Ⲛ̀ⲧⲉϥⲑⲉⲃⲓⲟ ⲛ̀ⲛⲉϥϫⲁϫⲓ (ⲛ̀ⲛⲟⲩϫⲁϫⲓ) ⲧⲏⲣⲟⲩ ⲥⲁⲡⲉⲥⲏⲧ ⲛ̀ⲛⲉϥϭⲁⲗⲁⲩϫ (ⲛ̀ⲛⲟⲩϭⲁⲗⲁⲩϫ) ⲛ̀ⲭⲱⲗⲉⲙ.",
+            "ar_cop": "إنتيفثيڤيو إن نيف جاجي (إن نو جاجي) تيرو سابيسيت إن نيف تشالاڤج (إن نو تشالاڤج) إن خوليم.",
+            "en": "May He subdue all of his (their) enemies under his (their) feet speedily."
+          },
+          "id": "distribution_sec4_item12",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "أطلب من المسيح عنا ليغفر لنا خطايانا بسلام كعظيم رحمته.",
+            "cop": "Ⲧⲱⲃϩ ⲉ̀Ⲡⲭ︦ⲥ︦ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩϩⲓⲣⲏⲛⲏ ⲕⲁⲧⲁ ⲡⲉϥⲛⲓϣϯ ⲛ̀ⲛⲁⲓ.",
+            "ar_cop": "توبه إي بخ︦س︦ إي إهـري إي جون: إنتي فخا نين نوڤي نان إي ڤول خين أوهيريني كاتا بيف ني شتي إن ناي.",
+            "en": "Pray to Christ on our behalf that He may forgive us our sins, in peace, according to His great mercy."
+          },
+          "id": "distribution_sec4_item13",
+          "isHierarch": true,
+          "isOptional": true
+        },
+        {
+          "role": "congregation",
+          "info": "ويختم بـ:",
+          "text": {
+            "ar": "ياربُّ ارحَمْ، ياربُّ ارْحَمْ، ياربُّ بارِكْ. آمين. بارِكوا عليَّ. ها مِطَّانِيَة. اغفِروا لي. قُلِ البرَكة.",
+            "cop": "Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ: Ⲕⲩⲣⲓⲉ ⲉⲩⲗⲟⲅⲏⲥⲟⲛ ⲁ̀ⲙⲏⲛ. Ⲥⲙⲟⲩ ⲉ̀ⲣⲟⲓ: (ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲓ) ⲓⲥ ϯⲙⲉⲧⲁⲛⲟⲓⲁ: ⲭⲱ ⲛⲏⲓ ⲉ̀ⲃⲟⲗ: ϫⲱ ⲙ̀ⲡⲓⲥ̀ⲙⲟⲩ.",
+            "ar_cop": "كيريي إي ليإِسون: كيريي إي ليإِسون: كيريي إيڤلوجيسون آمين. زمو إي روي: (إزمو إي روي) إيس تي ميت أنويا: خو ني إي ڤول: جو إمبي إزمو.",
+            "en": "Lord have mercy. Lord have mercy. Lord bless us. Amen. Bless me. Bless me. Lo, the repentance (metanoia). Forgive me. Say the blessing."
+          },
+          "id": "distribution_sec4_item14"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "الله يتراءَفُ علينا ويباركُنا، ويظهرُ وجهَه علينا ويرحمنا.",
+            "cop": "Ⲫⲛⲟⲩϯ ⲉϥⲉ̀ϣⲉⲛϩⲏⲧ ϧⲁⲣⲟⲛ ⲉϥⲉ̀ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲛ: ⲉϥⲉ̀ⲟⲩⲱⲛϩ ⲙ̀ⲡⲉϥϩⲟ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲟⲩⲟϩ ⲉϥⲉ̀ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar_cop": "فنوتي إف إشينهيت خارون إف إإزمو إي رون: إف إأوونه إمبيف هو إي إهـري إي جون أووه إف إناي نان.",
+            "en": "May God have compassion upon us, bless us, manifest His face upon us, and have mercy upon us."
+          },
+          "id": "distribution_sec4_item15"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "ياربُّ خلِّص شعبَكَ. بارِكْ ميراثَكَ. ارعهم وارفعهم إلى الأبدِ.",
+            "cop": "Ⲡϭⲟⲓⲥ ⲛⲟϩⲉⲙ ⲙ̀ⲡⲉⲕⲗⲁⲟⲥ: ⲥ̀ⲙⲟⲩ ⲉ̀ⲧⲉⲕⲕ̀ⲗⲏⲣⲟⲛⲟⲙⲓⲁ̀: ⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲙⲱⲟⲩ ϭⲁⲥⲟⲩ ϣⲁ ⲉ̀ⲛⲉϩ.",
+            "ar_cop": "بتشويس نوهيم إمبيك لاوس: إزمو إيتي ك إكليرونوميأَ: آموني إم موو تشاسو شا إي نيه.",
+            "en": "O Lord, save Your people, bless Your inheritance, shepherd them, and raise them up for ever."
+          },
+          "id": "distribution_sec4_item16"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "ارفعْ شأنَ المسيحيين بقوةِ الصليبِ المحيِي.",
+            "cop": "Ϭⲓⲥⲓ ⲙ̀ⲡ̀ⲧⲁⲡ ⲛ̀ⲛⲓⲭⲣⲓⲥⲧⲓⲁⲛⲟⲥ ϩⲓⲧⲉⲛ ⲧ̀ϫⲟⲙ ⲙ̀ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ ⲛ̀ⲣⲉϥⲧⲁⲛϧⲟ.",
+            "ar_cop": "تشيسي إم إبتاب إن ني خريستيانوس هيتين إتجوم إمبي إستاڤروس إن ريف تانخو.",
+            "en": "Exalt the horn of Christians through the power of the life-giving Cross,"
+          },
+          "id": "distribution_sec4_item17"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "بالسؤالاتِ والطلباتِ التي تصنعُها عنا كلَّ حينٍ سيدتُنا، سيدتُنا كلِّنا والدةُ الإلهِ القديسةُ الطاهرةُ مريم.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓϯϩⲟ ⲛⲉⲙ ⲛⲓⲧⲱⲃϩ ⲉ̀ⲧⲉⲥⲓ̀ⲣⲓ ⲙ̀ⲙⲱⲟⲩ ϧⲁⲣⲟⲛ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ: ⲛ̀ϫⲉ ⲧⲉⲛϭⲟⲓⲥ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ ϯⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲁ.",
+            "ar_cop": "هيتين ني تي هو نيم ني توبه إيتي سإِري إم موو خارون إن سيؤي ني ڤين: إن جي تين تشويس إن نيب تيرين تي ثيؤتوكوس إيثواب تي آجيا ماريا.",
+            "en": "through the supplications and prayers which our Lady, the Lady of us all, the holy Theotokos, Saint Mary, makes for us at all times."
+          },
+          "id": "distribution_sec4_item18"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "والثلاثةُ العظماء المنيرون الأطهارُ ميخائيل وغبريال ورافائيل.",
+            "cop": "Ⲛⲉⲙ ⲡⲓϣⲟⲙⲧ ⲛ̀ⲛⲓϣϯ ⲛ̀ⲣⲉϥⲉⲣⲟⲩⲱⲓⲛⲓ ⲉⲑⲟⲩⲁⲃ: Ⲙⲓⲭⲁⲏⲗ ⲛⲉⲙ Ⲅⲁⲃⲣⲓⲏⲗ ⲛⲉⲙ Ⲣⲁⲫⲁⲏⲗ.",
+            "ar_cop": "نيم بي شومت إن ني شتي إن ريف إيروويني إيثواب: ميخايل نيم غابرييل نيم رافايل.",
+            "en": "And [through the supplications and prayers of] the three great holy luminaries Michael, Gabriel, and Raphael;"
+          },
+          "id": "distribution_sec4_item19"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "والأربعةُ الحيوانات غير المتجسدين، والأربعةُ والعشرون قسيساً، وكلُّ الطغماتِ السمائيةِ.",
+            "cop": "Ⲛⲉⲙ ⲡⲓϥ̀ⲧⲱⲟⲩ ⲛ̀ⲍⲱⲟⲛ ⲛ̀ⲁⲥⲱⲙⲁⲧⲟⲥ: ⲛⲉⲙ ⲡⲓϫⲱⲧ ϥ̀ⲧⲱⲟⲩ ⲙ̀ⲡ̀ⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲧⲏⲣⲟⲩ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ.",
+            "ar_cop": "نيم بي إفتوو إن زوون إن أسوماتوس: نيم بي جوت إفتوو إم إبريسڤيتيروس: نيم ني تاغما تيرو إن إي بو رانيون.",
+            "en": "the four incorporeal living creatures; the twenty-four presbyters; all the heavenly orders;"
+          },
+          "id": "distribution_sec4_item20"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "والقديسُ يوحنا المعمدان، والمائة والأربعة والأربعون آلفاً، وسادتي الآباء الرسل، والثلاثةُ الفِتْيَةِ القديسين، والقديسُ استفانوس.",
+            "cop": "Ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ: ⲛⲉⲙ ⲡⲓⲣ︦ⲙ︦ⲇ︦ (ϣⲉ ϩ̀ⲙⲉ ϥ̀ⲧⲱⲟⲩ) ⲛ̀ϣⲟ: ⲛⲉⲙ ⲛⲁϭⲟⲓⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲛⲉⲙ ⲡⲓⲅ︦ ⲛ̀ⲁ̀ⲗⲟⲩ ⲛ̀ⲁ̀ⲅⲓⲟⲥ: ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲥⲧⲉⲫⲁⲛⲟⲥ.",
+            "ar_cop": "نيم بي آجيوس إيواننيس بي ريف تي أومس: نيم بي ر︦م︦ذ︦ (شي إهمي إفتوو) إن شو: نيم ناتشويس إن إيوتي إن آبوستولوس: نيم بي غ︦ إن آلو إن آجيوس: نيم بي آجيوس ستيفانوس.",
+            "en": "Saint John the Baptist; the hundred and forty-four thousand; my lords and fathers the apostles; the three holy youths; Saint Stephen;"
+          },
+          "id": "distribution_sec4_item21"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "وناظرُ الإلهِ الإنجيلي مرقس الرسول القديس والشهيد.",
+            "cop": "Ⲛⲉⲙ ⲡⲓⲑⲉⲱ̀ⲣⲓⲙⲟⲥ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲟϩ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ.",
+            "ar_cop": "نيم بي ثيؤريموس إن إيڤانجيليستيس ماركوس بي آبوستولوس إيثواب أووه إم مارتيروس.",
+            "en": "the beholder-of-God, the Evangelist Mark, the holy apostle and martyr;"
+          },
+          "id": "distribution_sec4_item22"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "والقديسُ جرجس، والقديسُ تادرس، وفيلوباتير مرقوريوس، والقديسُ أبامينا، وكلُّ مصافِ الشهداء.",
+            "cop": "Ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲅⲉⲱⲣⲅⲓⲟⲥ: ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲑⲉⲟ̀ⲇⲱⲣⲟⲥ: ⲛⲉⲙ Ⲫⲓⲗⲟⲡⲁⲧⲏⲣ Ⲙⲁⲣⲕⲟⲩⲣⲓⲟⲥ: ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲡⲁ Ⲙⲏⲛⲁ: ⲛⲉⲙ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ.",
+            "ar_cop": "نيم بي آجيوس جيورجيوس: نيم بي آجيوس ثيؤذوروس: نيم فيلوباتير ماركوريوس: نيم بي آجيوس آبا مينا: نيم إبخوروس تيرف إن تي ني مارتيروس.",
+            "en": "Saint George; Saint Theodore; Philopater Mercurius; Saint Abba Mina; and the whole choir of the martyrs;"
+          },
+          "id": "distribution_sec4_item23"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "وأبونا الصديقُ العظيمُ أنبا أنطونيوس، والبار أنبا بولا، والثلاثةُ أنبا مقارات القديسون.",
+            "cop": "Ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲇⲓⲕⲉⲟⲥ ⲡⲓⲛⲓϣϯ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ: ⲛⲉⲙ ⲡⲓⲑ̀ⲙⲏⲓ ⲁⲃⲃⲁ Ⲡⲁⲩⲗⲉ: ⲛⲉⲙ ⲡⲓϣⲟⲙⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲁⲕⲁⲣⲓ.",
+            "ar_cop": "نيم بين إيوت إن ذيكيوس بي ني شتي أبڤا أندونيوس: نيم بي إثمي أبڤا باڤلي: نيم بي شومت إيثواب أبڤا ماكاري.",
+            "en": "our righteous father, the great Abba Anthony; the righteous Abba Paul; the three saints Abba Macarii;"
+          },
+          "id": "distribution_sec4_item24"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "وأبونا أنبا يوحنا، وأبونا أنبا بيشوي، وأبونا أنبا بولا الطموهي، وأبوانا الروميان مكسيموس ودوماديوس، وأبونا أنبا موسى، والتسعةُ والأربعون شهيداً.",
+            "cop": "Ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ: ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ: ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲡⲁⲩⲗⲉ ⲡⲓⲣⲉⲙⲧⲁⲙⲙⲟϩ: ⲛⲉⲙ ⲛⲉⲛⲓⲟϯ ⲛ̀ⲣⲱⲙⲉⲟⲥ Ⲙⲁⲝⲓⲙⲟⲥ ⲛⲉⲙ Ⲇⲟⲙⲉⲧⲓⲟⲥ: ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲙⲟⲩⲥⲏ: ⲛⲉⲙ ⲡⲓⲙ︦ⲑ︦ (ϩ̀ⲙⲉ ⲯⲓⲧ) ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ.",
+            "ar_cop": "نيم بين إيوت أبڤا إيواننيس: نيم بين إيوت أبڤا بيشوي: نيم بين إيوت أبڤا باڤلي بي ريمتامموه: نيم نين إيوتي إن روميوس ماكسيموس نيم ذوميتيوس: نيم بين إيوت أبڤا موسي: نيم بي م︦ث︦ (إهمي بسيت) إم مارتيروس.",
+            "en": "our father Abba John; our father Abba Pishoy; our father Abba Paul of Tammoh; our Roman fathers Maximus and Dometius; our father Abba Moses; the Forty-nine Martyrs;"
+          },
+          "id": "distribution_sec4_item25"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "وكلُّ مصافِ لُبَّاسِ الصليبِ والأبرارُ والصديقون، وجميعُ العذارى الحكيمات، وملاكُ هذا اليوم المبارك.",
+            "cop": "Ⲛⲉⲙ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ: ⲛⲉⲙ ⲛⲓⲑ̀ⲙⲏⲓ ⲛⲉⲙ ⲛⲓⲇⲓⲕⲉⲟⲥ: ⲛⲉⲙ ⲛⲓⲥⲁⲃⲉⲩ ⲧⲏⲣⲟⲩ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ: ⲛⲉⲙ ⲡ̀ⲁⲅⲅⲉⲗⲟⲥ ⲛ̀ⲧⲉ ⲡⲁⲓⲉ̀ϩⲟⲟⲩ ⲉⲧⲥ̀ⲙⲁⲣⲱⲟⲩⲧ.",
+            "ar_cop": "نيم إبخوروس تيرف إن تي ني إستاڤروفوروس: نيم ني إثمي نيم ني ذيكيوس: نيم ني ساڤيڤ تيرو إم بارثينوس: نيم إبأنجيلوس إن تي بايإِهوو إت إسمارووت.",
+            "en": "the whole choir of the cross-bearers; the just; the righteous; all the wise virgins; the angel of this blessed day;"
+          },
+          "id": "distribution_sec4_item26"
+        },
+        {
+          "role": "priest",
+          "info": "ههنا يذكر اسم صاحب الكنيسة وقديسي اليوم ثم يقول:",
+          "text": {
+            "ar": "وبركةُ والدةِ الإلهِ القديسةِ الطاهرةِ مريم أولاً وآخراً.",
+            "cop": "Ⲛⲉⲙ ⲡⲓⲥ̀ⲙⲟⲩ ⲛ̀ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ ϯⲁ̀ⲅⲓⲁ̀ Ⲙⲁⲣⲓⲁ ⲛ̀ϣⲟⲣⲡ ⲛⲉⲙ ϧⲁⲉ̀.",
+            "ar_cop": "نيم بي إزمو إن تي ثيؤتوكوس إيثواب تي آجيأَ ماريا إن شورب نيم خاإِ.",
+            "en": "and the blessing of the holy Theotokos, Saint Mary, first and last."
+          },
+          "id": "distribution_sec4_item27"
+        },
+        {
+          "role": "priest",
+          "info": "ثم يكمل:",
+          "text": {
+            "ar": "بَرَكَتُهم المقدسةُ، ونعمتُهم، وقوَّتُهم، وهبتُهم، ومحبتُهم، ومعونتُهم تكونُ معنا كُلِّنا إلى الأبدِ. آمين.",
+            "cop": "Ⲉⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ⲉⲑⲟⲩⲁⲃ ⲛⲉⲙ ⲡⲟⲩϩ̀ⲙⲟⲧ ⲛⲉⲙ ⲧⲟⲩϫⲟⲙ ⲛⲉⲙ ⲧⲟⲩⲭⲁⲣⲓⲥ ⲛⲉⲙ ⲧⲟⲩⲁ̀ⲅⲁⲡⲏ ⲛⲉⲙ ⲧⲟⲩⲃⲟⲏ̀ⲑⲓⲁ̀ ϣⲱⲡⲓ ⲛⲉⲙⲁⲛ ⲧⲏⲣⲉⲛ ϣⲁ ⲉ̀ⲛⲉϩ: ⲁ̀ⲙⲏⲛ.",
+            "ar_cop": "إيري بو إزمو إيثواب نيم بو إهموت نيم تو جوم نيم تو خاريس نيم تو آغابي نيم تو ڤوإِثيأَ شوبي نيمان تيرين شا إي نيه: آمين.",
+            "en": "May their holy blessing, their grace, their power, their gift, their love, and their help be with us all for ever. Amen."
+          },
+          "id": "distribution_sec4_item28"
+        },
+        {
+          "role": "priest",
+          "info": "ويرش الكاهن الشعب ويقول:",
+          "text": {
+            "ar": "أيها المسيحُ إلهُنا.",
+            "cop": "Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ.",
+            "ar_cop": "بي إخريستوس بيننوتي.",
+            "en": "O Christ our God—"
+          },
+          "id": "distribution_sec4_item29"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "آمين يكونُ.",
+            "cop": "Ⲁⲙⲏⲛ ⲉⲥⲉ̀ϣⲱⲡⲓ.",
+            "ar_cop": "أمين إيسإِشوبي.",
+            "en": "Amen. So be it."
+          },
+          "id": "distribution_sec4_item30"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "يا ملكَ السلامِ، أعطِنا سلامَكَ، قرر لنا سلامَكَ، واغفر لنا خطايانا. لأن لكَ القوةَ والمجدَ والبركةَ والعزة إلى الأبد. آمين.",
+            "cop": "Ⲡⲟⲩⲣⲟ ⲛ̀ⲧⲉ ϯϩⲓⲣⲏⲛⲏ: ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ⲥⲉⲙⲛⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ: ϫⲉ ⲑⲱⲕ ⲧⲉ ϯϫⲟⲙ ⲛⲉⲙ ⲡⲓⲱ̀ⲟⲩ ⲛⲉⲙ ⲡⲓⲥ̀ⲙⲟⲩ ⲛⲉⲙ ⲡⲓⲁ̀ⲙⲁϩⲓ ϣⲁ ⲉ̀ⲛⲉϩ: ⲁ̀ⲙⲏⲛ.",
+            "ar_cop": "بورو إن تي تي هيريني: موي نان إنتي كهيريني: سيمني نان إنتي كهيريني: خا نين نوڤي نان إي ڤول: جي ثوك تي تي جوم نيم بي أوو نيم بي إزمو نيم بي آماهي شا إي نيه: آمين.",
+            "en": "O King of peace, grant us Your peace, establish for us Your peace, and forgive us our sins. For Yours is the power, the glory, the blessing, and the might, for ever. Amen."
+          },
+          "id": "distribution_sec4_item31"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "اللهُمَّ اجعلْنا مُستحقينَ أن نقولَ بشكرٍ:",
+            "cop": "Ⲁⲣⲓⲧⲉⲛ ⲛ̀ⲉⲙⲡ̀ϣⲁ ⲛ̀ϫⲟⲥ ϧⲉⲛ ⲟⲩϣⲉⲡϩ̀ⲙⲟⲧ:",
+            "ar_cop": "أريتين إن إيم إبشا إن جوس خين أوشيب إهموت:",
+            "en": "Make us worthy to pray thankfully:"
+          },
+          "id": "distribution_sec4_item32"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "أبانا الذي في السماواتِ ليتقدسِ اسمُكَ،",
+            "cop": "Ϫⲉ Ⲡⲉⲛⲓⲱⲧ ⲉⲧ ϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ:",
+            "ar_cop": "جي بينيوت إيت خين ني فيؤي: ماريف تو ڤو إن جي بيك ران:",
+            "en": "Our Father who art in heaven, hallowed be Thy name."
+          },
+          "id": "distribution_sec4_item33"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "ليأتِ ملكوتُكَ، لتكُن مشيئتُكَ، كما في السماءِ كذلكَ على الأرضِ،",
+            "cop": "Ⲙⲁⲣⲉⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ: ⲡⲉⲧⲉϩⲛⲁⲕ ⲙⲁⲣⲉϥϣⲱⲡⲓ: ⲙ̀ⲫ̀ⲣⲏϯ ϧⲉⲛ ⲧ̀ⲫⲉ ⲛⲉⲙ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ:",
+            "ar_cop": "ماريسإِ إن جي تيك ميت أورو: بيتيهناك ماريف شوبي: إم إفريتي خين إتفي نيم هيجين بي كاهي:",
+            "en": "Thy kingdom come, Thy will be done, on earth as it is in heaven."
+          },
+          "id": "distribution_sec4_item34"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "خبزَنا الذي للغدِّ أعطِنا اليومَ، واغفِرْ لنا ذنوبَنا كما نغفِرُ نحنُ أيضاً للمُذنبينَ إلينا، ولا تُدخِلنا في تجرِبةٍ لكِنْ نجِّنا مِنَ الشريرِ،",
+            "cop": "Ⲡⲉⲛⲱⲓⲕ ⲛ̀ⲧⲉ ⲣⲁⲥϯ ⲙⲏⲓϥ ⲛⲁⲛ ⲙ̀ⲫⲟⲟⲩ: ⲟⲩⲟϩ ⲭⲁ ⲛⲏⲉ̀ⲧⲉⲣⲟⲛ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ: ⲙ̀ⲫ̀ⲣⲏϯ ϩⲱⲛ ⲛ̀ⲧⲉⲛⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲏⲉ̀ⲧⲉ ⲟⲩⲟⲛ ⲛ̀ⲧⲁⲛ ⲉ̀ⲣⲱⲟⲩ: ⲟⲩⲟϩ ⲙ̀ⲡⲉⲣⲉⲛⲧⲉⲛ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲣⲁⲥⲙⲟⲥ ⲁⲗⲗⲁ ⲛⲁϩⲙⲉⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.",
+            "ar_cop": "بينويك إن تي راستي ميف نان إم فوو: أووه خا ني إت إيرون نان إي ڤول: إم إفريتي هون إنتي نخو إي ڤول إن ني إت إي أوون إنتا ن إي روو: أووه إم بيريندين إي خون إي بي رازموس أللا ناهمين إي ڤول ها بي بيتهوو.",
+            "en": "Give us this day our daily bread and forgive us our trespasses, as we forgive those who trespass against us and lead us not into temptation, but deliver us from the evil one."
+          },
+          "id": "distribution_sec4_item35"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "بالمسيحِ يسوعَ ربِّنا. لأنَّ لكَ المُلكَ والقوةَ والمجدَ إلى الأبدِ. آمين.",
+            "cop": "Ϧⲉⲛ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲉⲛϭⲟⲓⲥ: ϫⲉ ⲑⲱⲕ ⲧⲉ ϯⲙⲉⲧⲟⲩⲣⲟ ⲛⲉⲙ ϯϫⲟⲙ ⲛⲉⲙ ⲡⲓⲱ̀ⲟⲩ ϣⲁ ⲉ̀ⲛⲉϩ: ⲁ̀ⲙⲏⲛ.",
+            "ar_cop": "خين بي إخريستوس إييسوس بينتشويس: جي ثوك تي تي ميت أورو نيم تي جوم نيم بي أوو شا إي نيه: آمين.",
+            "en": "In Christ Jesus our Lord. For Thine is the kingdom, and the power, and the glory, forever. Amen."
+          },
+          "id": "distribution_sec4_item36"
+        },
+        {
+          "role": "priest",
+          "info": "ثم يصرف الشعب بسلام قائلا هذا التسريح:",
+          "text": {
+            "ar": "نعمةُ ربِّنا وإلهِنا ومخلِّصِنا يسوع المسيح مع جميعِكم.",
+            "cop": "Ⲏ ⲭⲁⲣⲓⲥ ⲧⲟⲩ Ⲕⲩⲣⲓⲟⲩ ⲇⲉ ⲕⲉ Ⲑⲉⲟⲩ ⲕⲉ ⲥⲱⲧⲏⲣⲟⲥ ⲏ̀ⲙⲱⲛ Ⲓⲏⲥⲟⲩ Ⲭⲣⲓⲥⲧⲟⲩ ⲙⲉⲧⲁ ⲡⲁⲛⲧⲱⲛ ⲩ̀ⲙⲱⲛ.",
+            "ar_cop": "إي خاريس تو كيريو ذي كي ثيو كي سوتيروس إيمون إييسو خريستو ميت أ باندون إيمون.",
+            "en": "The grace of our Lord, God, and Savior Jesus Christ be with you all."
+          },
+          "id": "distribution_sec4_item37"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "امضوا بسلام، الربُّ معكم.",
+            "cop": "Ⲙⲁϣⲉⲛⲱⲧⲉⲛ ϧⲉⲛ ⲟⲩϩⲓⲣⲏⲛⲏ: Ⲡϭⲟⲓⲥ ⲛⲉⲙⲱⲧⲉⲛ.",
+            "ar_cop": "ماشينوتين خين أوهيريني: بتشويس نيموتين.",
+            "en": "Go in peace. The Lord be with you."
+          },
+          "id": "distribution_sec4_item38"
+        },
+        {
+          "role": "priest",
+          "info": "أو يقول:",
+          "text": {
+            "ar": "محبةُ اللهِ الآبِ، ونعمةُ الابنِ الوحيد، ربِّنا وإلهنا ومخلِّصِنَا يسوعَ المسيح، وشركةُ وموهبةُ الروحِ القدسِ تكونُ مع جميعِكم.",
+            "cop": "Ⲏ ⲁ̀ⲅⲁⲡⲏ ⲧⲟⲩ Ⲑⲉⲟⲩ ⲕⲉ Ⲡⲁⲧⲣⲟⲥ: ⲕⲉ ⲏ̀ ⲭⲁⲣⲓⲥⲧⲟⲩ ⲙⲟⲛⲟⲅⲉⲛⲟⲩⲥ Ⲩⲓⲟⲩ Ⲕⲩⲣⲓⲟⲩ ⲇⲉ ⲕⲉ Ⲑⲉⲟⲩ ⲕⲉ ⲥⲱⲧⲏⲣⲟⲥ ⲏ̀ⲙⲱⲛ: Ⲓⲏⲥⲟⲩ Ⲭⲣⲓⲥⲧⲟⲩ: ⲕⲉ ⲏ̀ ⲕⲟⲓⲛⲱⲛⲓⲁ̀ ⲕⲉ ⲏ̀ ⲇⲱⲣⲉⲁ̀ ⲧⲟⲩ ⲁ̀ⲅⲓⲟⲩ Ⲡⲛⲉⲩⲙⲁⲧⲟⲥ: ⲓ̀ⲏ̀ ⲙⲉⲧⲁ ⲡⲁⲛⲧⲱⲛ ⲩ̀ⲙⲱⲛ.",
+            "ar_cop": "إي آغابي تو ثيو كي باتروس: كي إي خاريستو مونوجينوس إييو كيريو ذي كي ثيو كي سوتيروس إيمون: إييسو خريستو: كي إي كوينونيأَ كي إي ذوريأَ تو آجيو بنيڤماتوس: إيإِ ميت أ باندون إيمون.",
+            "en": "The love of God the Father; the grace of the only-begotten Son, our Lord, God, and Savior Jesus Christ; and the communion and gift of the Holy Spirit be with you all."
+          },
+          "id": "distribution_sec4_item39"
+        },
+        {
+          "role": "priest",
+          "text": {
+            "ar": "امضوا بسلامٍ، سلامُ الربِّ مع جميعِكم. أمين.",
+            "cop": "Ⲙⲁϣⲉⲛⲱⲧⲉⲛ ϧⲉⲛ ⲟⲩϩⲓⲣⲏⲛⲏ: ⲧ̀ϩⲓⲣⲏⲛⲏ ⲙ̀Ⲡϭⲟⲓⲥ ⲛⲉⲙⲱⲧⲉⲛ ⲧⲏⲣⲟⲩ: ⲁ̀ⲙⲏⲛ.",
+            "ar_cop": "ماشينوتين خين أوهيريني: إتهيريني إم بتشويس نيموتين تيرو: آمين.",
+            "en": "Go in peace. The peace of the Lord be with you all. Amen."
+          },
+          "id": "distribution_sec4_item40"
+        },
+        {
+          "role": "congregation",
+          "text": {
+            "ar": "ولروحك أيضاً.",
+            "cop": "Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+            "ar_cop": "كي تو إبنيڤماتي سو.",
+            "en": "And with your spirit."
+          },
+          "id": "distribution_sec4_item41"
+        }
+      ]
+    }
+  ]
+}

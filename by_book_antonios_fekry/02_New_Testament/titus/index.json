@@ -1,0 +1,21 @@
+{
+  "book_id": 59,
+  "book_title": "تفسير الرسالة إلى تيطس",
+  "testament": "New Testament",
+  "chapters_count": 3,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "السلام الرسولي"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "تعاليم للشيوخ."
+    },
+    {
+      "chapter_id": 3,
+      "topic": "الخضوع للهيئات الحاكمة"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "book_id": 62,
+  "book_title": "تفسير الرسالة إلى العبرانيين",
+  "testament": "New Testament",
+  "chapters_count": 13,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "المسيح والأنبياء"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "المسيح والملائكة"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "المسيح وموسى"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "المسيح ويشوع"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "المسيح وهرون"
+    },
+    {
+      "chapter_id": 6,
+      "topic": ""
+    },
+    {
+      "chapter_id": 7,
+      "topic": ""
+    },
+    {
+      "chapter_id": 8,
+      "topic": "المسيح رئيس الكهنة السماوي"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "الخدمة السمائية"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "الدخول إلى الأقداس السمائية"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "الإيمان"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "الجهاد"
+    },
+    {
+      "chapter_id": 13,
+      "topic": "وصايا ختامية"
+    }
+  ]
+}

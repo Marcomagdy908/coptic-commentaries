@@ -1,0 +1,73 @@
+{
+  "book_id": 45,
+  "book_title": "تفسير إنجيل مرقس",
+  "testament": "New Testament",
+  "chapters_count": 16,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "بدء الخدمة"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "الخدمة المقَاومة"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "العمل غير المنقطع"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "البذور والزرع"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "سلطانه على الأرواح النجسة والموت"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "اتجاهات نحو شخص المسيح"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "الحياة الداخلية"
+    },
+    {
+      "chapter_id": 8,
+      "topic": ""
+    },
+    {
+      "chapter_id": 9,
+      "topic": "الملكوت العملي"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "الطريق الصعب"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "دخول أورشليم"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "مقاومته في أورشليم"
+    },
+    {
+      "chapter_id": 13,
+      "topic": "علامات المنتهى"
+    },
+    {
+      "chapter_id": 14,
+      "topic": "الإعداد للصليب"
+    },
+    {
+      "chapter_id": 15,
+      "topic": "أحداث الصليب"
+    },
+    {
+      "chapter_id": 16,
+      "topic": "أحداث القيامة"
+    }
+  ]
+}

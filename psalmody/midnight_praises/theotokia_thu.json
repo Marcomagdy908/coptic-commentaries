@@ -1,0 +1,166 @@
+{
+  "id": "cr_theotokia_thu",
+  "category": "daily_theotokia",
+  "titleAr": "ثيؤطوكية وإبصالية يوم الخميس (نغمة واطس)",
+  "titleCop": "Ϯⲑⲉⲟ̀ⲧⲟⲕⲓⲁ",
+  "titleEn": "Theotokia & Psali - Thursday",
+  "dayOfWeek": 4,
+  "tune": "واطس",
+  "sections": [
+    {
+      "order": 1,
+      "sectionKey": "the_thursday_theotokia_1",
+      "title": "ثاؤطوكية يوم الخميس (1)",
+      "titleEn": "The Thursday Theotokia (1)",
+      "items": [
+        815,
+        816,
+        817,
+        818
+      ]
+    },
+    {
+      "order": 2,
+      "sectionKey": "the_thursday_theotokia_2",
+      "title": "ثاؤطوكية يوم الخميس (2)",
+      "titleEn": "The Thursday Theotokia (2)",
+      "items": [
+        819,
+        820,
+        821,
+        822,
+        823,
+        818
+      ]
+    },
+    {
+      "order": 3,
+      "sectionKey": "the_thursday_theotokia_3",
+      "title": "ثاؤطوكية يوم الخميس (3)",
+      "titleEn": "The Thursday Theotokia (3)",
+      "items": [
+        824,
+        825,
+        826,
+        827,
+        828,
+        829,
+        830,
+        818
+      ]
+    },
+    {
+      "order": 4,
+      "sectionKey": "the_thursday_theotokia_4",
+      "title": "ثاؤطوكية يوم الخميس (4)",
+      "titleEn": "The Thursday Theotokia (4)",
+      "items": [
+        831,
+        832,
+        833,
+        834,
+        835,
+        836,
+        837,
+        818
+      ]
+    },
+    {
+      "order": 5,
+      "sectionKey": "the_thursday_theotokia_5",
+      "title": "ثاؤطوكية يوم الخميس (5)",
+      "titleEn": "The Thursday Theotokia (5)",
+      "items": [
+        838,
+        839,
+        840,
+        841,
+        842,
+        843,
+        844,
+        818
+      ]
+    },
+    {
+      "order": 6,
+      "sectionKey": "the_thursday_theotokia_6",
+      "title": "ثاؤطوكية يوم الخميس (6)",
+      "titleEn": "The Thursday Theotokia (6)",
+      "items": [
+        845,
+        846,
+        847,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853,
+        818
+      ]
+    },
+    {
+      "order": 7,
+      "sectionKey": "the_thursday_theotokia_7",
+      "title": "ثاؤطوكية يوم الخميس (7)",
+      "titleEn": "The Thursday Theotokia (7)",
+      "items": [
+        854,
+        855,
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862,
+        818
+      ]
+    },
+    {
+      "order": 8,
+      "sectionKey": "the_thursday_theotokia_8",
+      "title": "ثاؤطوكية يوم الخميس (8)",
+      "titleEn": "The Thursday Theotokia (8)",
+      "items": [
+        863,
+        864,
+        865,
+        818
+      ]
+    },
+    {
+      "order": 9,
+      "sectionKey": "the_thursday_theotokia_9",
+      "title": "ثاؤطوكية يوم الخميس (9)",
+      "titleEn": "The Thursday Theotokia (9)",
+      "items": [
+        866,
+        867,
+        868,
+        869,
+        870,
+        871,
+        818
+      ]
+    },
+    {
+      "order": 10,
+      "sectionKey": "the_watos_lobsh",
+      "title": "لبش واطس",
+      "titleEn": "The Watos Lobsh",
+      "items": [
+        872,
+        873,
+        874,
+        875,
+        876,
+        877,
+        878,
+        879,
+        249,
+        250
+      ]
+    }
+  ]
+}

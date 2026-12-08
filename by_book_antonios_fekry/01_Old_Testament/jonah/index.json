@@ -1,0 +1,25 @@
+{
+  "book_id": 36,
+  "book_title": "تفسير سفر يونان",
+  "testament": "Old Testament",
+  "chapters_count": 4,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "يونان في البحر الثائر"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "يونان في جوف الحوت"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "يونان في نينوى"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "يونان شرقي المدينة"
+    }
+  ]
+}

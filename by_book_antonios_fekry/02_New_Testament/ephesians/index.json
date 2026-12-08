@@ -1,0 +1,33 @@
+{
+  "book_id": 51,
+  "book_title": "تفسير الرسالة إلى أفسس",
+  "testament": "New Testament",
+  "chapters_count": 6,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "البركة الرسولية"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "القيامة وسرّ المصالحة مع الله"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "سرّ المسيح ودعوة الأمم"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "المحبة ووحدانية الروح"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "الامتثال بالله \"المحبة الباذلة\""
+    },
+    {
+      "chapter_id": 6,
+      "topic": "العلاقات الوالدية"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "cr_theotokia_tue",
+  "category": "daily_theotokia",
+  "titleAr": "ثيؤطوكية وإبصالية يوم الثلاثاء (نغمة آدام)",
+  "titleCop": "Ϯⲑⲉⲟ̀ⲧⲟⲕⲓⲁ",
+  "titleEn": "Theotokia & Psali - Tuesday",
+  "dayOfWeek": 2,
+  "tune": "آدام",
+  "sections": [
+    {
+      "order": 1,
+      "sectionKey": "the_tuesday_theotokia_1",
+      "title": "ثاؤطوكية يوم الثلاثاء (1)",
+      "titleEn": "The Tuesday Theotokia (1)",
+      "items": [
+        720,
+        721,
+        722,
+        723,
+        724
+      ]
+    },
+    {
+      "order": 2,
+      "sectionKey": "the_tuesday_theotokia_2",
+      "title": "ثاؤطوكية يوم الثلاثاء (2)",
+      "titleEn": "The Tuesday Theotokia (2)",
+      "items": [
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731,
+        732,
+        733
+      ]
+    },
+    {
+      "order": 3,
+      "sectionKey": "the_tuesday_theotokia_3",
+      "title": "ثاؤطوكية يوم الثلاثاء (3)",
+      "titleEn": "The Tuesday Theotokia (3)",
+      "items": [
+        734,
+        735,
+        736,
+        737,
+        738,
+        724
+      ]
+    },
+    {
+      "order": 4,
+      "sectionKey": "the_tuesday_theotokia_4",
+      "title": "ثاؤطوكية يوم الثلاثاء (4)",
+      "titleEn": "The Tuesday Theotokia (4)",
+      "items": [
+        739,
+        740,
+        741,
+        742,
+        743,
+        744,
+        745,
+        746,
+        747,
+        748,
+        749,
+        750,
+        751,
+        724
+      ]
+    },
+    {
+      "order": 5,
+      "sectionKey": "the_tuesday_theotokia_5",
+      "title": "ثاؤطوكية يوم الثلاثاء (5)",
+      "titleEn": "The Tuesday Theotokia (5)",
+      "items": [
+        752,
+        753,
+        754,
+        755,
+        756,
+        757,
+        724
+      ]
+    },
+    {
+      "order": 6,
+      "sectionKey": "the_tuesday_theotokia_6",
+      "title": "ثاؤطوكية يوم الثلاثاء (6)",
+      "titleEn": "The Tuesday Theotokia (6)",
+      "items": [
+        758,
+        759,
+        760,
+        724
+      ]
+    },
+    {
+      "order": 7,
+      "sectionKey": "the_tuesday_theotokia_7",
+      "title": "ثاؤطوكية يوم الثلاثاء (7)",
+      "titleEn": "The Tuesday Theotokia (7)",
+      "items": [
+        761,
+        762,
+        724
+      ]
+    },
+    {
+      "order": 8,
+      "sectionKey": "the_adam_lobsh",
+      "title": "اللبش آدام",
+      "titleEn": "The Adam Lobsh",
+      "items": [
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770
+      ]
+    }
+  ]
+}

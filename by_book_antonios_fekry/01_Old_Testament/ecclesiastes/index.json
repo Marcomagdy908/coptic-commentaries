@@ -1,0 +1,57 @@
+{
+  "book_id": 21,
+  "book_title": "تفسير سفر الجامعة",
+  "testament": "Old Testament",
+  "chapters_count": 12,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "شهادة الطبيعة"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "بطلان مباهج العالم"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "شهادة العالم"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "شهادة المجتمع"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "الجامعة 5"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "الجامعة 6"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "الاستعداد الحكيم للأبدية"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "السلوك الحكيم الهادف"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "الحكمة ووليمة العرس"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "الحذر حتى من الصغائر"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "الجهاد المملوء حبًا"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "الجهاد المبكر"
+    }
+  ]
+}

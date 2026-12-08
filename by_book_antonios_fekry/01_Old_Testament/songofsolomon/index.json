@@ -1,0 +1,41 @@
+{
+  "book_id": 22,
+  "book_title": "تفسير سفر نشيد الأنشاد",
+  "testament": "Old Testament",
+  "chapters_count": 8,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "المسيا المتألم."
+    },
+    {
+      "chapter_id": 2,
+      "topic": "الأصحاح 2"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "عقد أملاك مشترك"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "أما اختياره جبل جلعاد فلأسباب كثيرة"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "الأصحاح 5"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "حديث العريس مع عروسه في الحديقة"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "أما اختيار مدينة حشبون فلأسباب كثيرة منها"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "شهادة العالم له"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "book_id": 14,
+  "book_title": "تفسير سفر عزرا",
+  "testament": "Old Testament",
+  "chapters_count": 10,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "الجالس على العرش"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "موكب العائدين المتهللين"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "عزرا 3"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "عزرا 4"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "إصلاح داخلي وعودة للبناء"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "داريوس يحث على بناء بيت الله"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "إرسال عزرا"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "انطلاق الفوج الثاني"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "صلاة مثالية"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "توبة عملية"
+    }
+  ]
+}

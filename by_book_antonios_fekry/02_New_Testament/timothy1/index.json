@@ -1,0 +1,33 @@
+{
+  "book_id": 60,
+  "book_title": "تفسير الرسالة الأولى إلى تيموثاوس",
+  "testament": "New Testament",
+  "chapters_count": 6,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "البركة الرسولية"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "الصلاة من أجل كل البشرية"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "سمات الأسقف"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "الارتداد عن الإيمان"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "توجيه كل فئة"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "وصايا للعبيد"
+    }
+  ]
+}

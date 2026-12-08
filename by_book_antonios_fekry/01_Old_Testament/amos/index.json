@@ -1,0 +1,45 @@
+{
+  "book_id": 32,
+  "book_title": "تفسير سفر عاموس",
+  "testament": "Old Testament",
+  "chapters_count": 9,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "دينونة الأمم المجاورة"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "دينونة إسرائيل ويهوذا"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "العظة الأولى"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "العظة الثانية"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "العظة الثالثة"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "مجموعة الويلات الثانية"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "الثلاث رؤى الأولى"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "الرؤيا الرابعة"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "رؤيا المذبح"
+    }
+  ]
+}

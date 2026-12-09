@@ -1,13 +1,13 @@
 {
   "book_id": 10,
-  "book_title": "تفسير سفر طوبيت",
+  "book_title": "تفسير سفر طوبيا",
   "testament": "Old Testament",
   "chapters_count": 14,
   "has_intro": true,
   "table_of_contents": [
     {
       "chapter_id": 1,
-      "topic": "سبي طوبيا وحظوته عند الملك"
+      "topic": "سبى طوبيا وحظوته عند الملك"
     },
     {
       "chapter_id": 2,
@@ -39,11 +39,11 @@
     },
     {
       "chapter_id": 9,
-      "topic": "عزريا يسترد المال من غابيلوس ويدعوه للعرس"
+      "topic": "١- عزريا يسترد المال من غابيلوس (ع١-٨"
     },
     {
       "chapter_id": 10,
-      "topic": "ووداع سارة وطوبيا"
+      "topic": "قلق والدى طوبيا – ووداع سارة وطوبيا"
     },
     {
       "chapter_id": 11,
@@ -51,7 +51,7 @@
     },
     {
       "chapter_id": 12,
-      "topic": "عزريا يكشف عن شخصيته"
+      "topic": "١- طوبيا وابنه يقرران مكافأة عزريا (ع١-٥"
     },
     {
       "chapter_id": 13,
@@ -60,6 +60,12 @@
     {
       "chapter_id": 14,
       "topic": "نهاية حياة طوبيا ووصيته الأخيرة"
+    }
+  ],
+  "references": [
+    {
+      "id": 1,
+      "text": "(1) Talent – Weights – Ancient Money by Michelle L. Pendergrass. KJV, Superfine Edition, New Devotional and Explanatory Pictorial Family Bible, Entered according to the Acts of congress, 1879 by J.R. Jones in the office of the Librarian of Congress, Washington."
     }
   ]
 }

@@ -2,197 +2,121 @@
   "book_id": 66,
   "book_title": "تفسير رسالة يوحنا الثانية",
   "chapter_number": 0,
-  "chapter_title": "المقدمة",
-  "topic": "",
+  "chapter_title": "مقدمة السفر",
+  "topic": "مقدمة السفر",
   "chapter_outline": [
     {
       "number": 1,
-      "title": "أولًا: كاتبها",
+      "title": "أولا: كاتبها",
       "verses": ""
     },
     {
       "number": 2,
-      "title": "ثانيا: لمن كُتِبَت",
+      "title": "ثانيا: لمن كتبت",
       "verses": ""
     },
     {
       "number": 3,
-      "title": "ثالثًا: زمن كتابتها",
+      "title": "ثالثاً: زمن كتابتها",
       "verses": ""
     },
     {
       "number": 4,
-      "title": "رابعًا: مكان كتابتها",
+      "title": "رابعاً: مكان كتابتها",
       "verses": ""
     },
     {
       "number": 5,
-      "title": "خامسًا: أغراضها",
+      "title": "خامساً : أغراضها",
       "verses": ""
     },
     {
       "number": 6,
-      "title": "سادسًا: أقسامها",
+      "title": "سادساً : أقسامها",
       "verses": ""
+    },
+    {
+      "number": 7,
+      "title": "تحية رسولية (ع١-٣)",
+      "verses": "ع١-٣"
+    },
+    {
+      "number": 8,
+      "title": "الحق والحب (ع٤-٦)",
+      "verses": "ع٤-٦"
+    },
+    {
+      "number": 9,
+      "title": "تحذير من المضللين (ع٧-١١)",
+      "verses": "ع٧-١١"
+    },
+    {
+      "number": 10,
+      "title": "التقليد الكنسى والختام (ع١٢-١٣)",
+      "verses": "ع١٢-١٣"
     }
   ],
-  "sections_count": 26,
+  "sections_count": 10,
   "sections": [
     {
       "section_title": null,
       "content_type": "شرح",
       "father_name": null,
-      "text": "أولًا: كاتبها"
+      "text": "رسالة يوحنا الرسول الثانية"
     },
     {
       "section_title": null,
       "content_type": "شرح",
       "father_name": null,
-      "text": "ثانيا: لمن كُتِبَت"
+      "text": "مقدمة"
     },
     {
-      "section_title": null,
+      "section_title": "أولا: كاتبها",
       "content_type": "شرح",
       "father_name": null,
-      "text": "ثالثًا: زمن كتابتها"
+      "text": "يوحنا الحبيب تلميذ المسيح، كما هى مُعَنونَة وكما يظهر من أسلوبها وألفاظها التى تتشابه مع إنجيله ومع باقى رسائله."
     },
     {
-      "section_title": null,
+      "section_title": "ثانيا: لمن كتبت",
       "content_type": "شرح",
       "father_name": null,
-      "text": "رابعًا: مكان كتابتها"
+      "text": "لسيدة مختارة، فكلمة \"كيرية\" معناها سيدة، وهى إما شخصية محدَّدة تسمى كيرية أو تشير لأى مؤمنة وأم فى الكنيسة أو ترمز لكنيسة معينة. وعموما فهى مرسلة للمسيحيين فى العالم كله."
     },
     {
-      "section_title": null,
+      "section_title": "ثالثاً: زمن كتابتها",
       "content_type": "شرح",
       "father_name": null,
-      "text": "خامسًا: أغراضها"
+      "text": "فى أواخر حياة القديس يوحنا أى بعد عام ٩٠م."
     },
     {
-      "section_title": null,
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "سادسًا: أقسامها"
-    },
-    {
-      "section_title": "أولًا: كاتبها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "يوحنا الحبيب تلميذ المسيح، كما هي مُعَنْوَنَة وكما يظهر من أسلوبها وألفاظها التي تتشابه مع إنجيله ومع باقي رسائله."
-    },
-    {
-      "section_title": "ثانيا: لمن كُتِبَت",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "لسيدة مختارة، فكلمة \"كيرية\" معناها سيدة، وهي إما شخصية محدَّدة تسمى كيرية أو تشير لأي مؤمنة وأم في الكنيسة أو ترمز لكنيسة معينة. وعمومًا فهي مرسلة للمسيحيين في العالم كله."
-    },
-    {
-      "section_title": "ثالثًا: زمن كتابتها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "في أواخر حياة القديس يوحنا أي بعد عام 90 م."
-    },
-    {
-      "section_title": "رابعًا: مكان كتابتها",
+      "section_title": "رابعاً: مكان كتابتها",
       "content_type": "شرح",
       "father_name": null,
       "text": "أفسس قبل نفيه إلى جزيرة بطمس."
     },
     {
-      "section_title": "خامسًا: أغراضها",
+      "section_title": "خامساً : أغراضها",
       "content_type": "شرح",
       "father_name": null,
-      "text": "الحق الذي هو المسيح موضوع الكرازة."
+      "text": "١- الحق الذى هو المسيح موضوع الكرازة."
     },
     {
-      "section_title": "خامسًا: أغراضها",
+      "section_title": "خامساً : أغراضها",
       "content_type": "شرح",
       "father_name": null,
-      "text": "الحق الذي هو المسيح موضوع الكرازة."
+      "text": "٢- المحبة."
     },
     {
-      "section_title": "خامسًا: أغراضها",
+      "section_title": "خامساً : أغراضها",
       "content_type": "شرح",
       "father_name": null,
-      "text": "المحبة."
+      "text": "٣- تحذير من المضللين."
     },
     {
-      "section_title": "خامسًا: أغراضها",
+      "section_title": "خامساً : أغراضها",
       "content_type": "شرح",
       "father_name": null,
-      "text": "المحبة."
-    },
-    {
-      "section_title": "خامسًا: أغراضها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "تحذير من المضللين."
-    },
-    {
-      "section_title": "خامسًا: أغراضها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "تحذير من المضللين."
-    },
-    {
-      "section_title": "خامسًا: أغراضها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "أهمية التقليد الكنسي."
-    },
-    {
-      "section_title": "خامسًا: أغراضها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "أهمية التقليد الكنسي."
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "تحية رسولية (ع1-3)"
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "تحية رسولية (ع1-3)"
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "الحق والحب (ع4-6)"
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "الحق والحب (ع4-6)"
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "تحذير من المضللين (ع7-11)"
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "تحذير من المضللين (ع7-11)"
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "التقليد الكنسي والختام (ع12-13)"
-    },
-    {
-      "section_title": "سادسًا: أقسامها",
-      "content_type": "شرح",
-      "father_name": null,
-      "text": "التقليد الكنسي والختام (ع12-13)"
+      "text": "٤- أهمية التقليد الكنسى."
     }
   ]
 }

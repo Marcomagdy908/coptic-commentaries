@@ -2,106 +2,278 @@
   "book_id": 26,
   "book_title": "تفسير سفر يشوع بن سيراخ",
   "testament": "Old Testament",
-  "chapters_count": 4,
+  "chapters_count": 51,
   "has_intro": true,
   "table_of_contents": [
     {
       "chapter_id": 1,
-      "topic": "عظمة الشريعة والأنبياء"
+      "topic": "الأصحاح 1"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "الأصحاح 2"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "الأصحاح 3"
     },
     {
       "chapter_id": 4,
-      "topic": "10 ] (ت: 1-11)"
+      "topic": "الأصحاح 4"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "الأصحاح 5"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "الأصحاح 6"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "الأصحاح 7"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "الأصحاح 8"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "الأصحاح 9"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "الأصحاح 10"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "الأصحاح 11"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "الأصحاح 12"
+    },
+    {
+      "chapter_id": 13,
+      "topic": "الأصحاح 13"
+    },
+    {
+      "chapter_id": 14,
+      "topic": "الأصحاح 14"
+    },
+    {
+      "chapter_id": 15,
+      "topic": "الأصحاح 15"
+    },
+    {
+      "chapter_id": 16,
+      "topic": "الأصحاح 16"
+    },
+    {
+      "chapter_id": 17,
+      "topic": "الأصحاح 17"
+    },
+    {
+      "chapter_id": 18,
+      "topic": "الأصحاح 18"
+    },
+    {
+      "chapter_id": 19,
+      "topic": "الأصحاح 19"
+    },
+    {
+      "chapter_id": 20,
+      "topic": "الأصحاح 20"
+    },
+    {
+      "chapter_id": 21,
+      "topic": "الأصحاح 21"
+    },
+    {
+      "chapter_id": 22,
+      "topic": "الأصحاح 22"
+    },
+    {
+      "chapter_id": 23,
+      "topic": "الأصحاح 23"
+    },
+    {
+      "chapter_id": 24,
+      "topic": "الأصحاح 24"
+    },
+    {
+      "chapter_id": 25,
+      "topic": "الأصحاح 25"
+    },
+    {
+      "chapter_id": 26,
+      "topic": "الأصحاح 26"
+    },
+    {
+      "chapter_id": 27,
+      "topic": "الأصحاح 27"
+    },
+    {
+      "chapter_id": 28,
+      "topic": "الأصحاح 28"
+    },
+    {
+      "chapter_id": 29,
+      "topic": "الأصحاح 29"
+    },
+    {
+      "chapter_id": 30,
+      "topic": "الأصحاح 30"
     },
     {
       "chapter_id": 31,
-      "topic": "11 ] (ت: 1-13)"
+      "topic": "الأصحاح 31"
+    },
+    {
+      "chapter_id": 32,
+      "topic": "الأصحاح 32"
+    },
+    {
+      "chapter_id": 33,
+      "topic": "الأصحاح 33"
+    },
+    {
+      "chapter_id": 34,
+      "topic": "الأصحاح 34"
+    },
+    {
+      "chapter_id": 35,
+      "topic": "الأصحاح 35"
+    },
+    {
+      "chapter_id": 36,
+      "topic": "الأصحاح 36"
+    },
+    {
+      "chapter_id": 37,
+      "topic": "الأصحاح 37"
+    },
+    {
+      "chapter_id": 38,
+      "topic": "الأصحاح 38"
+    },
+    {
+      "chapter_id": 39,
+      "topic": "الأصحاح 39"
+    },
+    {
+      "chapter_id": 40,
+      "topic": "الأصحاح 40"
+    },
+    {
+      "chapter_id": 41,
+      "topic": "الأصحاح 41"
+    },
+    {
+      "chapter_id": 42,
+      "topic": "الأصحاح 42"
+    },
+    {
+      "chapter_id": 43,
+      "topic": "الأصحاح 43"
+    },
+    {
+      "chapter_id": 44,
+      "topic": "الأصحاح 44"
+    },
+    {
+      "chapter_id": 45,
+      "topic": "الأصحاح 45"
+    },
+    {
+      "chapter_id": 46,
+      "topic": "الأصحاح 46"
+    },
+    {
+      "chapter_id": 47,
+      "topic": "الأصحاح 47"
+    },
+    {
+      "chapter_id": 48,
+      "topic": "الأصحاح 48"
+    },
+    {
+      "chapter_id": 49,
+      "topic": "الأصحاح 49"
+    },
+    {
+      "chapter_id": 50,
+      "topic": "الأصحاح 50"
     },
     {
       "chapter_id": 51,
-      "topic": "12 ] (ت: 1 - 17)"
+      "topic": "الأصحاح 51"
     }
   ],
   "references": [
     {
       "id": 1,
-      "text": "ملاحظات هامة:"
+      "text": "FOTC: The Fathers of the Church, The Catholic University of America Press Washington D.C."
     },
     {
       "id": 2,
-      "text": "بعض الاختصارات المتكررة:"
+      "text": "OSB: The Orthodox Study Bible. By St. Athanasius Academy of Orthodox Theology: Thomas Nelson, 2008."
     },
     {
       "id": 3,
-      "text": "FOTC : The Fathers of the Church , The Catholic University of America Press Washington D.C."
+      "text": "فردوس الآباء: فردوس الآباء (بستان الرهبان الموسّع) إعداد رهبان ببرية شيهيت، 3 أجزاء، 2005-2006."
     },
     {
       "id": 4,
-      "text": "OSB: The Orthodox Study Bible . By St. Athanasius Academy of Orthodox Theology: Thomas Nelson, 2008."
+      "text": "أنبا مكاريوس: تفسير سفر يشوع بن سيراخ، لأنبا مكاريوس، الأسقف العام."
     },
     {
       "id": 5,
-      "text": "فردوس الآباء : فردوس الآباء (بستان الرهبان الموسّع) إعداد رهبان ببرية شيهيت، 3 أجزاء، 2005-2006."
+      "text": "The Orthodox Study Bible. By St. Athanasius Academy of Orthodox Theology: Thomas Nelson, 2008."
     },
     {
       "id": 6,
-      "text": "المراجع المستخدمة في ترجمة النص ومراجعة الترجمة"
-    },
-    {
-      "id": 1,
-      "text": "ترجمات للكتاب المقدس :"
-    },
-    {
-      "id": 2,
-      "text": "The Orthodox Study Bible . By St. Athanasius Academy of Orthodox Theology: Thomas Nelson, 2008."
-    },
-    {
-      "id": 3,
-      "text": "جاء ترقيم الآيات بحسب OSB لاستخدام غالبية الأقباط المتحدَّثون باللغة الإنجليزية له في اجتماعاتهم الكنسية واجتماعات الشباب والدراسات الشخصية ."
-    },
-    {
-      "id": 4,
-      "text": "الكتاب المقدس: دار المشرق، بيروت – لبنان 1997 ."
-    },
-    {
-      "id": 5,
-      "text": "Brannan, R., Penner, K. M., Loken, I., Aubrey, M., & Hoogendyk, I. (Eds.). . The Lexham English Septuagint . Bellingham, WA: Lexham Press."
-    },
-    {
-      "id": 6,
-      "text": "The Holy Bible: New Revised Standard Version (NRSV). . Nashville: Thomas Nelson Publishers."
+      "text": "جاء ترقيم الآيات بحسب OSB لاستخدام غالبية الأقباط المتحدَّثون باللغة الإنجليزية له في اجتماعاتهم الكنسية واجتماعات الشباب والدراسات الشخصية."
     },
     {
       "id": 7,
-      "text": "La Bible en Français Courant (Nouvelle Edition révisée 1997) . Alliance Biblique Universelle."
-    },
-    {
-      "id": 2,
-      "text": "قواميس يونانية"
-    },
-    {
-      "id": 3,
-      "text": "Liddell, H. G., Scott, R., Jones, H. S., & McKenzie, R. . A Greek-English lexicon . Oxford: Clarendon Press."
-    },
-    {
-      "id": 4,
-      "text": "Arndt, W., Danker, F. W., & Bauer, W. . A Greek-English lexicon of the New Testament and other early Christian literature (3 rd ed.). Chicago: University of Chicago Press."
-    },
-    {
-      "id": 5,
-      "text": "Lust, J., Eynikel, E., & Hauspie, K. . A Greek-English Lexicon of the Septuagint: Revised Edition . Deutsche Bibelgesellschaft: Stuttgart."
-    },
-    {
-      "id": 6,
-      "text": "The Lexham Analytical Lexicon to the Septuagint . Bellingham, WA: Lexham Press, ."
-    },
-    {
-      "id": 7,
-      "text": "Bullard, R. A., & Hatton, H. A. . A Handbook on Sirach . (P. Clarke, S. Brown, L. Dorn, & D. Slager, Eds.). New York: United Bible Societies."
+      "text": "الكتاب المقدس: دار المشرق، بيروت – لبنان 1997."
     },
     {
       "id": 8,
-      "text": "Skehan, P. W., & Di Lella, A. A., O. F. M. . The Wisdom of Ben Sira: a new translation with notes, introduction and commentary (Vol. 39). New Haven; London: Yale University Press."
+      "text": "Brannan, R., Penner, K. M., Loken, I., Aubrey, M., & Hoogendyk, I. (Eds.). (2012). The Lexham English Septuagint. Bellingham, WA: Lexham Press."
+    },
+    {
+      "id": 9,
+      "text": "The Holy Bible: New Revised Standard Version (NRSV). (1989). Nashville: Thomas Nelson Publishers."
+    },
+    {
+      "id": 10,
+      "text": "La Bible en Français Courant (Nouvelle Edition révisée 1997). Alliance Biblique Universelle."
+    },
+    {
+      "id": 11,
+      "text": "Liddell, H. G., Scott, R., Jones, H. S., & McKenzie, R. (1996). A Greek-English lexicon. Oxford: Clarendon Press."
+    },
+    {
+      "id": 12,
+      "text": "Arndt, W., Danker, F. W., & Bauer, W. (2000). A Greek-English lexicon of the New Testament and other early Christian literature (3 rd ed.). Chicago: University of Chicago Press."
+    },
+    {
+      "id": 13,
+      "text": "Lust, J., Eynikel, E., & Hauspie, K. (2003). A Greek-English Lexicon of the Septuagint: Revised Edition. Deutsche Bibelgesellschaft: Stuttgart."
+    },
+    {
+      "id": 14,
+      "text": "The Lexham Analytical Lexicon to the Septuagint. Bellingham, WA: Lexham Press, (2012)."
+    },
+    {
+      "id": 15,
+      "text": "Bullard, R. A., & Hatton, H. A. (2008). A Handbook on Sirach. (P. Clarke, S. Brown, L. Dorn, & D. Slager, Eds.). New York: United Bible Societies."
+    },
+    {
+      "id": 16,
+      "text": "Skehan, P. W., & Di Lella, A. A., O. F. M. (2008). The Wisdom of Ben Sira: a new translation with notes, introduction and commentary (Vol. 39). New Haven; London: Yale University Press."
     }
   ]
 }

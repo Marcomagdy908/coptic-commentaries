@@ -1,0 +1,46 @@
+{
+  "book_id": 32,
+  "book_title": "تفسير سفر عاموس",
+  "testament": "Old Testament",
+  "chapters_count": 9,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "إدانة الأمم"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "إدانة موآب ويهوذا وإسرائيل"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "معاقبة شعبه إسرائيل"
+    },
+    {
+      "chapter_id": 4,
+      "topic": "تمادي إسرائيل في الشر"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "حتمية التأديب"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "لماذا ذهب إسرائيل للسبى؟"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "رؤى عاموس وطرده"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "رؤيا سلة القطاف"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "غربال الله وخلاصه"
+    }
+  ],
+  "references": []
+}

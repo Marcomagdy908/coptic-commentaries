@@ -2,3178 +2,3134 @@
   "book_id": 30,
   "book_title": "تفسير سفر إرميا",
   "testament": "Old Testament",
-  "chapters_count": 51,
+  "chapters_count": 52,
   "has_intro": true,
   "table_of_contents": [
     {
       "chapter_id": 1,
-      "topic": "الدعوة للخدمة"
+      "topic": "الأصحاح 1"
     },
     {
       "chapter_id": 2,
-      "topic": "سرّ الخصومة"
+      "topic": "الأصحاح 2"
     },
     {
       "chapter_id": 3,
-      "topic": "الله يطلب عروسه"
+      "topic": "الأصحاح 3"
     },
     {
       "chapter_id": 4,
-      "topic": "زينة العروس"
+      "topic": "الأصحاح 4"
     },
     {
       "chapter_id": 5,
-      "topic": "سرّ التأديب"
+      "topic": "الأصحاح 5"
     },
     {
       "chapter_id": 6,
-      "topic": "اقتراب التأديب"
+      "topic": "الأصحاح 6"
     },
     {
       "chapter_id": 7,
-      "topic": "تقديس البيت الداخلي"
+      "topic": "الأصحاح 7"
     },
     {
       "chapter_id": 8,
-      "topic": "شكلية في حفظ الشريعة"
+      "topic": "الأصحاح 8"
     },
     {
       "chapter_id": 9,
-      "topic": "مرثاة على الجميع"
+      "topic": "الأصحاح 9"
     },
     {
       "chapter_id": 10,
-      "topic": "العودة إلى الله"
+      "topic": "الأصحاح 10"
     },
     {
       "chapter_id": 11,
-      "topic": "العهد المكسور"
+      "topic": "الأصحاح 11"
     },
     {
       "chapter_id": 12,
-      "topic": "أعداء في الداخل"
+      "topic": "الأصحاح 12"
     },
     {
       "chapter_id": 13,
-      "topic": "مثلا المنطقة والزق الممتلئ خمرًا"
+      "topic": "الأصحاح 13"
     },
     {
       "chapter_id": 14,
-      "topic": "التأديب بالقحط"
+      "topic": "الأصحاح 14"
     },
     {
       "chapter_id": 15,
-      "topic": "الشفاعة المرفوضة"
+      "topic": "الأصحاح 15"
     },
     {
       "chapter_id": 16,
-      "topic": "منعه من الزواج"
+      "topic": "الأصحاح 16"
     },
     {
       "chapter_id": 17,
-      "topic": "خطايا يهوذا"
+      "topic": "الأصحاح 17"
     },
     {
       "chapter_id": 18,
-      "topic": "مثل الفخاري"
+      "topic": "الأصحاح 18"
     },
     {
       "chapter_id": 19,
-      "topic": "مَثَلْ الإناء الخزفي"
+      "topic": "الأصحاح 19"
     },
     {
       "chapter_id": 20,
-      "topic": "مقاومة فشحور له"
+      "topic": "الأصحاح 20"
+    },
+    {
+      "chapter_id": 21,
+      "topic": "الأصحاح 21"
+    },
+    {
+      "chapter_id": 22,
+      "topic": "الأصحاح 22"
+    },
+    {
+      "chapter_id": 23,
+      "topic": "الأصحاح 23"
+    },
+    {
+      "chapter_id": 24,
+      "topic": "الأصحاح 24"
+    },
+    {
+      "chapter_id": 25,
+      "topic": "الأصحاح 25"
+    },
+    {
+      "chapter_id": 26,
+      "topic": "الأصحاح 26"
+    },
+    {
+      "chapter_id": 27,
+      "topic": "الأصحاح 27"
+    },
+    {
+      "chapter_id": 28,
+      "topic": "الأصحاح 28"
+    },
+    {
+      "chapter_id": 29,
+      "topic": "الأصحاح 29"
+    },
+    {
+      "chapter_id": 30,
+      "topic": "الأصحاح 30"
+    },
+    {
+      "chapter_id": 31,
+      "topic": "الأصحاح 31"
+    },
+    {
+      "chapter_id": 32,
+      "topic": "الأصحاح 32"
+    },
+    {
+      "chapter_id": 33,
+      "topic": "الأصحاح 33"
+    },
+    {
+      "chapter_id": 34,
+      "topic": "الأصحاح 34"
+    },
+    {
+      "chapter_id": 35,
+      "topic": "الأصحاح 35"
+    },
+    {
+      "chapter_id": 36,
+      "topic": "الأصحاح 36"
+    },
+    {
+      "chapter_id": 37,
+      "topic": "الأصحاح 37"
+    },
+    {
+      "chapter_id": 38,
+      "topic": "الأصحاح 38"
+    },
+    {
+      "chapter_id": 39,
+      "topic": "الأصحاح 39"
+    },
+    {
+      "chapter_id": 40,
+      "topic": "الأصحاح 40"
+    },
+    {
+      "chapter_id": 41,
+      "topic": "الأصحاح 41"
+    },
+    {
+      "chapter_id": 42,
+      "topic": "الأصحاح 42"
+    },
+    {
+      "chapter_id": 43,
+      "topic": "الأصحاح 43"
+    },
+    {
+      "chapter_id": 44,
+      "topic": "الأصحاح 44"
+    },
+    {
+      "chapter_id": 45,
+      "topic": "الأصحاح 45"
+    },
+    {
+      "chapter_id": 46,
+      "topic": "الأصحاح 46"
+    },
+    {
+      "chapter_id": 47,
+      "topic": "الأصحاح 47"
+    },
+    {
+      "chapter_id": 48,
+      "topic": "الأصحاح 48"
+    },
+    {
+      "chapter_id": 49,
+      "topic": "الأصحاح 49"
+    },
+    {
+      "chapter_id": 50,
+      "topic": "الأصحاح 50"
+    },
+    {
+      "chapter_id": 51,
+      "topic": "الأصحاح 51"
+    },
+    {
+      "chapter_id": 52,
+      "topic": "الأصحاح 52"
     }
   ],
   "references": [
     {
       "id": 1,
-      "text": "In Jer. hom. 1: 4."
+      "text": "(1) In Jer. hom. 1: 4."
     },
     {
       "id": 2,
-      "text": "New Westminster Dict. of the Bible, p. 457."
+      "text": "(2) New Westminster Dict. of the Bible, p. 457."
     },
     {
       "id": 3,
-      "text": "NI V Bible Study, p. 1115."
+      "text": "(3) NIV Bible Study, p. 1115."
     },
     {
       "id": 4,
-      "text": "John Bright: The Anchor Bible, Jeremiah, 1986 p. XXXVI."
+      "text": "(4) John Bright: The Anchor Bible, Jeremiah, 1986 p. XXXVI."
     },
     {
       "id": 5,
-      "text": "Boyd's Bible Handbook, 1983, p. 286."
+      "text": "(5) Boyd's Bible Handbook, 1983, p. 286."
     },
     {
       "id": 6,
-      "text": "John Guest: The Communicator's Commentary, Jeremiah, Lamentations, 1986, p.18."
+      "text": "(6) John Guest: The Communicator's Commentary, Jeremiah, Lamentations, 1986, p.18."
     },
     {
       "id": 7,
-      "text": "Unger's Survey of the Bible, 1981, p. 191."
+      "text": "(7) Unger's Survey of the Bible, 1981, p. 191."
     },
     {
       "id": 8,
-      "text": "Interpreter's Concise Commentary, vol. 4 The major Prophets, 1983, p. 18."
+      "text": "(8) Interpreter's Concise Commentary, vol. 4 The major Prophets, 1983, p. 18."
     },
     {
       "id": 9,
-      "text": "Peak's Comm. On the Bible, London 1920, p. 475"
+      "text": "(9) Peak's Comm. On the Bible, London 1920, p. 475"
     },
     {
       "id": 10,
-      "text": "Collegeville Bible Comm., 1989, p. 453."
+      "text": "(10) Collegeville Bible Comm., 1989, p. 453."
     },
     {
       "id": 11,
-      "text": "Henerietta Mears: What the Bible is all about, 1987, p. 198."
+      "text": "(11) Henerietta Mears: What the Bible is all about, 1987, p. 198."
     },
     {
       "id": 12,
-      "text": "Hallay's Bible Handbook, 1992, p. 309."
+      "text": "(12) Hallay's Bible Handbook, 1992, p. 309."
     },
     {
       "id": 13,
-      "text": "William Holladay: Jeremiah 1, Philadelphia 1986, p. 4."
+      "text": "(13) William Holladay: Jeremiah 1, Philadelphia 1986, p. 4."
     },
     {
       "id": 14,
-      "text": "In Jer. hom 1: 1."
+      "text": "(14) In Jer. hom 1: 1."
     },
     {
       "id": 15,
-      "text": "Ibid 1: 3."
+      "text": "(15) Ibid 1: 3."
     },
     {
       "id": 16,
-      "text": "See A New Catholic Comm., p. 602."
+      "text": "(16) See A New Catholic Comm., p. 602."
     },
     {
       "id": 17,
-      "text": "Collegeville, p. 456-7."
+      "text": "(17) Collegeville, p. 456-7."
     },
     {
       "id": 18,
-      "text": "Ibid., 454."
+      "text": "(18) Ibid., 454."
     },
     {
       "id": 19,
-      "text": "Boyd's Bible Handbook, p. 286."
+      "text": "(19) Boyd's Bible Handbook, p. 286."
     },
     {
       "id": 20,
-      "text": "Cf. J.A. Thompson: The Book of Jeremiah, Michigan 1981, p. 81f. (New International Comm. on the NT.)."
+      "text": "(20) Cf. J.A. Thompson: The Book of Jeremiah, Michigan 1981, p. 81f. (New International Comm. on the NT.)."
     },
     {
       "id": 21,
-      "text": "J. Muilenburg: A Study in Hebrew Rhetoric: Repetition and Style, VI, Supplement I, Copenhagen 1953, p. 98 f."
+      "text": "(21) J. Muilenburg: A Study in Hebrew Rhetoric: Repetition and Style, VI, Supplement I, Copenhagen 1953, p. 98 f."
     },
     {
       "id": 22,
-      "text": "Lundbom: Patterns of Poetic Balance in the Book of Jeremiah, Chicago 1967, p. 69 (Research)."
+      "text": "(22) Lundbom: Patterns of Poetic Balance in the Book of Jeremiah, Chicago 1967, p. 69 (Research)."
     },
     {
       "id": 23,
-      "text": "The Jerome Biblical Comm. , 1970, p. 304."
+      "text": "(23) The Jerome Biblical Comm. , 1970, p. 304."
     },
     {
       "id": 24,
-      "text": "Exposition of the Christian Faith."
+      "text": "(24) Exposition of the Christian Faith."
     },
     {
       "id": 25,
-      "text": "Ep. 24: 2."
+      "text": "(25) Ep. 24: 2."
     },
     {
       "id": 26,
-      "text": "Lect. 12: 26."
+      "text": "(26) Lect. 12: 26."
     },
     {
       "id": 27,
-      "text": "In Jer. hom. 1: 5 ترجمة جاكلين سمير كوستى"
+      "text": "(27) In Jer. hom. 1: 5 ترجمة جاكلين سمير كوستى"
     },
     {
       "id": 28,
-      "text": "In Jer. hom 1: 11."
+      "text": "(28) In Jer. hom 1: 11."
     },
     {
       "id": 29,
-      "text": "J.A. Thompson, p.145."
+      "text": "(29) J.A. Thompson, p.145."
     },
     {
       "id": 30,
-      "text": "In Jer. hom 1: 8. ترجمة جاكلين سمير كوستى"
+      "text": "(30) In Jer. hom 1: 8. ترجمة جاكلين سمير كوستى"
     },
     {
       "id": 31,
-      "text": "Ibid 1: 10."
+      "text": "(31) Ibid 1: 10."
     },
     {
       "id": 32,
-      "text": "The Collegerille Bible Comm., P. 458."
+      "text": "(32) The Collegerille Bible Comm., P. 458."
     },
     {
       "id": 33,
-      "text": "De Sacerdotis 6: 4."
+      "text": "(33) De Sacerdotis 6: 4."
     },
     {
       "id": 34,
-      "text": "Oration 1: 1."
+      "text": "(34) Oration 1: 1."
     },
     {
       "id": 35,
-      "text": "Pastoral Rule 1:1 7."
+      "text": "(35) Pastoral Rule 1:1 7."
     },
     {
       "id": 36,
-      "text": "Duties of Clergy 1: 17."
+      "text": "(36) Duties of Clergy 1: 17."
     },
     {
       "id": 37,
-      "text": "In Jerm. hom. 1: 7."
+      "text": "(37) In Jerm. hom. 1: 7."
     },
     {
       "id": 38,
-      "text": "R. Davidson: Jeremiah, vol 1, Philadelplia, 1983 p.12."
+      "text": "(38) R. Davidson: Jeremiah, vol 1, Philadelplia, 1983 p.12."
     },
     {
       "id": 39,
-      "text": "In Jerm. hom. 1: 13."
+      "text": "(39) In Jerm. hom. 1: 13."
     },
     {
       "id": 40,
-      "text": "Ibid."
+      "text": "(41) St. Cassian: Confer. 18: 13."
     },
     {
       "id": 41,
-      "text": "St. Cassian: Confer. 18: 13."
+      "text": "(42) In 1 Cor. Hom. 19."
     },
     {
       "id": 42,
-      "text": "In 1 Cor. Hom. 19."
+      "text": "(43) الدسقولية ، باب 3."
     },
     {
       "id": 43,
-      "text": "الدسقولية ، باب 3."
+      "text": "(44) الحب الرعوي، 1965، ص 687."
     },
     {
       "id": 44,
-      "text": "الحب الرعوي، 1965، ص 687."
+      "text": "(45) المرجع السابق، ص 700، 701."
     },
     {
       "id": 45,
-      "text": "المرجع السابق، ص 700، 701."
+      "text": "(46) المرجع السابق، ص 689."
     },
     {
       "id": 46,
-      "text": "المرجع السابق، ص 689."
+      "text": "(47) In Jerm. hom 1: 14."
     },
     {
       "id": 47,
-      "text": "In Jerm. hom 1: 14."
+      "text": "(48) On Ps. 51: 11."
     },
     {
       "id": 48,
-      "text": "On Ps. 51: 11."
+      "text": "(49) Conf. 14: 3."
     },
     {
       "id": 49,
-      "text": "Conf. 14: 3."
+      "text": "(50) Cat. Myst. 2: 4."
     },
     {
       "id": 50,
-      "text": "Cat. Myst. 2: 4."
+      "text": "(51) Oratione 40: 4."
     },
     {
       "id": 51,
-      "text": "Oratione 40: 4."
+      "text": "(52) Adv. Luc. F. 6."
     },
     {
       "id": 52,
-      "text": "Adv. Luc. F. 6."
+      "text": "(53) In Jer. hom. 1: 6."
     },
     {
       "id": 53,
-      "text": "In Jer. hom. 1: 6."
+      "text": "(54) In Jer. hom. 1: 7."
     },
     {
       "id": 54,
-      "text": "In Jer. hom. 1: 7."
+      "text": "(55) In Jer. 1: 14."
     },
     {
       "id": 55,
-      "text": "In Jer. 1: 14."
+      "text": "(56) In Jer. hom. 1: 15."
     },
     {
       "id": 56,
-      "text": "In Jer. hom. 1: 15."
+      "text": "(57) Ibid 1: 16."
     },
     {
       "id": 57,
-      "text": "Ibid 1: 16."
+      "text": "(58) كلمة \"غنوسي\" مأخوذة عن اليونانية، وتعني \"صاحب معرفة\". للتعرف على البدع الغنوسية راجع كتابنا: آباء مدرسة الإسكندرية الأولون، 1980 ."
     },
     {
       "id": 58,
-      "text": "كلمة \"غنوسي\" مأخوذة عن اليونانية، وتعني \"صاحب معرفة\". للتعرف على البدع الغنوسية راجع كتابنا: آباء مدرسة الإسكندرية الأولون، 1980 ."
+      "text": "(59) المرجع السابق، ص 160."
     },
     {
       "id": 59,
-      "text": "المرجع السابق، ص 160."
+      "text": "(60) In Exod. hom. 9: 4."
     },
     {
       "id": 60,
-      "text": "In Exod. hom. 9: 4."
+      "text": "(61) cf. Thompson, p. 154."
     },
     {
       "id": 61,
-      "text": "cf. Thompson, p. 154."
+      "text": "(62) On Ps. hom. 34"
     },
     {
       "id": 62,
-      "text": "On Ps. hom. 34"
+      "text": "(63) يرى بعض الدارسين أن النبي يتحدث في هذه الأصحاحات عن غزو السكيثيين ليهوذا، بينما يرى آخرون أنه يتحدث عن الكلدانيين."
     },
     {
       "id": 63,
-      "text": "يرى بعض الدارسين أن النبي يتحدث في هذه الأصحاحات عن غزو السكيثيين ليهوذا، بينما يرى آخرون أنه يتحدث عن الكلدانيين."
+      "text": "(64) Robert Davidson: Jeremiah, vol 1, Philadelphia 1983, 21-23."
     },
     {
       "id": 64,
-      "text": "Robert Davidson: Jeremiah, vol 1, Philadelphia 1983, 21-23."
+      "text": "(65) John Guest: The Comunicator's Commnentary, Jeremiah, p.35."
     },
     {
       "id": 65,
-      "text": "John Guest: The Comunicator's Commnentary, Jeremiah, p.35."
+      "text": "(66) In Til. hom. 3."
     },
     {
       "id": 66,
-      "text": "In Til. hom. 3."
+      "text": "(67) Adv. Haer., 3: 24: 1."
     },
     {
       "id": 67,
-      "text": "Adv. Haer., 3: 24: 1."
+      "text": "(68) Unity of the Church, 11."
     },
     {
       "id": 68,
-      "text": "Unity of the Church, 11."
+      "text": "(69) Ep 69: 1 (Oxford 70: 1)."
     },
     {
       "id": 69,
-      "text": "Ep 69: 1 (Oxford 70: 1)."
+      "text": "(70) On Ps. hom. 25."
     },
     {
       "id": 70,
-      "text": "On Ps. hom. 25."
+      "text": "(71) Of the Holy Spirit, 1: 7."
     },
     {
       "id": 71,
-      "text": "Of the Holy Spirit, 1: 7."
+      "text": "(72) Duties of the Clergy, 3: 18."
     },
     {
       "id": 72,
-      "text": "Duties of the Clergy, 3: 18."
+      "text": "(73) In Ps. hom., 92."
     },
     {
       "id": 73,
-      "text": "In Ps. hom., 92."
+      "text": "(74) Ambrose: Flight from the world, 9: 52."
     },
     {
       "id": 74,
-      "text": "Ambrose: Flight from the world, 9: 52."
+      "text": "(75) Sermon 103: 2."
     },
     {
       "id": 75,
-      "text": "Sermon 103: 2."
+      "text": "(76) Isaac or the soul, 1: 1."
     },
     {
       "id": 76,
-      "text": "Isaac or the soul, 1: 1."
+      "text": "(77) In Num. hom.12."
     },
     {
       "id": 77,
-      "text": "In Num. hom.12."
+      "text": "(78) Ep. 108: 14."
     },
     {
       "id": 78,
-      "text": "Ep. 108: 14."
+      "text": "(79) Paschal Letter 7."
     },
     {
       "id": 79,
-      "text": "Paschal Letter 7."
+      "text": "(80) Cassian: Conf. 23: 9."
     },
     {
       "id": 80,
-      "text": "Cassian: Conf. 23: 9."
+      "text": "(81) In Gen. hom. 2: 6."
     },
     {
       "id": 81,
-      "text": "In Gen. hom. 2: 6."
+      "text": "(82) In Jer. hom., 2: 1."
     },
     {
       "id": 82,
-      "text": "In Jer. hom., 2: 1."
+      "text": "(83) On Ps. 56."
     },
     {
       "id": 83,
-      "text": "On Ps. 56."
+      "text": "(84) On John, tr 80: 1; In Ps.80."
     },
     {
       "id": 84,
-      "text": "On John, tr 80: 1; In Ps.80."
+      "text": "(85) Cat. Lect. 13: 29."
     },
     {
       "id": 85,
-      "text": "Cat. Lect. 13: 29."
+      "text": "(86) In Rom. hom. 14."
     },
     {
       "id": 86,
-      "text": "In Rom. hom. 14."
+      "text": "(87) In Jer. hom 2."
     },
     {
       "id": 87,
-      "text": "In Jer. hom 2."
+      "text": "(88) Ibid 3 (modified)."
     },
     {
       "id": 88,
-      "text": "Ibid 3 (modified)."
+      "text": "(89) In Jer. hom. 3."
     },
     {
       "id": 89,
-      "text": "In Jer. hom. 3."
+      "text": "(90) Source Christienne."
     },
     {
       "id": 90,
-      "text": "Source Christienne."
+      "text": "(91) Banquet of 10 Virgins 4: 6."
     },
     {
       "id": 91,
-      "text": "Banquet of 10 Virgins 4: 6."
+      "text": "(92) In Exod. hom. 8: 5."
     },
     {
       "id": 92,
-      "text": "In Exod. hom. 8: 5."
+      "text": "(93) Banquet of Ten Virgins 6: 1."
     },
     {
       "id": 93,
-      "text": "Banquet of Ten Virgins 6: 1."
+      "text": "(94) In Hebr. hom. 15: 7."
     },
     {
       "id": 94,
-      "text": "In Hebr. hom. 15: 7."
+      "text": "(95) In Joan. hom. 74: 1."
     },
     {
       "id": 95,
-      "text": "In Joan. hom. 74: 1."
+      "text": "(96) In Jer. hom. 4: 1."
     },
     {
       "id": 96,
-      "text": "In Jer. hom. 4: 1."
+      "text": "(97) In Jer. hom. 4."
     },
     {
       "id": 97,
-      "text": "In Jer. hom. 4."
+      "text": "(98) Ibid 4: 2-6."
     },
     {
       "id": 98,
-      "text": "Ibid 4: 2-6."
+      "text": "(99) Ep. to Theodore 1: 15."
     },
     {
       "id": 99,
-      "text": "Ep. to Theodore 1: 15."
+      "text": "(100) In Matt. hom. 67: 4."
     },
     {
       "id": 100,
-      "text": "In Matt. hom. 67: 4."
+      "text": "(101) Ibid 3: 5."
     },
     {
       "id": 101,
-      "text": "Ibid 3: 5."
+      "text": "(102) Against Pelagians: Prologue."
     },
     {
       "id": 102,
-      "text": "Against Pelagians: Prologue."
+      "text": "(103) للمؤلف: الحب الرعوي، 1965، ص 308."
     },
     {
       "id": 103,
-      "text": "للمؤلف: الحب الرعوي، 1965، ص 308."
+      "text": "(104) راجع: القديس كبريانوس: التوبة، ترجمة القمص تادرس يعقوب ملطى."
     },
     {
       "id": 104,
-      "text": "راجع: القديس كبريانوس: التوبة، ترجمة القمص تادرس يعقوب ملطى."
+      "text": "(105) Ep. 41: 3."
     },
     {
       "id": 105,
-      "text": "Ep. 41: 3."
+      "text": "(106) In Jer. hom. 5: 1,2."
     },
     {
       "id": 106,
-      "text": "In Jer. hom. 5: 1,2."
+      "text": "(107) جاء في (2 مك 2: 5) أن إرميا النبي خبأ تابوت العهد والمذبح في كهف لدى تدمير المدينة والهيكل."
     },
     {
       "id": 107,
-      "text": "جاء في (2 مك 2: 5) أن إرميا النبي خبأ تابوت العهد والمذبح في كهف لدى تدمير المدينة والهيكل."
+      "text": "(108) See In Jer. hom. 5: 3."
     },
     {
       "id": 108,
-      "text": "See In Jer. hom. 5: 3."
+      "text": "(109) In Jer. hom. 5: 5."
     },
     {
       "id": 109,
-      "text": "In Jer. hom. 5: 5."
+      "text": "(110) Ibid 5: 6."
     },
     {
       "id": 110,
-      "text": "Ibid 5: 6."
+      "text": "(111) Ibid 5: 7."
     },
     {
       "id": 111,
-      "text": "Ibid 5: 7."
+      "text": "(112) Ibid 5: 8, 9."
     },
     {
       "id": 112,
-      "text": "Ibid 5: 8, 9."
+      "text": "(113) Ibid 10."
     },
     {
       "id": 113,
-      "text": "Ibid 10."
+      "text": "(114) Resisting the Temptation of the Deirl, hom. 2: 6."
     },
     {
       "id": 114,
-      "text": "Resisting the Temptation of the Deirl, hom. 2: 6."
+      "text": "(115) In 1 Cor., hom. 11."
     },
     {
       "id": 115,
-      "text": "In 1 Cor., hom. 11."
+      "text": "(116) In Ps. 50 (51)."
     },
     {
       "id": 116,
-      "text": "In Ps. 50 ."
+      "text": "(117) Cassian: Confer. 13:8."
     },
     {
       "id": 117,
-      "text": "Cassian: Confer. 13:8."
+      "text": "(118) In Jer. hom. 5:11."
     },
     {
       "id": 118,
-      "text": "In Jer. hom. 5:11."
+      "text": "(119) Ibid 5:12."
     },
     {
       "id": 119,
-      "text": "Ibid 5:12."
+      "text": "(120) In Jerm.hom. 5:12."
     },
     {
       "id": 120,
-      "text": "In Jerm.hom. 5:12."
+      "text": "(121) Sermons on N.T, hom. 23:3."
     },
     {
       "id": 121,
-      "text": "Sermons on N.T, hom. 23:3."
+      "text": "(122) On Statues 4:2."
     },
     {
       "id": 122,
-      "text": "On Statues 4:2."
+      "text": "(123) In Jer. hom.. 5:13."
     },
     {
       "id": 123,
-      "text": "In Jer. hom.. 5:13."
+      "text": "(124) Paschal Letter, 3."
     },
     {
       "id": 124,
-      "text": "Paschal Letter, 3."
+      "text": "(125) Of the Work of Monks 12."
     },
     {
       "id": 125,
-      "text": "Of the Work of Monks 12."
+      "text": "(126) In Jer. hom. 5:14."
     },
     {
       "id": 126,
-      "text": "In Jer. hom. 5:14."
+      "text": "(127) Ibid 5:14."
     },
     {
       "id": 127,
-      "text": "Ibid 5:14."
+      "text": "(128) In Jer. hom.5."
     },
     {
       "id": 128,
-      "text": "In Jer. hom.5."
+      "text": "(129) Ibid."
     },
     {
       "id": 129,
-      "text": "Ibid."
+      "text": "(130) Cassian: Conf. 13:9."
     },
     {
       "id": 130,
-      "text": "Cassian: Conf. 13:9."
+      "text": "(131) Ibid 7:5."
     },
     {
       "id": 131,
-      "text": "Ibid 7:5."
+      "text": "(132) In Joan Hom., 13:3."
     },
     {
       "id": 132,
-      "text": "In Joan Hom., 13:3."
+      "text": "(133) In John. hom. 73:3."
     },
     {
       "id": 133,
-      "text": "In John. hom. 73:3."
+      "text": "(134) Stromata 6:8."
     },
     {
       "id": 134,
-      "text": "Stromata 6:8."
+      "text": "(135) Ibid."
     },
     {
       "id": 135,
-      "text": "Ibid."
+      "text": "(136) Ibid. 7:1."
     },
     {
       "id": 136,
-      "text": "Ibid. 7:1."
+      "text": "(137) In Jer. hom. 6:1."
     },
     {
       "id": 137,
-      "text": "In Jer. hom. 6:1."
+      "text": "(138) Ibid 6:2."
     },
     {
       "id": 138,
-      "text": "Ibid 6:2."
+      "text": "(139) Ibid."
     },
     {
       "id": 139,
-      "text": "Ibid."
+      "text": "(140) Ibid 6."
     },
     {
       "id": 140,
-      "text": "Ibid 6."
+      "text": "(141) Ibid 6:3."
     },
     {
       "id": 141,
-      "text": "Ibid 6:3."
+      "text": "(142) Ibid 6:3."
     },
     {
       "id": 142,
-      "text": "Ibid 6:3."
+      "text": "(143) In Gen. hom. 5:4."
     },
     {
       "id": 143,
-      "text": "In Gen. hom. 5:4."
+      "text": "(144) Paschal Letter, 2."
     },
     {
       "id": 144,
-      "text": "Paschal Letter, 2."
+      "text": "(145) In Jer. hom. 7:1."
     },
     {
       "id": 145,
-      "text": "In Jer. hom. 7:1."
+      "text": "(146) In Jer. hom. 7:1, 2."
     },
     {
       "id": 146,
-      "text": "In Jer. hom. 7:1, 2."
+      "text": "(147) In Exod. hom. 13:4."
     },
     {
       "id": 147,
-      "text": "In Exod. hom. 13:4."
+      "text": "(148) Ibid 7:3."
     },
     {
       "id": 148,
-      "text": "Ibid 7:3."
+      "text": "(149) Adv. Haer. 3: 19:1."
     },
     {
       "id": 149,
-      "text": "Adv. Haer. 3: 19:1."
+      "text": "(150) In Exod. hom. 8:6."
     },
     {
       "id": 150,
-      "text": "In Exod. hom. 8:6."
+      "text": "(151) In Gen. hom. 3:5."
     },
     {
       "id": 151,
-      "text": "In Gen. hom. 3:5."
+      "text": "(152) St. Jerome, On Ps, hom. 42."
     },
     {
       "id": 152,
-      "text": "St. Jerome, On Ps, hom. 42."
+      "text": "(153) St. Jerome, Ep 54:11."
     },
     {
       "id": 153,
-      "text": "St. Jerome, Ep 54:11."
+      "text": "(154) Paschal Letters, 2."
     },
     {
       "id": 154,
-      "text": "Paschal Letters, 2."
+      "text": "(155) مناظرات كاسيان 11:6 ."
     },
     {
       "id": 155,
-      "text": "مناظرات كاسيان 11:6 ."
+      "text": "(156) Cf. John Guest: The Communicator's Commentary, vol. 17, Texas 1988, p. 72-3."
     },
     {
       "id": 156,
-      "text": "Cf. John Guest: The Communicator's Commentary, vol. 17, Texas 1988, p. 72-3."
+      "text": "(157) St.Jerome: Epistle 58:3."
     },
     {
       "id": 157,
-      "text": "St.Jerome: Epistle 58:3."
+      "text": "(158) St. John Chrysostom: Conc. Stat. 17:11."
     },
     {
       "id": 158,
-      "text": "St. John Chrysostom: Conc. Stat. 17:11."
+      "text": "(159) In Matt. hom. 5:7, 8."
     },
     {
       "id": 159,
-      "text": "In Matt. hom. 5:7, 8."
+      "text": "(160) In 2 Thess, hom. 5."
     },
     {
       "id": 160,
-      "text": "In 2 Thess, hom. 5."
+      "text": "(161) In 1 Cor. hom. 8:8."
     },
     {
       "id": 161,
-      "text": "In 1 Cor. hom. 8:8."
+      "text": "(162) Paschal Letters, 12."
     },
     {
       "id": 162,
-      "text": "Paschal Letters, 12."
+      "text": "(163) Ibid."
     },
     {
       "id": 163,
-      "text": "Ibid."
+      "text": "(164) On Prayer, 8:3."
     },
     {
       "id": 164,
-      "text": "On Prayer, 8:3."
+      "text": "(165) Epis. of Barnabas, 2."
     },
     {
       "id": 165,
-      "text": "Epis. of Barnabas, 2."
+      "text": "(166) St. John Chrysostom. In 1 Cor., hom. 8:8."
     },
     {
       "id": 166,
-      "text": "St. John Chrysostom. In 1 Cor., hom. 8:8."
+      "text": "(167) cf. The New International Comm. on the Old Testament, The Book of Jeremiah, michigan 1981, p.293."
     },
     {
       "id": 167,
-      "text": "cf. The New International Comm. on the Old Testament, The Book of Jeremiah, michigan 1981, p.293."
+      "text": "(168) Paschal Letters, 2, 3."
     },
     {
       "id": 168,
-      "text": "Paschal Letters, 2, 3."
+      "text": "(169) Paschal Letters, 2."
     },
     {
       "id": 169,
-      "text": "Paschal Letters, 2."
+      "text": "(170) The New Bible Commentary, Michigan 1970, p. 634."
     },
     {
       "id": 170,
-      "text": "The New Bible Commentary, Michigan 1970, p. 634."
+      "text": "(171) The Old Testament Library: Jeremiah, by Robert P. Carrol, Philadelphia 1986, p. 225; William L. Holladay: Jeremiah 1, Philadelphia 1986, p. 271."
     },
     {
       "id": 171,
-      "text": "The Old Testament Library: Jeremiah, by Robert P. Carrol, Philadelphia 1986, p. 225; William L. Holladay: Jeremiah 1, Philadelphia 1986, p. 271."
+      "text": "(172) cf. New International Commentary on the Old Testament, Jeremiah, p. 300."
     },
     {
       "id": 172,
-      "text": "cf. New International Commentary on the Old Testament, Jeremiah, p. 300."
+      "text": "(173) للمؤلف: مناظرات يوحنا كاسيان ، طبعة 1967، ص 315."
     },
     {
       "id": 173,
-      "text": "للمؤلف: مناظرات يوحنا كاسيان ، طبعة 1967، ص 315."
+      "text": "(174) St Chrys. On Exhort to Theodore 1:7."
     },
     {
       "id": 174,
-      "text": "St Chrys. On Exhort to Theodore 1:7."
+      "text": "(175) On Matt. hom., 26:7."
     },
     {
       "id": 175,
-      "text": "On Matt. hom., 26:7."
+      "text": "(176) In 1 Cor 23:6."
     },
     {
       "id": 176,
-      "text": "In 1 Cor 23:6."
+      "text": "(177) In 1 Cor. hom. 23."
     },
     {
       "id": 177,
-      "text": "In 1 Cor. hom. 23."
+      "text": "(178) Letters to the Fallen Theodore, 1:7."
     },
     {
       "id": 178,
-      "text": "Letters to the Fallen Theodore, 1:7."
+      "text": "(179) Ep 44:1."
     },
     {
       "id": 179,
-      "text": "Ep 44:1."
+      "text": "(180) Cassian: Cof. 13:7."
     },
     {
       "id": 180,
-      "text": "Cassian: Cof. 13:7."
+      "text": "(181) Tert. On Repentance 8."
     },
     {
       "id": 181,
-      "text": "Tert. On Repentance 8."
+      "text": "(182) للمؤلف: الحب الإلهي، ص 730 إلخ."
     },
     {
       "id": 182,
-      "text": "للمؤلف: الحب الإلهي، ص 730 إلخ."
+      "text": "(183) Concerning Statues 12:6."
     },
     {
       "id": 183,
-      "text": "Concerning Statues 12:6."
+      "text": "(184) The New Bible Commentary, p. 634."
     },
     {
       "id": 184,
-      "text": "The New Bible Commentary, p. 634."
+      "text": "(185) اشتهرت جلعاد شرقي نهو الأردن بالبلسم الذي يستخدم كدواء (تك 25:37)."
     },
     {
       "id": 185,
-      "text": "اشتهرت جلعاد شرقي نهو الأردن بالبلسم الذي يستخدم كدواء (تك 25:37)."
+      "text": "(186) Ep. 46:5."
     },
     {
       "id": 186,
-      "text": "Ep. 46:5."
+      "text": "(187) St. Basil. Ep 243:4."
     },
     {
       "id": 187,
-      "text": "St. Basil. Ep 243:4."
+      "text": "(188) St. Chrysostom: An Exh. to Theodore 1:1."
     },
     {
       "id": 188,
-      "text": "St. Chrysostom: An Exh. to Theodore 1:1."
+      "text": "(189) Ep 122:2."
     },
     {
       "id": 189,
-      "text": "Ep 122:2."
+      "text": "(190) Poem 31:407."
     },
     {
       "id": 190,
-      "text": "Poem 31:407."
+      "text": "(191) John Guest: The Communicator's Connentary p.88."
     },
     {
       "id": 191,
-      "text": "John Guest: The Communicator's Connentary p.88."
+      "text": "(192) cf. R.C. Clements: Jeremiah, 1988, p.60."
     },
     {
       "id": 192,
-      "text": "cf. R.C. Clements: Jeremiah, 1988, p.60."
+      "text": "(193) Paschal Letters 9."
     },
     {
       "id": 193,
-      "text": "Paschal Letters 9."
+      "text": "(194) Pastoral Rule 3:11."
     },
     {
       "id": 194,
-      "text": "Pastoral Rule 3:11."
+      "text": "(195) Cassian: Conferences, 23:1."
     },
     {
       "id": 195,
-      "text": "Cassian: Conferences, 23:1."
+      "text": "(196) Ibid 16:18."
     },
     {
       "id": 196,
-      "text": "Ibid 16:18."
+      "text": "(197) In Eph. hom. 14."
     },
     {
       "id": 197,
-      "text": "In Eph. hom. 14."
+      "text": "(198) The Ascetic Homiles, 48."
     },
     {
       "id": 198,
-      "text": "The Ascetic Homiles, 48."
+      "text": "(199) Ibid."
     },
     {
       "id": 199,
-      "text": "Ibid."
+      "text": "(200) In Loc. PL 24:744."
     },
     {
       "id": 200,
-      "text": "In Loc. PL 24:744."
+      "text": "(201) On Psalm 122."
     },
     {
       "id": 201,
-      "text": "On Psalm 122."
+      "text": "(202) St. John Chrysostom: Concerning Statues, 2."
     },
     {
       "id": 202,
-      "text": "St. John Chrysostom: Concerning Statues, 2."
+      "text": "(203) St. Jerome: On Psalms, hom., 51."
     },
     {
       "id": 203,
-      "text": "St. Jerome: On Psalms, hom., 51."
+      "text": "(204) St. Jerome: Epistle 22:26."
     },
     {
       "id": 204,
-      "text": "St. Jerome: Epistle 22:26."
+      "text": "(205) Epistle 22:6."
     },
     {
       "id": 205,
-      "text": "Epistle 22:6."
+      "text": "(206) St. Gregory Naz.: Preliminary Disc. against Eunomious, 7"
     },
     {
       "id": 206,
-      "text": "St. Gregory Naz.: Preliminary Disc. against Eunomious, 7"
+      "text": "(207) In Gen. hom. 3:2."
     },
     {
       "id": 207,
-      "text": "In Gen. hom. 3:2."
+      "text": "(208) ترشيش: هذا الاسم غالبًا مشتق من كلمة \"رشش\"، وُجدت في اللغة الأكادية مرتبطة بالمعادن البراقة ومنتجات المناجم، لهذا اشتهر هذا الاسم بمعنى تكرير المعادن."
     },
     {
       "id": 208,
-      "text": "ترشيش: هذا الاسم غالبًا مشتق من كلمة \"رشش\"، وُجدت في اللغة الأكادية مرتبطة بالمعادن البراقة ومنتجات المناجم، لهذا اشتهر هذا الاسم بمعنى تكرير المعادن."
+      "text": "(209) Cat. Lect., 3:5."
     },
     {
       "id": 209,
-      "text": "يرى العلامة أوريجينوس أن كلمة ترشيش تعني بحرًا أو تأملًا في الفرح أو جمالًا، وقد أراد يونان النبي أن ينزل إليها، أي إلى بحر حكمته البشرية وجمالها والفرح بها عوض الطاعة للوصية الإلهية الصعبة الخاصة بخلاص أهل نينوى ( راجع كتابنا عن سفر يونان )."
+      "text": "(210) De Baptismo, 2."
     },
     {
       "id": 210,
-      "text": "شعب ترشيش جاء عن ياوان (تك 10: 4)، وُيعتقد أنها ترتيسوس الواقعة في جنوب أسبانيا قرب جبل طارق، ولعلها هي قرطاجنة المدينة الواقعة شمال غرب أفريقيا. كانت غنية جدًا بالمعادن كالفضة المطرقة، والمصنوعة ألواحًا (إر 10: 9) والحديد والقصدير والرصاص. إن كانت شبا وددان تمثلان التجارة في الشرق، فإن ترشيش تمثل التجارة في الغرب، لهذا جاء في حزقيال النبي: \"شبا وددان وتجار ترشيش وكل أشبالها يقولون لك: هل لسلبِ سلبٍ أنتَ جاءٍ؟! هل لغنم غنيمةٍ جمعت جماعتك لحمل الفضة والذهب؟! لأخذ الماشية والقنية لنهب نهبٍ عظيمٍ؟!\" (38: 13)."
+      "text": "(211) ميمر عن المعمودية."
     },
     {
       "id": 211,
-      "text": "Cat. Lect., 3:5."
+      "text": "(212) أي أن موطن النفس كان في اللَّه، ثم بسقوطها جاءت في جسد الفساد."
     },
     {
       "id": 212,
-      "text": "De Baptismo, 2."
+      "text": "(213) \"السماء المنبسطة\" بين الخير والشر تتمثل في كلمات الحكمة التي تمكن الإنسان من التمييز بين الخير والشر."
     },
     {
       "id": 213,
-      "text": "ميمر عن المعمودية."
+      "text": "(214) In Jer. hom. 8:1,2."
     },
     {
       "id": 214,
-      "text": "أي أن موطن النفس كان في اللَّه، ثم بسقوطها جاءت في جسد الفساد."
+      "text": "(215) In Jer. hom. 8:3,4."
     },
     {
       "id": 215,
-      "text": "\"السماء المنبسطة\" بين الخير والشر تتمثل في كلمات الحكمة التي تمكن الإنسان من التمييز بين الخير والشر."
+      "text": "(216) جاء في الرسالة الأولى والثانية إلى أهل تسالونيكي: \"بولس وسلوانس وتيموثاوس إلى كنيسة التسالونيكيين\"."
     },
     {
       "id": 216,
-      "text": "In Jer. hom. 8:1,2."
+      "text": "(217) يرى العلامة أوريجينوس أن الحياة السماوية سوف تحمل درجات بحسب استحقاق كل واحد ومشاركته للسيد المسيح، وسيكون هناك تقدم مستمر من درجة إلى أخرى."
     },
     {
       "id": 217,
-      "text": "In Jer. hom. 8:3,4."
+      "text": "(218) Ibid 8:4-6."
     },
     {
       "id": 218,
-      "text": "جاء في الرسالة الأولى والثانية إلى أهل تسالونيكي: \"بولس وسلوانس وتيموثاوس إلى كنيسة التسالونيكيين\"."
+      "text": "(219) Ibid 8:7."
     },
     {
       "id": 219,
-      "text": "يرى العلامة أوريجينوس أن الحياة السماوية سوف تحمل درجات بحسب استحقاق كل واحد ومشاركته للسيد المسيح، وسيكون هناك تقدم مستمر من درجة إلى أخرى."
+      "text": "(220) Ibid."
     },
     {
       "id": 220,
-      "text": "Ibid 8:4-6."
+      "text": "(221) R.E. Clements: Jeremiah, Atlanta 1988, p.73."
     },
     {
       "id": 221,
-      "text": "Ibid 8:7."
+      "text": "(222) Ibid 73-75."
     },
     {
       "id": 222,
-      "text": "Ibid."
+      "text": "(223) In Jer. hom. 9: 1, 2."
     },
     {
       "id": 223,
-      "text": "R.E. Clements: Jeremiah, Atlanta 1988, p.73."
+      "text": "(224) St. John Chrysostom: In Gal. ch. 3."
     },
     {
       "id": 224,
-      "text": "Ibid 73-75."
+      "text": "(225) Four Discources Against the Arians, 2: 4; Epist. 59 ad Epictetum; De Synodis, 45."
     },
     {
       "id": 225,
-      "text": "In Jer. hom. 9: 1, 2."
+      "text": "(226) Of the Christian Faith, 5, 14, 178."
     },
     {
       "id": 226,
-      "text": "St. John Chrysostom: In Gal. ch. 3."
+      "text": "(227) نحن نعلم أن \"مصر\" تمثل بالنسبة لأوريجينوس \"هذا العالم\" أو \"الحياة المظلمة في هذا العالم\"."
     },
     {
       "id": 227,
-      "text": "Four Discources Against the Arians, 2: 4; Epist. 59 ad Epictetum; De Synodis, 45."
+      "text": "(228) In Jer. hom. 9: 2."
     },
     {
       "id": 228,
-      "text": "Of the Christian Faith, 5, 14, 178."
+      "text": "(229) تسبحة الثلاثة فتية 27 ."
     },
     {
       "id": 229,
-      "text": "نحن نعلم أن \"مصر\" تمثل بالنسبة لأوريجينوس \"هذا العالم\" أو \"الحياة المظلمة في هذا العالم\"."
+      "text": "(230) On Prayer, 3,: 14."
     },
     {
       "id": 230,
-      "text": "In Jer. hom. 9: 2."
+      "text": "(231) In Jer. hom. 9: 2,3."
     },
     {
       "id": 231,
-      "text": "تسبحة الثلاثة فتية 27 ."
+      "text": "(232) Ibid 9: 4."
     },
     {
       "id": 232,
-      "text": "On Prayer, 3,: 14."
+      "text": "(233) In hom. hom 14."
     },
     {
       "id": 233,
-      "text": "In Jer. hom. 9: 2,3."
+      "text": "(234) cf. William Holladay: Jeremiah, vol. 1, p. 358 ff."
     },
     {
       "id": 234,
-      "text": "Ibid 9: 4."
+      "text": "(235) In Jer. hom. 10: 1"
     },
     {
       "id": 235,
-      "text": "In hom. hom 14."
+      "text": "(236) cf. William Holladay: Jeremiah, vol. 1, p. 372."
     },
     {
       "id": 236,
-      "text": "cf. William Holladay: Jeremiah, vol. 1, p. 358 ff."
+      "text": "(237) In Jer. hom. 10: 1"
     },
     {
       "id": 237,
-      "text": "In Jer. hom. 10: 1"
+      "text": "(238) Ibid 10: 2."
     },
     {
       "id": 238,
-      "text": "cf. William Holladay: Jeremiah, vol. 1, p. 372."
+      "text": "(239) Ibid 10: 3."
     },
     {
       "id": 239,
-      "text": "In Jer. hom. 10: 1"
+      "text": "(240) On Prayer, 8: 2."
     },
     {
       "id": 240,
-      "text": "Ibid 10: 2."
+      "text": "(241) In Jer. hom. 10: 4,5."
     },
     {
       "id": 241,
-      "text": "Ibid 10: 3."
+      "text": "(242) In Jer. hom. 10: 5."
     },
     {
       "id": 242,
-      "text": "On Prayer, 8: 2."
+      "text": "(243) In Jer. hom. 10: 6."
     },
     {
       "id": 243,
-      "text": "In Jer. hom. 10: 4,5."
+      "text": "(244) In Jer. hom. 10: 7."
     },
     {
       "id": 244,
-      "text": "In Jer. hom. 10: 5."
+      "text": "(245) In Jer. hom. 10: 8."
     },
     {
       "id": 245,
-      "text": "In Jer. hom. 10: 6."
+      "text": "(246) In Jer. hom. 11: 1,2."
     },
     {
       "id": 246,
-      "text": "In Jer. hom. 10: 7."
+      "text": "(247) In Jer. hom. 11: 3."
     },
     {
       "id": 247,
-      "text": "In Jer. hom. 10: 8."
+      "text": "(248) William L Holladay: Jeremiah, vol. 1, p. 396."
     },
     {
       "id": 248,
-      "text": "In Jer. hom. 11: 1,2."
+      "text": "(249) cf. J.A. Thompson: The Book of Jeremiah, Michgan 1981, p. 364-5."
     },
     {
       "id": 249,
-      "text": "In Jer. hom. 11: 3."
+      "text": "(250) J. Bright: Jeremiah, N.Y. 1986, p. 94."
     },
     {
       "id": 250,
-      "text": "William L Holladay: Jeremiah, vol. 1, p. 396."
+      "text": "(251) Serm. on N. T. 28:2."
     },
     {
       "id": 251,
-      "text": "cf. J.A. Thompson: The Book of Jeremiah, Michgan 1981, p. 364-5."
+      "text": "(252) In Matt. hom. 56:2."
     },
     {
       "id": 252,
-      "text": "J. Bright: Jeremiah, N.Y. 1986, p. 94."
+      "text": "(253) On Ps. hom 45."
     },
     {
       "id": 253,
-      "text": "Serm. on N. T. 28:2."
+      "text": "(254) St. Jerome: On Ps. hom. 26. (see Com. on Jer. PL 24:769; Epist. 7:3 PL 22:340."
     },
     {
       "id": 254,
-      "text": "In Matt. hom. 56:2."
+      "text": "(255) In Jer. hom. 11:5."
     },
     {
       "id": 255,
-      "text": "On Ps. hom 45."
+      "text": "(256) Simil. 9:16."
     },
     {
       "id": 256,
-      "text": "St. Jerome: On Ps. hom. 26. (see Com. on Jer. PL 24:769; Epist. 7:3 PL 22:340."
+      "text": "(257) De Baptismo 1."
     },
     {
       "id": 257,
-      "text": "In Jer. hom. 11:5."
+      "text": "(258) Ep. 1 ad Serap. 4."
     },
     {
       "id": 258,
-      "text": "Simil. 9:16."
+      "text": "(259) Adv. Eunom. 5."
     },
     {
       "id": 259,
-      "text": "De Baptismo 1."
+      "text": "(260) J. Bright: Jeremiah, N.Y. 1986, p. 94."
     },
     {
       "id": 260,
-      "text": "Ep. 1 ad Serap. 4."
+      "text": "(261) Holladay, p.397."
     },
     {
       "id": 261,
-      "text": "Adv. Eunom. 5."
+      "text": "(262) R. K. Harrison: Jeremiah and Lemantations (The Tyndale Old Testament Comm.), 1973, p. 99."
     },
     {
       "id": 262,
-      "text": "J. Bright: Jeremiah, N.Y. 1986, p. 94."
+      "text": "(263) cf. Thompson, p. 366."
     },
     {
       "id": 263,
-      "text": "Holladay, p.397."
+      "text": "(264) In Jer. hom. 12:1,2."
     },
     {
       "id": 264,
-      "text": "R. K. Harrison: Jeremiah and Lemantations (The Tyndale Old Testament Comm.), 1973, p. 99."
+      "text": "(265) Celements: Jeremiah, p. 86."
     },
     {
       "id": 265,
-      "text": "cf. Thompson, p. 366."
+      "text": "(266) In Jerem. 12:3,4."
     },
     {
       "id": 266,
-      "text": "In Jer. hom. 12:1,2."
+      "text": "(267) Ibid 12:5,6."
     },
     {
       "id": 267,
-      "text": "Celements: Jeremiah, p. 86."
+      "text": "(268) In Jerem. 12:7,8."
     },
     {
       "id": 268,
-      "text": "In Jerem. 12:3,4."
+      "text": "(269) Ibid 12:9-12."
     },
     {
       "id": 269,
-      "text": "Ibid 12:5,6."
+      "text": "(270) In Num. hom. 15."
     },
     {
       "id": 270,
-      "text": "In Jerem. 12:7,8."
+      "text": "(271) In Jer. hom. 12:9-12."
     },
     {
       "id": 271,
-      "text": "Ibid 12:9-12."
+      "text": "(272) In Num. hom. 12."
     },
     {
       "id": 272,
-      "text": "In Num. hom. 15."
+      "text": "(273) In Jer. hom. 12:13."
     },
     {
       "id": 273,
-      "text": "In Jer. hom. 12:9-12."
+      "text": "(274) In Exod. hom. 12:3."
     },
     {
       "id": 274,
-      "text": "In Num. hom. 12."
+      "text": "(275) Holladay, p. 410."
     },
     {
       "id": 275,
-      "text": "In Jer. hom. 12:13."
+      "text": "(276) Holladay, p. 409."
     },
     {
       "id": 276,
-      "text": "In Exod. hom. 12:3."
+      "text": "(277) On Ps. hom. 3."
     },
     {
       "id": 277,
-      "text": "Holladay, p. 410."
+      "text": "(278) John Guest: Jeremiah, p. 116-7."
     },
     {
       "id": 278,
-      "text": "Holladay, p. 409."
+      "text": "(279) J. Bright: Jeremiah, 1965, p. 95."
     },
     {
       "id": 279,
-      "text": "On Ps. hom. 3."
+      "text": "(280) cf. John Bright: Jeremiah (The Anchor Bible, vol. 23), p. 102; Thompson: Jeremiah, p. 379."
     },
     {
       "id": 280,
-      "text": "John Guest: Jeremiah, p. 116-7."
+      "text": "(281) راجع كتابنا: حزقيال، 1993 ، تفسير الأصحاح 47 ، ص 426."
     },
     {
       "id": 281,
-      "text": "J. Bright: Jeremiah, 1965, p. 95."
+      "text": "(282) Holladay: Jeremiah, vol.1, p. 431."
     },
     {
       "id": 282,
-      "text": "cf. John Bright: Jeremiah (The Anchor Bible, vol. 23), p. 102; Thompson: Jeremiah, p. 379."
+      "text": "(283) PG 46:416 c."
     },
     {
       "id": 283,
-      "text": "راجع كتابنا: حزقيال، 1993 ، تفسير الأصحاح 47 ، ص 426."
+      "text": "(284) In Col. hom.6."
     },
     {
       "id": 284,
-      "text": "Holladay: Jeremiah, vol.1, p. 431."
+      "text": "(285) In 1 Cor. hom., 7:2."
     },
     {
       "id": 285,
-      "text": "PG 46:416 c."
+      "text": "(286) In Matt. hom. 12:1."
     },
     {
       "id": 286,
-      "text": "In Col. hom.6."
+      "text": "(287) John Bright: Jeremiah, p. 101."
     },
     {
       "id": 287,
-      "text": "In 1 Cor. hom., 7:2."
+      "text": "(288) St. Cassian: Conf. 21:14."
     },
     {
       "id": 288,
-      "text": "In Matt. hom. 12:1."
+      "text": "(289) Holladay, p. 634-5."
     },
     {
       "id": 289,
-      "text": "John Bright: Jeremiah, p. 101."
+      "text": "(290) تفسير مزمور 47 ."
     },
     {
       "id": 290,
-      "text": "St. Cassian: Conf. 21:14."
+      "text": "(291) Holladay, Jeremiah, vol.1, Philadelphia 1986, p. 439."
     },
     {
       "id": 291,
-      "text": "Holladay, p. 634-5."
+      "text": "(292) Thompson: The Book of Jeremiah, p. 387."
     },
     {
       "id": 292,
-      "text": "Holladay, Jeremiah, vol.1, Philadelphia 1986, p. 439."
+      "text": "(293) On Ps 49 (48)."
     },
     {
       "id": 293,
-      "text": "Thompson: The Book of Jeremiah, p. 387."
+      "text": "(294) On Ps 48, no. 4."
     },
     {
       "id": 294,
-      "text": "On Ps 49 ."
+      "text": "(295) On Lazarus and the Rich Man, Sermon 3."
     },
     {
       "id": 295,
-      "text": "On Ps 48, no. 4."
+      "text": "(296) Ibid 4."
     },
     {
       "id": 296,
-      "text": "On Lazarus and the Rich Man, Sermon 3."
+      "text": "(297) On Prayer, 13:2."
     },
     {
       "id": 297,
-      "text": "Ibid 4."
+      "text": "(298) المؤلف: الحب الإلهي، الإسكندرية 1967، ص 43."
     },
     {
       "id": 298,
-      "text": "On Prayer, 13:2."
+      "text": "(299) R.E. Clements: Jeremiah, Atlanta 1988, p. 95."
     },
     {
       "id": 299,
-      "text": "المؤلف: الحب الإلهي، الإسكندرية 1967، ص 43."
+      "text": "(300) يتم هذا في المعمودية حيث تتخلص النفس من القوات الشريرة."
     },
     {
       "id": 300,
-      "text": "R.E. Clements: Jeremiah, Atlanta 1988, p. 95."
+      "text": "(301) In Jer. hom. 13:1,2."
     },
     {
       "id": 301,
-      "text": "يتم هذا في المعمودية حيث تتخلص النفس من القوات الشريرة."
+      "text": "(302) In Jer. hom. 13:3."
     },
     {
       "id": 302,
-      "text": "In Jer. hom. 13:1,2."
+      "text": "(303) In Jer. hom. 14:5."
     },
     {
       "id": 303,
-      "text": "In Jer. hom. 13:3."
+      "text": "(304) In Jer. hom. 14:1."
     },
     {
       "id": 304,
-      "text": "In Jer. hom. 14:5."
+      "text": "(305) In Jer. hom. 14:5."
     },
     {
       "id": 305,
-      "text": "In Jer. hom. 14:1."
+      "text": "(306) In Jer. hom. 14:1."
     },
     {
       "id": 306,
-      "text": "In Jer. hom. 14:5."
+      "text": "(307) In Jer. hom. 14:3, 4."
     },
     {
       "id": 307,
-      "text": "In Jer. hom. 14:1."
+      "text": "(308) In Jer. hom. 15:1-3."
     },
     {
       "id": 308,
-      "text": "In Jer. hom. 14:3, 4."
+      "text": "(309) In Jer. hom. 14:6."
     },
     {
       "id": 309,
-      "text": "In Jer. hom. 15:1-3."
+      "text": "(310) In Jer. hom. 15:1-3."
     },
     {
       "id": 310,
-      "text": "In Jer. hom. 14:6."
+      "text": "(311) In Jer. hom.14:7."
     },
     {
       "id": 311,
-      "text": "In Jer. hom. 15:1-3."
+      "text": "(312) In Jer. hom. 14:8."
     },
     {
       "id": 312,
-      "text": "In Jer. hom.14:7."
+      "text": "(313) In Jer. hom. 14:9,10."
     },
     {
       "id": 313,
-      "text": "In Jer. hom. 14:8."
+      "text": "(314) In Jer. hom. 14:11."
     },
     {
       "id": 314,
-      "text": "In Jer. hom. 14:9,10."
+      "text": "(315) In Jer. hom. 14:12,13."
     },
     {
       "id": 315,
-      "text": "In Jer. hom. 14:11."
+      "text": "(316) John Guest: Jeremiah, p 129."
     },
     {
       "id": 316,
-      "text": "In Jer. hom. 14:12,13."
+      "text": "(317) In Jer. hom. 14:14."
     },
     {
       "id": 317,
-      "text": "John Guest: Jeremiah, p 129."
+      "text": "(318) In Jer. hom. 14:15."
     },
     {
       "id": 318,
-      "text": "In Jer. hom. 14:14."
+      "text": "(319) In Jer. hom. 14:16."
     },
     {
       "id": 319,
-      "text": "In Jer. hom. 14:15."
+      "text": "(320) In Jer. hom. 14:16."
     },
     {
       "id": 320,
-      "text": "In Jer. hom. 14:16."
+      "text": "(321) In Jer. hom. 14:17."
     },
     {
       "id": 321,
-      "text": "In Jer. hom. 14:16."
+      "text": "(322) 12. المؤلف: الحب الرعوي ص 473، 474."
     },
     {
       "id": 322,
-      "text": "In Jer. hom. 14:17."
-    },
-    {
-      "id": 12,
-      "text": "المؤلف: الحب الرعوي ص 473، 474."
-    },
-    {
-      "id": 13,
-      "text": "In Jer. hom. 14:18."
-    },
-    {
-      "id": 14,
-      "text": "In Jer. hom. 14:18."
-    },
-    {
-      "id": 15,
-      "text": "In Gen. PG 53:36 D - 37A."
-    },
-    {
-      "id": 16,
-      "text": "In Matt. PG 58:715 A-B."
-    },
-    {
-      "id": 17,
-      "text": "The Sixth Instruction, 19."
-    },
-    {
-      "id": 18,
-      "text": "In 1 Cor. hom. 3:9."
-    },
-    {
-      "id": 19,
-      "text": "In Acts. hom. 18."
-    },
-    {
-      "id": 20,
-      "text": "In Matt. hom. 78:3."
-    },
-    {
-      "id": 21,
-      "text": "Journal of Biblical Literature 85, 401-435."
-    },
-    {
-      "id": 22,
-      "text": "Thomposon, Jeremiah, p. 404."
-    },
-    {
-      "id": 23,
-      "text": "Holladay, p. 469."
-    },
-    {
-      "id": 24,
-      "text": "المؤلف: حزقيال، 1993 ، ص 248-249."
-    },
-    {
-      "id": 25,
-      "text": "للمؤلف: إشعياء 1990 ، ص 120."
-    },
-    {
-      "id": 26,
-      "text": "St. Jerome: Ep. 22:20, 21."
-    },
-    {
-      "id": 27,
-      "text": "Thompson, p. 404."
-    },
-    {
-      "id": 28,
-      "text": "Holladay, p. 470."
-    },
-    {
-      "id": 29,
-      "text": "Ibid."
-    },
-    {
-      "id": 30,
-      "text": "Thompson, p. 405."
-    },
-    {
-      "id": 31,
-      "text": "De Vaux: Ancient Israel, p. 59-60; Holladay, p. 471."
-    },
-    {
-      "id": 32,
-      "text": "Thomposon, p. 408."
-    },
-    {
-      "id": 33,
-      "text": "In Jer. hom. 16:1."
-    },
-    {
-      "id": 34,
-      "text": "In Jer. hom. 16:2."
-    },
-    {
-      "id": 35,
-      "text": "In Jer. hom. 16:3-4."
-    },
-    {
-      "id": 36,
-      "text": "Thomposon, p. 411."
-    },
-    {
-      "id": 37,
-      "text": "In Jer. hom. 16:5."
-    },
-    {
-      "id": 38,
-      "text": "St. Aug. harm. of gospels 1:26."
-    },
-    {
-      "id": 39,
-      "text": "In Jer. hom. 16:8."
-    },
-    {
-      "id": 40,
-      "text": "In Jer. hom. 16 9."
-    },
-    {
-      "id": 41,
-      "text": "In Jer. hom. 16:10."
-    },
-    {
-      "id": 42,
-      "text": "Holladay: Jeremiah, vol. 1, p. 495."
-    },
-    {
-      "id": 43,
-      "text": "Holladay, p. 487-8."
-    },
-    {
-      "id": 44,
-      "text": "R.E. Clements: Interpretation, Jeremiah, Atlanta 1988, p.104."
-    },
-    {
-      "id": 45,
-      "text": "In Gen. hom. 2:3."
-    },
-    {
-      "id": 46,
-      "text": "Sermons on New Testaments Lessons, 46:2."
-    },
-    {
-      "id": 47,
-      "text": "In Jer. hom 15:5."
-    },
-    {
-      "id": 48,
-      "text": "On Continence, 10."
-    },
-    {
-      "id": 49,
-      "text": "On Ps. 37."
-    },
-    {
-      "id": 50,
-      "text": "City of God, 15:18."
-    },
-    {
-      "id": 51,
-      "text": "On Christian Doctrine, 1:22."
-    },
-    {
-      "id": 52,
-      "text": "Enchiridion 114."
-    },
-    {
-      "id": 53,
-      "text": "On the Lapsed, 17."
-    },
-    {
-      "id": 54,
-      "text": "Holladay: Jeremiah, vol. 1, p. 495."
-    },
-    {
-      "id": 55,
-      "text": "R.E. Clements, Jeremiah, p. 107."
-    },
-    {
-      "id": 56,
-      "text": "On Matt. hom. 29:2."
-    },
-    {
-      "id": 57,
-      "text": "In Matt. hom. 29:2."
-    },
-    {
-      "id": 58,
-      "text": "Paschal Letters, 6."
-    },
-    {
-      "id": 59,
-      "text": "قاموس الكتاب المقدس : (مجمع الكنائس في الشرق الأدنى)، ص 293،294 ."
-    },
-    {
-      "id": 60,
-      "text": "Holladay, p. 498-9."
-    },
-    {
-      "id": 61,
-      "text": "Cf. St. Hyppolutus: Treatise on Antichrist, 55."
-    },
-    {
-      "id": 62,
-      "text": "Against Eunomius, 12:1."
-    },
-    {
-      "id": 63,
-      "text": "In Exod. 1:5."
-    },
-    {
-      "id": 64,
-      "text": "In Jer. hom. 17."
-    },
-    {
-      "id": 65,
-      "text": "الحيوانات (أوريجينوس)."
-    },
-    {
-      "id": 66,
-      "text": "In Jer. hom 17:1."
-    },
-    {
-      "id": 67,
-      "text": "In Jer. hom. 17:2."
-    },
-    {
-      "id": 68,
-      "text": "In Jer. hom. 17."
-    },
-    {
-      "id": 69,
-      "text": "In Jer.hom. 17:3."
-    },
-    {
-      "id": 70,
-      "text": "In Jer. hom. 17:4."
-    },
-    {
-      "id": 71,
-      "text": "In Jer. hom 17:4."
-    },
-    {
-      "id": 72,
-      "text": "In Jer. hom.17."
-    },
-    {
-      "id": 73,
-      "text": "In Jer. hom. 17:5."
-    },
-    {
-      "id": 74,
-      "text": "Sermons on New Testaments Lessons, 11:2."
-    },
-    {
-      "id": 75,
-      "text": "In Jer. hom. 17:6."
-    },
-    {
-      "id": 76,
-      "text": "In Matt. hom. 11."
-    },
-    {
-      "id": 77,
-      "text": "On Ps. hom. 2."
-    },
-    {
-      "id": 78,
-      "text": "In Jer. hom. 17:6."
-    },
-    {
-      "id": 79,
-      "text": "St. John Cassian: Conferences."
-    },
-    {
-      "id": 80,
-      "text": "Ibid."
-    },
-    {
-      "id": 81,
-      "text": "Holladay, p. 510."
-    },
-    {
-      "id": 82,
-      "text": "رسالة برناباس 15: 6-7."
-    },
-    {
-      "id": 83,
-      "text": "De Principiis 4:3:2."
-    },
-    {
-      "id": 84,
-      "text": "City of God, 22:30."
-    },
-    {
-      "id": 85,
-      "text": "للمؤلف: المسيح في سر الأفخارستيا، 1973 ، ص225 ."
-    },
-    {
-      "id": 86,
-      "text": "On Ps. hom. 21."
-    },
-    {
-      "id": 87,
-      "text": "In Jer. hom. 18:2."
-    },
-    {
-      "id": 88,
-      "text": "In Jer. hom. 18:1."
-    },
-    {
-      "id": 89,
-      "text": "In Jer. hom. 18:3."
-    },
-    {
-      "id": 90,
-      "text": "Cassian: Confer. 4:5."
-    },
-    {
-      "id": 91,
-      "text": "Methoduis: Banquet of 10 Virgins, 3:5."
-    },
-    {
-      "id": 92,
-      "text": "On Resurrection, 1:6."
-    },
-    {
-      "id": 93,
-      "text": "Instructions to Catechumens, 4."
-    },
-    {
-      "id": 94,
-      "text": "In Jer. hom. 18:4."
-    },
-    {
-      "id": 95,
-      "text": "In Jer. hom. 18:5."
-    },
-    {
-      "id": 96,
-      "text": "Conc. Statues hom. 5:16."
-    },
-    {
-      "id": 97,
-      "text": "In Jer. hom. 18:6."
-    },
-    {
-      "id": 98,
-      "text": "De verb Habents."
-    },
-    {
-      "id": 99,
-      "text": "De mut. nom. PG 51:143."
-    },
-    {
-      "id": 100,
-      "text": "Ad pop. PG 49:66,67."
-    },
-    {
-      "id": 101,
-      "text": "On the Statues, hom. 5:16."
-    },
-    {
-      "id": 102,
-      "text": "Tertulian: Adv. Marcion, 2:24."
-    },
-    {
-      "id": 103,
-      "text": "In Jer. hom. 18:8."
-    },
-    {
-      "id": 104,
-      "text": "In Jer. hom. 18:8."
-    },
-    {
-      "id": 105,
-      "text": "None can injure a man unless he injures himself, 2."
-    },
-    {
-      "id": 106,
-      "text": "Epistle 46:3."
-    },
-    {
-      "id": 107,
-      "text": "Holladay, Jeremiah, p. 523."
-    },
-    {
-      "id": 108,
-      "text": "Conc. Virgin. 1:5."
-    },
-    {
-      "id": 109,
-      "text": "In Jer. hom. 18:9."
-    },
-    {
-      "id": 110,
-      "text": "Cassian: Conference 2:24."
-    },
-    {
-      "id": 111,
-      "text": "In Jer. hom. 18:10."
-    },
-    {
-      "id": 112,
-      "text": "Thompson, Jeremiah, p. 440."
-    },
-    {
-      "id": 113,
-      "text": "Thompson: Jeremiah, p. 448."
-    },
-    {
-      "id": 114,
-      "text": "The Ninth Instruction."
-    },
-    {
-      "id": 115,
-      "text": "John Guest: Jeremiah, p. 151."
-    },
-    {
-      "id": 116,
-      "text": "Holladay, Jeremiah, vol. 1, p. 539."
-    },
-    {
-      "id": 117,
-      "text": "Josephus: Wars of the Jews 6:3-4."
-    },
-    {
-      "id": 118,
-      "text": "Thompson, p. 452; J.A. Wilson: The Culture of Ancient Egypt, 1951, p. 56-58."
-    },
-    {
-      "id": 119,
-      "text": "In Jer. hom. 19:12."
-    },
-    {
-      "id": 120,
-      "text": "أي أن الذين لا يأخذون من نبوات إرميا سوى الجانب الحرفي، يفعلون مثل فشحور الذي ألقى النبي في الجب السفلى."
-    },
-    {
-      "id": 121,
-      "text": "In Jer. hom. 19:13."
-    },
-    {
-      "id": 122,
-      "text": "Cf. Holladay: Jeremiah, p. 543-4."
-    },
-    {
-      "id": 123,
-      "text": "City of God 16:26."
-    },
-    {
-      "id": 124,
-      "text": "Paschal letters, 2:3."
-    },
-    {
-      "id": 125,
-      "text": "Thompson: Jeremiah, p. 455."
-    },
-    {
-      "id": 126,
-      "text": "Holladay, p. 552-3."
-    },
-    {
-      "id": 127,
-      "text": "St. Chrysostom: In Colos., hom. 4."
-    },
-    {
-      "id": 128,
-      "text": "Duties of the Clergy, 3:18."
-    },
-    {
-      "id": 129,
-      "text": "Paschal Letters, 3."
-    },
-    {
-      "id": 130,
-      "text": "Letter 18 b:2."
-    },
-    {
-      "id": 131,
-      "text": "Paschal Letters, 10."
-    },
-    {
-      "id": 132,
-      "text": "Dialogue, 117."
-    },
-    {
-      "id": 133,
-      "text": "Apology, 1:13."
-    },
-    {
-      "id": 134,
-      "text": "Letter 18a:6."
-    },
-    {
-      "id": 135,
-      "text": "St. Ambrose: On belief in the Resurrection, 2:125."
-    },
-    {
-      "id": 136,
-      "text": "راجع قاموس الكتاب المقدس ، ص 540-541 ."
-    },
-    {
-      "id": 137,
-      "text": "R.C. Clements: Jeremiah, Atlanta Georgia, 1988, p. 125-6."
-    },
-    {
-      "id": 138,
-      "text": "Ibid, p.127."
-    },
-    {
-      "id": 139,
-      "text": "Josephus: Antiquities of the Jews, Grand Rapids, Mich., Baker Book House, 1984, vol. 3, p. 68."
-    },
-    {
-      "id": 140,
-      "text": "John Guest: Jeremiah, Texas 1988, p. 159."
-    },
-    {
-      "id": 141,
-      "text": "cf R.C. Clements, p 127 ; Holladay: Jeremiah, p. 570."
-    },
-    {
-      "id": 142,
-      "text": "Thompson: Jeremiah, p. 467."
-    },
-    {
-      "id": 143,
-      "text": "Holladay, p. 571."
-    },
-    {
-      "id": 144,
-      "text": "Ibid, p. 571."
-    },
-    {
-      "id": 145,
-      "text": "Works of Hyppolitus, 48."
-    },
-    {
-      "id": 146,
-      "text": "Ep. 54: 3 (Oxford 49."
-    },
-    {
-      "id": 147,
-      "text": "Select Demonstration 5: 2."
-    },
-    {
-      "id": 148,
-      "text": "R.C. Clements, p. 128."
-    },
-    {
-      "id": 149,
-      "text": "Holladay, p. 587."
-    },
-    {
-      "id": 150,
-      "text": "On Ps. 101, 1."
-    },
-    {
-      "id": 151,
-      "text": "الحب الرعوي، ص 326."
-    },
-    {
-      "id": 152,
-      "text": "Thompson, Jeremiah, p. 475."
-    },
-    {
-      "id": 153,
-      "text": "D.J. Wiseman: Chromicle of Chaldaean Kings, p. 63."
-    },
-    {
-      "id": 154,
-      "text": "See J. Bright: A History of Israel, p. 303, Thompson, p. 476."
-    },
-    {
-      "id": 155,
-      "text": "Thompson, Jeremiah, p. 478."
-    },
-    {
-      "id": 156,
-      "text": "Against Aruis, 16."
-    },
-    {
-      "id": 157,
-      "text": "Sermons on the N. T. Lessons, 19: 4."
-    },
-    {
-      "id": 158,
-      "text": "Holladay, Jeremiah, vol. 2, p. 595."
-    },
-    {
-      "id": 159,
-      "text": "Ibid, 597."
-    },
-    {
-      "id": 160,
-      "text": "John guest, p. 167."
-    },
-    {
-      "id": 161,
-      "text": "Ibid, 168."
-    },
-    {
-      "id": 162,
-      "text": "The Prayer of Job and David 5: 20."
-    },
-    {
-      "id": 163,
-      "text": "Strom. 4: 26."
-    },
-    {
-      "id": 164,
-      "text": "See Thompson: Jeremiah, p. 487."
-    },
-    {
-      "id": 165,
-      "text": "Institutes 4: 38."
-    },
-    {
-      "id": 166,
-      "text": "Thompson: Jeremiah, p. 489."
-    },
-    {
-      "id": 167,
-      "text": "Holladay, Jeremiah, vol. 1, p. 620; 4 Q Flor 1.11; Q Bless 1.3-4."
-    },
-    {
-      "id": 168,
-      "text": "George F. Moore, Judaism in the First Centuries of the Christian Era, The Age of Tannaim, Cambridge, Harvard University; 1950-59, 2: 325."
-    },
-    {
-      "id": 169,
-      "text": "Thompson: Jeremiah, p. 490."
-    },
-    {
-      "id": 170,
-      "text": "In Matt. hom. 54: 8."
-    },
-    {
-      "id": 171,
-      "text": "R. E. Clements: Jeremiah, Atlanta 1988, p. 140; Thompson, Jeremiah, p. 493."
-    },
-    {
-      "id": 172,
-      "text": "Holladay, Jeremiah, vol. 1, p. 628."
-    },
-    {
-      "id": 173,
-      "text": "St. Cyprian: Ep. 39 (Oxford 43: 5)."
-    },
-    {
-      "id": 174,
-      "text": "St. Cyprian on the lapsed, 27."
-    },
-    {
-      "id": 175,
-      "text": "John Bright: Jeremiah, p. 152; Thompson: Jeremiah, p. 498."
-    },
-    {
-      "id": 176,
-      "text": "St. Iraeneus: Adv. Haer."
-    },
-    {
-      "id": 177,
-      "text": "St. Chrysostom: In Matt. hom., 54: 8."
-    },
-    {
-      "id": 178,
-      "text": "Letter to the Fallen Theodore 1: 8."
-    },
-    {
-      "id": 179,
-      "text": "Stromata 2: 2."
-    },
-    {
-      "id": 180,
-      "text": "St. Augustine: in Joan. 36: 8."
-    },
-    {
-      "id": 181,
-      "text": "St. Gergory Naz.: On his father's silence, 16."
-    },
-    {
-      "id": 182,
-      "text": "On Prayer 10: 2."
-    },
-    {
-      "id": 183,
-      "text": "In Gen. hom. 1: 7."
-    },
-    {
-      "id": 184,
-      "text": "In Gen. hom. 12: 1."
-    },
-    {
-      "id": 185,
-      "text": "St. Jerome: Ep., 122: 3."
-    },
-    {
-      "id": 186,
-      "text": "The Collegeville Bible Comm., p. 466."
-    },
-    {
-      "id": 187,
-      "text": "C. F. Keil. Jeremiah, Lamentations (Comm. on the Old Testament, vol. 8, p. 369.)."
-    },
-    {
-      "id": 188,
-      "text": "Thompson: Jeremiah, p. 511."
-    },
-    {
-      "id": 189,
-      "text": "Paschal Letters 6."
-    },
-    {
-      "id": 190,
-      "text": "المؤلف: المسيح في سر الافخارستيا ، ص 379، 441."
-    },
-    {
-      "id": 191,
-      "text": "In Joan. hom. 46."
-    },
-    {
-      "id": 192,
-      "text": "In Heb. hom. 16: 7."
-    },
-    {
-      "id": 193,
-      "text": "On Ps. 126."
-    },
-    {
-      "id": 194,
-      "text": "Letter 18 a: 6."
-    },
-    {
-      "id": 195,
-      "text": "Keil, p. 381."
-    },
-    {
-      "id": 196,
-      "text": "Thompson: Jeremiah, p. 517."
-    },
-    {
-      "id": 197,
-      "text": "Keil, p. 390."
-    },
-    {
-      "id": 198,
-      "text": "Thompson: Jeremiah, p. 523."
-    },
-    {
-      "id": 199,
-      "text": "New Jerome Bililical Comm., p. 286."
-    },
-    {
-      "id": 200,
-      "text": "In Luc. Ser. 148."
-    },
-    {
-      "id": 201,
-      "text": "Thompson: Jeremiah, p. 525."
-    },
-    {
-      "id": 202,
-      "text": "للمؤلف: الإنجيل بحسب لوقا، 1985 ، ص 656."
-    },
-    {
-      "id": 203,
-      "text": "International Bible Comm., Zondervan Publishing House, 1986 , p. 780."
-    },
-    {
-      "id": 204,
-      "text": "In Matt. hom. 80: 4."
-    },
-    {
-      "id": 205,
-      "text": "Sermon 107: 4."
-    },
-    {
-      "id": 206,
-      "text": "Wiseman: Chronicles, 73-75."
-    },
-    {
-      "id": 207,
-      "text": "Cf. Keil, Jeremiah, p. 399."
-    },
-    {
-      "id": 208,
-      "text": "معناه \"إنسان الإله مردوخ\"."
-    },
-    {
-      "id": 209,
-      "text": "نرجل اسم سوميري معناه \"حامي الملك\" أو \"ملك المدينة العظيمة\"، وهو إله الشمس عند البابليين؛ كما أنه إله الحرب وسيد العالم الآخر. كان نرجل شراصر أحد أمراء نبوخذ نصر، تزوج ابنته، ثم قتل أخوها ليتولى العرش (560-556 ق.م)."
-    },
-    {
-      "id": 210,
-      "text": "The Bethany Parallel Comm. on the O.T., P.1591."
-    },
-    {
-      "id": 211,
-      "text": "Ep. 60: 17."
-    },
-    {
-      "id": 212,
-      "text": "In 1 Cor. hom. 83: 3."
-    },
-    {
-      "id": 213,
-      "text": "New Jerome Biblical Comm., p. 287."
-    },
-    {
-      "id": 214,
-      "text": "keil, p. 405."
-    },
-    {
-      "id": 215,
-      "text": "[i] St. Jerome: Ep. 31:3."
-    },
-    {
-      "id": 216,
-      "text": "[ii] The Bethany Parallel Comm. of the O.T., 1985, P. 1584."
-    },
-    {
-      "id": 217,
-      "text": "R.k. Harrison: zereemialr aiz lomentations, 1973, p. 131."
-    },
-    {
-      "id": 218,
-      "text": "ه.آ. ايرنسايد: النبي الباكي تعريب: س. ف. باز، الأردن."
-    },
-    {
-      "id": 219,
-      "text": "City of God 19: 26."
-    },
-    {
-      "id": 220,
-      "text": "On Idolotry 15."
-    },
-    {
-      "id": 221,
-      "text": "The Statues 12: 16."
-    },
-    {
-      "id": 222,
-      "text": "St. Jerome Ep 22: 4."
-    },
-    {
-      "id": 223,
-      "text": "Keil, vol. 2, p. 2."
-    },
-    {
-      "id": 224,
-      "text": "الكلمة se-but ترجع إلى swb وتعني \"عودة \" وليس إلى saba أي \"يسبي\" Thampson: Jeremiah, p. 554."
-    },
-    {
-      "id": 225,
-      "text": "In Matt. hom. 57: 1."
-    },
-    {
-      "id": 226,
-      "text": "In Matt. hom 2: 6."
-    },
-    {
-      "id": 227,
-      "text": "مناظرات كاسيان 11: 6 ."
-    },
-    {
-      "id": 228,
-      "text": "Sermon 130: 3."
-    },
-    {
-      "id": 229,
-      "text": "Keil, p.16."
-    },
-    {
-      "id": 230,
-      "text": "The Pastor, bok 1, vision 3."
-    },
-    {
-      "id": 231,
-      "text": "St. Gregory Thaum.: Four hom. 2."
-    },
-    {
-      "id": 232,
-      "text": "In Matt. hom 9: 2."
-    },
-    {
-      "id": 233,
-      "text": "Cassian: Confer. 20: 7."
-    },
-    {
-      "id": 234,
-      "text": "St. Ambrose: Conc. Repentance 2: 5."
-    },
-    {
-      "id": 235,
-      "text": "Thompson: Jeremiah, p. 576."
-    },
-    {
-      "id": 236,
-      "text": "Against Jovinianus 1: 32."
-    },
-    {
-      "id": 237,
-      "text": "St. Jerome, Aganist Javinions 1: 32."
-    },
-    {
-      "id": 238,
-      "text": "The Prayer of Job and David, 4: 3: 11."
-    },
-    {
-      "id": 239,
-      "text": "In Luc. Serm. 133."
-    },
-    {
-      "id": 240,
-      "text": "Tertullian: An Answer to the Jews 3."
-    },
-    {
-      "id": 241,
-      "text": "Tertullian: Adv. Marcion 4: 1."
-    },
-    {
-      "id": 242,
-      "text": "St. Clem. Alex: Exhort. 11."
-    },
-    {
-      "id": 243,
-      "text": "Stromata 6: 51."
-    },
-    {
-      "id": 244,
-      "text": "Funeral Oration on Meletuis"
-    },
-    {
-      "id": 245,
-      "text": "St. Chrysostom: In 2 Tim. hom. 2."
-    },
-    {
-      "id": 246,
-      "text": "E.W. Nicholas: Jeremiah 26-52, p.79."
-    },
-    {
-      "id": 247,
-      "text": "St. Chrysostom: Concerning Statues, 19: 11."
-    },
-    {
-      "id": 248,
-      "text": "Thompson: Jeremiah, 589."
-    },
-    {
-      "id": 249,
-      "text": "Thompson: Jeremiah, p.588."
-    },
-    {
-      "id": 250,
-      "text": "On Ps. hom 8"
-    },
-    {
-      "id": 251,
-      "text": "Cassian: Conference 3: 18."
-    },
-    {
-      "id": 252,
-      "text": "Thompson: Jermiah, p. 598"
-    },
-    {
-      "id": 253,
-      "text": "St. Augustine: On Ps. 9."
-    },
-    {
-      "id": 254,
-      "text": "On Ps. 9."
-    },
-    {
-      "id": 255,
-      "text": "T. Bethany Parallel Comm. on O.T., p. 1609 (Adam Clarke)."
-    },
-    {
-      "id": 170,
-      "text": "نصًا عن حياة القداسة: 37."
-    },
-    {
-      "id": 171,
-      "text": "توجيهات منتخبة عن أحاديثه الأخرى 8."
-    },
-    {
-      "id": 172,
-      "text": "مقالتان عن لناموس الروحي، 7."
-    },
-    {
-      "id": 173,
-      "text": "Paidagogos 1: 2: 6."
-    },
-    {
-      "id": 174,
-      "text": "Paidagogos 1: 2: 6"
-    },
-    {
-      "id": 175,
-      "text": "I lid 1: 6: 41."
-    },
-    {
-      "id": 176,
-      "text": "Ibid 1: 6: 41, 42."
-    },
-    {
-      "id": 177,
-      "text": "Thompson, Jeremiah, p. 601"
-    },
-    {
-      "id": 178,
-      "text": "Stromata 4: 25."
-    },
-    {
-      "id": 179,
-      "text": "Stromata 7: 7."
-    },
-    {
-      "id": 180,
-      "text": "R.K. Harrison: Jeremiah and Lamentations, Illinios 1973, p.145."
-    },
-    {
-      "id": 181,
-      "text": "New Westminster Dict. of the Bible, 1969, p. 546; Unger’s Bible Dict., 1966,p. 639."
-    },
-    {
-      "id": 182,
-      "text": "Thompson: Jeremiah, p.608."
-    },
-    {
-      "id": 183,
-      "text": "See J. Bright: A History of Israel, p. 329; M.Noth: The History of Israel, p. 284."
-    },
-    {
-      "id": 184,
-      "text": "Westminster Dict of the Bible, p 81; Unger’s Bible Dict. , p. 111."
-    },
-    {
-      "id": 185,
-      "text": "قدَّمنا تفسيرًا آخر للأصحاح الخامس عشر في كتاب: \"التكوين\" ."
-    },
-    {
-      "id": 186,
-      "text": "Thompson, p. 613; W.F. Albright: Archiology of Palestine, 1960, p. 160."
-    },
-    {
-      "id": 187,
-      "text": "Cassian: Conferences 21: 4."
-    },
-    {
-      "id": 188,
-      "text": "Thompson: Jeremiah, p. 620; D. Wiseman: Chronicles of Chaldaen Kings, p. 69."
-    },
-    {
-      "id": 189,
-      "text": "See Thompson, p. 620."
-    },
-    {
-      "id": 190,
-      "text": "Cf Thompson: Jeremiah, p. 623."
-    },
-    {
-      "id": 191,
-      "text": "المؤلف: مزمور 119 . [غنى كلمة اللَّه ولذتها]."
-    },
-    {
-      "id": 192,
-      "text": "المرجع السابق ."
-    },
-    {
-      "id": 193,
-      "text": "Antiq. 10: 9: 1."
-    },
-    {
-      "id": 194,
-      "text": "Josephus: Antiq. 10: 9: 1."
-    },
-    {
-      "id": 195,
-      "text": "St. Jerome: On Isa. 30: 6,7."
-    },
-    {
-      "id": 196,
-      "text": "Syriac Apoc. Baruch 2: 1: 5: 5."
-    },
-    {
-      "id": 197,
-      "text": "Ibid 6: 7."
-    },
-    {
-      "id": 198,
-      "text": "The Jewish Encyclopedia, vol 2, p. 548."
-    },
-    {
-      "id": 199,
-      "text": "Ep. 31: 2."
-    },
-    {
-      "id": 200,
-      "text": "المؤلف: مزمور 119. [غنى كلمة اللَّه ولذتها] ."
-    },
-    {
-      "id": 201,
-      "text": "للمؤلف: مز 119 [غنى كلمة اللَّه ولذتها] ."
-    },
-    {
-      "id": 202,
-      "text": "Cf. Buhm: Das Buch Jeremiah, 1910, p. 310."
-    },
-    {
-      "id": 203,
-      "text": "للمؤلف: مز 119 [غنى كلمة اللَّه ولذتها] ."
-    },
-    {
-      "id": 204,
-      "text": "Thompson, Jeremiah, p. 643."
-    },
-    {
-      "id": 205,
-      "text": "Cf. Thompson: Jeremiah, p. 636-7."
-    },
-    {
-      "id": 206,
-      "text": "Hom, 54 on Ps. 143 ."
-    },
-    {
-      "id": 207,
-      "text": "Comm. on Song, book 2: 1."
-    },
-    {
-      "id": 208,
-      "text": "الكلمة العبرية كالعربية تعني \"عبد للملك\" وليس للملوك."
-    },
-    {
-      "id": 209,
-      "text": "Comm. on Song. book 2: 1."
-    },
-    {
-      "id": 210,
-      "text": "نرجل اسم سوميري معناه \"ملك المدينة العظيمة\"، وهو إله الشمس عند البابليين، وكان يُوصف بالقوة والقدرة على التدمير مثل أشعة الشمس المحرقة (2 مل 17: 30). وكان نرجل أيضًا إله الحرب وسيد العالم الآخر، وهو مثل مارس في العالم الروماني."
-    },
-    {
-      "id": 211,
-      "text": "Pastoral Rule 3: 19"
-    },
-    {
-      "id": 212,
-      "text": "Letter 7."
-    },
-    {
-      "id": 213,
-      "text": "Against Jovinanus 1: 33."
-    },
-    {
-      "id": 214,
-      "text": "يرى Keil أنه ليس من الضروري أن يكون من دمٍ ملوكي، فقد يكون أحد الأشراف الملكيين، أي من طبقة الأشراف الذين كانوا في خدمة الملك ( Keil, p. 131.)."
-    },
-    {
-      "id": 215,
-      "text": "See K. kenyin: Archaehogy in the Holy land, London 1960, p. 390; Thompson, Jereniiah, p.653."
-    },
-    {
-      "id": 216,
-      "text": "W.F. Albright: Frim the Stone Age to chnistianity, 1946, p 246; g.e. Wright; Biblical Archaeo logy, lindin. 1962,p 177-9."
-    },
-    {
-      "id": 217,
-      "text": "Keil: Jeremiah, p. 130."
-    },
-    {
-      "id": 218,
-      "text": "Keil: Jeremiah, p. 136."
-    },
-    {
-      "id": 219,
-      "text": "المؤلف: الحب الأخوى 1964، ص 397."
-    },
-    {
-      "id": 220,
-      "text": "المرجع السابق ص 398، 399."
-    },
-    {
-      "id": 221,
-      "text": "المرجع السابق ص 401."
-    },
-    {
-      "id": 222,
-      "text": "المرجع السابق ص 404."
-    },
-    {
-      "id": 223,
-      "text": "المرجع السابق ص 407."
-    },
-    {
-      "id": 224,
-      "text": "Keil: Jeremiah, p. 136."
-    },
-    {
-      "id": 225,
-      "text": "Keil: Jeremiah, p. 136."
-    },
-    {
-      "id": 226,
-      "text": "Derek Kindner: The Message of Jeremiah, p. 131."
-    },
-    {
-      "id": 227,
-      "text": "Ibid 132."
-    },
-    {
-      "id": 228,
-      "text": "Unger’s Bible Dictionary, 1966, p. 1068"
-    },
-    {
-      "id": 229,
-      "text": "Ibid 132."
-    },
-    {
-      "id": 230,
-      "text": "Thompson, p. 672."
-    },
-    {
-      "id": 231,
-      "text": "A New Catholic Commentary on Holy Scripture, Nelson 1969, p. 621."
-    },
-    {
-      "id": 232,
-      "text": "Bethany Parallel Commentary on the Old Testament, p. 1628 (Adam Clarke)."
-    },
-    {
-      "id": 233,
-      "text": "E.G. Krealing (Buttrick: Interpreter’s Dictionary of the Bible, vol. 2, p. 83-5.)"
-    },
-    {
-      "id": 234,
-      "text": "In Rom. hom. 14."
-    },
-    {
-      "id": 235,
-      "text": "History 2: 161-63, 196; 4: 159."
-    },
-    {
-      "id": 236,
-      "text": "O. Eissfeldt: The Old Testament; An Intrdoduction, 1965, p. 354."
-    },
-    {
-      "id": 237,
-      "text": "R.K. Harrison: Jeremiah and Lamentation, Illinois 1973, p. 169."
-    },
-    {
-      "id": 238,
-      "text": "الحب الرعوي، ص 198، 199."
-    },
-    {
-      "id": 239,
-      "text": "Derek Kidner: The Message of Jeremiah, Illinois 1990, p. 137."
-    },
-    {
-      "id": 240,
-      "text": "In Num. Hom. 11: 14."
-    },
-    {
-      "id": 241,
-      "text": "On Ps. 83."
-    },
-    {
-      "id": 242,
-      "text": "Derek Kidner: The Message of Jeremiah, Illinois 1990, p. 137."
-    },
-    {
-      "id": 243,
-      "text": "راجع للمؤلف: إشعياء ، ص 139."
-    },
-    {
-      "id": 244,
-      "text": "راجع تفسير إرميا 22 : 8."
-    },
-    {
-      "id": 245,
-      "text": "Thompson: Jeremiah, p. 692."
-    },
-    {
-      "id": 246,
-      "text": "Thompson, p. 692."
-    },
-    {
-      "id": 247,
-      "text": "R.K. Harrison: Jeremiah and Lamentions, Illinois 1973, p. 173."
-    },
-    {
-      "id": 248,
-      "text": "Derek Kidner: The Message of Jeremiah, p. 140 - 1."
-    },
-    {
-      "id": 249,
-      "text": "للمؤلف: القديس يوحنا الذهبي الفم، 1980 ، ص 318-321."
-    },
-    {
-      "id": 250,
-      "text": "On Ps. Hom 15."
-    },
-    {
-      "id": 251,
-      "text": "PL. 25: 240."
-    },
-    {
-      "id": 252,
-      "text": "للمؤلف: حزقيال، 1993 ، ص 259."
-    },
-    {
-      "id": 253,
-      "text": "On Ps. hom. 34."
-    },
-    {
-      "id": 254,
-      "text": "بستان الرهبان، ص 441."
-    },
-    {
-      "id": 255,
-      "text": "Josephus: Antiquities 10: 9: 7."
-    },
-    {
-      "id": 256,
-      "text": "Bethany Parrallel Commentary on the Old Testament, p. 1634."
-    },
-    {
-      "id": 257,
-      "text": "Bethany, p. 1634."
-    },
-    {
-      "id": 258,
-      "text": "Paschal Letters, 3."
-    },
-    {
-      "id": 259,
-      "text": "The Detailed Canons, Question 41."
-    },
-    {
-      "id": 260,
-      "text": "Pastoral rule, 3: 25."
-    },
-    {
-      "id": 261,
-      "text": "Cassian: Conference, 20: 8"
-    },
-    {
-      "id": 262,
-      "text": "Sermon On N.T. Lessons, 6: 9."
-    },
-    {
-      "id": 263,
-      "text": "المطران أبيفانيوس: الأماني الذهبية من مقالات إكليل القديس يوحنا ذهبي الفم، 1972، ص49."
-    },
-    {
-      "id": 264,
-      "text": "Thompson: Jeremiah, P. 716."
-    },
-    {
-      "id": 265,
-      "text": "Thompson: Jeremiah, P. 716"
-    },
-    {
-      "id": 266,
-      "text": "Ep. 22: 8."
-    },
-    {
-      "id": 267,
-      "text": "Fawzi Zayadine: Recent Excavations on the Citadel of Amman (Annual of the Dept. of Jordan, 17, 1973, p. 17 -53)."
-    },
-    {
-      "id": 268,
-      "text": "للمؤلف: إشعيا، 1990 ، ص 308."
-    },
-    {
-      "id": 269,
-      "text": "Thompson: Jeremiah, P.721."
-    },
-    {
-      "id": 270,
-      "text": "R.K. Harrison: Jeremiah and Lamentations, p. 181."
-    },
-    {
-      "id": 271,
-      "text": "See Harrison, p.181."
-    },
-    {
-      "id": 272,
-      "text": "Hom. 30 on Ps. 103 ."
-    },
-    {
-      "id": 273,
-      "text": "للمؤلف: إشعياء، 1990 ، ص191، 192."
-    },
-    {
-      "id": 274,
-      "text": "In Josh. hom 14: 2."
-    },
-    {
-      "id": 275,
-      "text": "Thompson: Jeremiah, p. 731."
-    },
-    {
-      "id": 276,
-      "text": "Augustine: Homilies on Psalms: Ps 26."
-    },
-    {
-      "id": 277,
-      "text": "حاولت بعض الطوائف تأكيد أن بابل الزانية هي الباباوية الرومانية وأن هناك سيكون مركز الدجال، لكن كثيرًا منهم نفوا هذا الفكر. ونحن لا نجد لهذا الفكر مكانًا."
-    },
-    {
-      "id": 278,
-      "text": "See Comm. on Song of Songs: Prolog."
-    },
-    {
-      "id": 279,
-      "text": "Letter 21: 11"
-    },
-    {
-      "id": 280,
-      "text": "Sermon 132: 4."
-    },
-    {
-      "id": 281,
-      "text": "Sermon LI: 1. (translated by Jakline Samir Kosta)."
-    },
-    {
-      "id": 282,
-      "text": "Ibid."
-    },
-    {
-      "id": 283,
-      "text": "Ibid."
-    },
-    {
-      "id": 284,
-      "text": "Ibid"
-    },
-    {
-      "id": 285,
-      "text": "Ibid."
-    },
-    {
-      "id": 286,
-      "text": "Ibid."
-    },
-    {
-      "id": 287,
-      "text": "Ibid."
-    },
-    {
-      "id": 288,
-      "text": "Ibid."
-    },
-    {
-      "id": 289,
-      "text": "Ibid."
-    },
-    {
-      "id": 290,
-      "text": "Ibid,2."
-    },
-    {
-      "id": 291,
-      "text": "Ibid."
-    },
-    {
-      "id": 292,
-      "text": "Ibid."
-    },
-    {
-      "id": 293,
-      "text": "Ibid."
-    },
-    {
-      "id": 294,
-      "text": "Ibid."
-    },
-    {
-      "id": 295,
-      "text": "Ibid."
-    },
-    {
-      "id": 296,
-      "text": "Ibid, 2, 3."
-    },
-    {
-      "id": 297,
-      "text": "Ibid, 3."
-    },
-    {
-      "id": 298,
-      "text": "Ibid, 4."
-    },
-    {
-      "id": 299,
-      "text": "Ibid, 5,6."
-    },
-    {
-      "id": 300,
-      "text": "Thompson: Jeremiah, p.747."
-    },
-    {
-      "id": 301,
-      "text": "Sermon LII: 1."
-    },
-    {
-      "id": 302,
-      "text": "Sermon LII: 1."
-    },
-    {
-      "id": 303,
-      "text": "Sermon LII: 1."
-    },
-    {
-      "id": 304,
-      "text": "Sermon LII: 2."
-    },
-    {
-      "id": 305,
-      "text": "Ep. 108: 32."
-    },
-    {
-      "id": 306,
-      "text": "Sermon LII: 3."
-    },
-    {
-      "id": 307,
-      "text": "Sermon LII: 4."
-    },
-    {
-      "id": 308,
-      "text": "Sermon LII: 5."
-    },
-    {
-      "id": 309,
-      "text": "Sermon LII: 6."
-    },
-    {
-      "id": 310,
-      "text": "Hom. 11 on Ps. 77 ."
-    },
-    {
-      "id": 311,
-      "text": "St. Jerome: On Ps. hom. 11."
-    },
-    {
-      "id": 312,
-      "text": "Hom. 62 on Ps 82 ."
-    },
-    {
-      "id": 313,
-      "text": "Sermon LII: 7-11."
-    },
-    {
-      "id": 314,
-      "text": "مناظرات يوحنا كاسيان 31:7 ."
-    },
-    {
-      "id": 315,
-      "text": "Joseph 3: 17"
-    },
-    {
-      "id": 316,
-      "text": "Gregory the Great: Pastoral Care 3: 13."
-    },
-    {
-      "id": 317,
-      "text": "Sermon LII: 12."
-    },
-    {
-      "id": 318,
-      "text": "Hom. 73 on Ps. 96 ."
-    },
-    {
-      "id": 319,
-      "text": "Ibid"
-    },
-    {
-      "id": 320,
-      "text": "Dahe’s Annotated Reference Bible, p. 797."
-    },
-    {
-      "id": 321,
-      "text": "راجع تفسير إر 26 : 25."
-    },
-    {
-      "id": 322,
-      "text": "Bethany Parallel Comm. on Old Testament, p.1648."
+      "text": "(323) In Jer. hom. 14:18."
     },
     {
       "id": 323,
-      "text": "Keil: Jeremiah, p.322."
+      "text": "(324) In Jer. hom. 14:18."
     },
     {
       "id": 324,
-      "text": "Thompson: Jeremiah, p. 774."
+      "text": "(325) In Gen. PG 53:36 D - 37A."
     },
     {
       "id": 325,
-      "text": "Keil, p. 324."
+      "text": "(326) In Matt. PG 58:715 A-B."
     },
     {
       "id": 326,
-      "text": "History of the People of Israel III, p. 748, (edition2)."
+      "text": "(327) The Sixth Instruction, 19."
     },
     {
       "id": 327,
-      "text": "In Jer. hom. 1: 4."
+      "text": "(328) In 1 Cor. hom. 3:9."
     },
     {
       "id": 328,
-      "text": "New Westminster Dict. of the Bible, p. 457."
+      "text": "(329) In Acts. hom. 18."
     },
     {
       "id": 329,
-      "text": "NI V Bible Study, p. 1115."
+      "text": "(330) In Matt. hom. 78:3."
     },
     {
       "id": 330,
-      "text": "John Bright: The Anchor Bible, Jeremiah, 1986 p. XXXVI."
+      "text": "(331) Journal of Biblical Literature 85, 401-435."
     },
     {
       "id": 331,
-      "text": "Boyd's Bible Handbook, 1983, p. 286."
+      "text": "(332) Thomposon, Jeremiah, p. 404."
     },
     {
       "id": 332,
-      "text": "John Guest: The Communicator's Commentary, Jeremiah, Lamentations, 1986, p.18."
+      "text": "(333) Holladay, p. 469."
     },
     {
       "id": 333,
-      "text": "Unger's Survey of the Bible, 1981, p. 191."
+      "text": "(334) المؤلف: حزقيال، 1993 ، ص 248-249."
     },
     {
       "id": 334,
-      "text": "Interpreter's Concise Commentary, vol. 4 The major Prophets, 1983, p. 18."
+      "text": "(335) للمؤلف: إشعياء 1990 ، ص 120."
     },
     {
       "id": 335,
-      "text": "Peak's Comm. On the Bible, London 1920, p. 475"
+      "text": "(336) St. Jerome: Ep. 22:20, 21."
     },
     {
       "id": 336,
-      "text": "Collegeville Bible Comm., 1989, p. 453."
+      "text": "(337) Thompson, p. 404."
     },
     {
       "id": 337,
-      "text": "Henerietta Mears: What the Bible is all about, 1987, p. 198."
+      "text": "(338) Holladay, p. 470."
     },
     {
       "id": 338,
-      "text": "Hallay's Bible Handbook, 1992, p. 309."
+      "text": "(339) Ibid."
     },
     {
       "id": 339,
-      "text": "William Holladay: Jeremiah 1, Philadelphia 1986, p. 4."
+      "text": "(340) Thompson, p. 405."
     },
     {
       "id": 340,
-      "text": "In Jer. hom 1: 1."
+      "text": "(341) De Vaux: Ancient Israel, p. 59-60; Holladay, p. 471."
     },
     {
       "id": 341,
-      "text": "Ibid 1: 3."
+      "text": "(342) Thomposon, p. 408."
     },
     {
       "id": 342,
-      "text": "See A New Catholic Comm., p. 602."
+      "text": "(343) In Jer. hom. 16:1."
     },
     {
       "id": 343,
-      "text": "Collegeville, p. 456-7."
+      "text": "(344) In Jer. hom. 16:2."
     },
     {
       "id": 344,
-      "text": "Ibid., 454."
+      "text": "(345) In Jer. hom. 16:3-4."
     },
     {
       "id": 345,
-      "text": "Boyd's Bible Handbook, p. 286."
+      "text": "(346) Thomposon, p. 411."
     },
     {
       "id": 346,
-      "text": "Cf. J.A. Thompson: The Book of Jeremiah, Michigan 1981, p. 81f. (New International Comm. on the NT.)."
+      "text": "(347) In Jer. hom. 16:5."
     },
     {
       "id": 347,
-      "text": "J. Muilenburg: A Study in Hebrew Rhetoric: Repetition and Style, VI, Supplement I, Copenhagen 1953, p. 98 f."
+      "text": "(348) St. Aug. harm. of gospels 1:26."
     },
     {
       "id": 348,
-      "text": "Lundbom: Patterns of Poetic Balance in the Book of Jeremiah, Chicago 1967, p. 69 (Research)."
+      "text": "(349) In Jer. hom. 16:8."
     },
     {
       "id": 349,
-      "text": "See Thompson: Jeremiah, p. 487."
+      "text": "(350) In Jer. hom. 16 9."
     },
     {
       "id": 350,
-      "text": "Institutes 4: 38."
+      "text": "(351) In Jer. hom. 16:10."
     },
     {
       "id": 351,
-      "text": "Thompson: Jeremiah, p. 489."
+      "text": "(352) Holladay: Jeremiah, vol. 1, p. 495."
     },
     {
       "id": 352,
-      "text": "Holladay, Jeremiah, vol. 1, p. 620; 4 Q Flor 1.11; Q Bless 1.3-4."
+      "text": "(353) Holladay, p. 487-8."
     },
     {
       "id": 353,
-      "text": "George F. Moore, Judaism in the First Centuries of the Christian Era, The Age of Tannaim, Cambridge, Harvard University; 1950-59, 2: 325."
+      "text": "(354) R.E. Clements: Interpretation, Jeremiah, Atlanta 1988, p.104."
     },
     {
       "id": 354,
-      "text": "Thompson: Jeremiah, p. 490."
+      "text": "(355) In Gen. hom. 2:3."
     },
     {
       "id": 355,
-      "text": "In Matt. hom. 54: 8."
+      "text": "(356) Sermons on New Testaments Lessons, 46:2."
     },
     {
       "id": 356,
-      "text": "R. E. Clements: Jeremiah, Atlanta 1988, p. 140; Thompson, Jeremiah, p. 493."
+      "text": "(357) In Jer. hom 15:5."
     },
     {
       "id": 357,
-      "text": "Holladay, Jeremiah, vol. 1, p. 628."
+      "text": "(358) On Continence, 10."
     },
     {
       "id": 358,
-      "text": "St. Cyprian: Ep. 39 (Oxford 43: 5)."
+      "text": "(359) On Ps. 37."
     },
     {
       "id": 359,
-      "text": "St. Cyprian on the lapsed, 27."
+      "text": "(360) City of God, 15:18."
     },
     {
       "id": 360,
-      "text": "John Bright: Jeremiah, p. 152; Thompson: Jeremiah, p. 498."
+      "text": "(361) On Christian Doctrine, 1:22."
     },
     {
       "id": 361,
-      "text": "St. Iraeneus: Adv. Haer."
+      "text": "(363) On the Lapsed, 17."
     },
     {
       "id": 362,
-      "text": "St. Chrysostom: In Matt. hom., 54: 8."
+      "text": "(364) Holladay: Jeremiah, vol. 1, p. 495."
     },
     {
       "id": 363,
-      "text": "Letter to the Fallen Theodore 1: 8."
+      "text": "(365) R.E. Clements, Jeremiah, p. 107."
     },
     {
       "id": 364,
-      "text": "Stromata 2: 2."
+      "text": "(366) On Matt. hom. 29:2."
     },
     {
       "id": 365,
-      "text": "St. Augustine: in Joan. 36: 8."
+      "text": "(367) In Matt. hom. 29:2."
     },
     {
       "id": 366,
-      "text": "St. Gergory Naz.: On his father's silence, 16."
+      "text": "(368) Paschal Letters, 6."
     },
     {
       "id": 367,
-      "text": "On Prayer 10: 2."
+      "text": "(369) قاموس الكتاب المقدس : (مجمع الكنائس في الشرق الأدنى)، ص 293،294 ."
     },
     {
       "id": 368,
-      "text": "In Gen. hom. 1: 7."
+      "text": "(370) Holladay, p. 498-9."
     },
     {
       "id": 369,
-      "text": "In Gen. hom. 12: 1."
+      "text": "(371) Cf. St. Hyppolutus: Treatise on Antichrist, 55."
     },
     {
       "id": 370,
-      "text": "St. Jerome: Ep., 122: 3."
+      "text": "(372) Against Eunomius, 12:1."
     },
     {
       "id": 371,
-      "text": "Cassian: Conferences 21: 4."
+      "text": "(373) In Exod. 1:5."
     },
     {
       "id": 372,
-      "text": "نرجل اسم سوميري معناه \"ملك المدينة العظيمة\"، وهو إله الشمس عند البابليين، وكان يُوصف بالقوة والقدرة على التدمير مثل أشعة الشمس المحرقة (2 مل 17: 30). وكان نرجل أيضًا إله الحرب وسيد العالم الآخر، وهو مثل مارس في العالم الروماني."
+      "text": "(374) In Jer. hom. 17."
     },
     {
       "id": 373,
-      "text": "Pastoral Rule 3: 19"
+      "text": "(375) الحيوانات (أوريجينوس)."
     },
     {
       "id": 374,
-      "text": "Letter 7."
+      "text": "(376) In Jer. hom 17:1."
     },
     {
       "id": 375,
-      "text": "Against Jovinanus 1: 33."
+      "text": "(377) In Jer. hom. 17:2."
+    },
+    {
+      "id": 376,
+      "text": "(378) In Jer. hom. 17."
+    },
+    {
+      "id": 377,
+      "text": "(379) In Jer.hom. 17:3."
+    },
+    {
+      "id": 378,
+      "text": "(380) In Jer. hom. 17:4."
+    },
+    {
+      "id": 379,
+      "text": "(381) In Jer. hom 17:4."
+    },
+    {
+      "id": 380,
+      "text": "(382) In Jer. hom.17."
+    },
+    {
+      "id": 381,
+      "text": "(383) In Jer. hom. 17:5."
+    },
+    {
+      "id": 382,
+      "text": "(384) Sermons on New Testaments Lessons, 11:2."
+    },
+    {
+      "id": 383,
+      "text": "(385) In Jer. hom. 17:6."
+    },
+    {
+      "id": 384,
+      "text": "(386) In Matt. hom. 11."
+    },
+    {
+      "id": 385,
+      "text": "(387) On Ps. hom. 2."
+    },
+    {
+      "id": 386,
+      "text": "(388) In Jer. hom. 17:6."
+    },
+    {
+      "id": 387,
+      "text": "(389) St. John Cassian: Conferences."
+    },
+    {
+      "id": 388,
+      "text": "(390) Ibid."
+    },
+    {
+      "id": 389,
+      "text": "(391) Holladay, p. 510."
+    },
+    {
+      "id": 390,
+      "text": "(392) رسالة برناباس 15: 6-7."
+    },
+    {
+      "id": 391,
+      "text": "(393) De Principiis 4:3:2."
+    },
+    {
+      "id": 392,
+      "text": "(394) City of God, 22:30."
+    },
+    {
+      "id": 393,
+      "text": "(395) للمؤلف: المسيح في سر الأفخارستيا، 1973 ، ص225 ."
+    },
+    {
+      "id": 394,
+      "text": "(396) On Ps. hom. 21."
+    },
+    {
+      "id": 395,
+      "text": "(397) In Jer. hom. 18:2."
+    },
+    {
+      "id": 396,
+      "text": "(398) In Jer. hom. 18:1."
+    },
+    {
+      "id": 397,
+      "text": "(399) In Jer. hom. 18:3."
+    },
+    {
+      "id": 398,
+      "text": "(400) Cassian: Confer. 4:5."
+    },
+    {
+      "id": 399,
+      "text": "(401) Methoduis: Banquet of 10 Virgins, 3:5."
+    },
+    {
+      "id": 400,
+      "text": "(402) On Resurrection, 1:6."
+    },
+    {
+      "id": 401,
+      "text": "(403) Instructions to Catechumens, 4."
+    },
+    {
+      "id": 402,
+      "text": "(404) In Jer. hom. 18:4."
+    },
+    {
+      "id": 403,
+      "text": "(405) In Jer. hom. 18:5."
+    },
+    {
+      "id": 404,
+      "text": "(406) Conc. Statues hom. 5:16."
+    },
+    {
+      "id": 405,
+      "text": "(407) In Jer. hom. 18:6."
+    },
+    {
+      "id": 406,
+      "text": "(408) De verb Habents."
+    },
+    {
+      "id": 407,
+      "text": "(409) De mut. nom. PG 51:143."
+    },
+    {
+      "id": 408,
+      "text": "(410) Ad pop. PG 49:66,67."
+    },
+    {
+      "id": 409,
+      "text": "(411) On the Statues, hom. 5:16."
+    },
+    {
+      "id": 410,
+      "text": "(412) Tertulian: Adv. Marcion, 2:24."
+    },
+    {
+      "id": 411,
+      "text": "(413) In Jer. hom. 18:8."
+    },
+    {
+      "id": 412,
+      "text": "(414) In Jer. hom. 18:8."
+    },
+    {
+      "id": 413,
+      "text": "(415) None can injure a man unless he injures himself, 2."
+    },
+    {
+      "id": 414,
+      "text": "(416) Epistle 46:3."
+    },
+    {
+      "id": 415,
+      "text": "(417) Holladay, Jeremiah, p. 523."
+    },
+    {
+      "id": 416,
+      "text": "(418) Conc. Virgin. 1:5."
+    },
+    {
+      "id": 417,
+      "text": "(419) In Jer. hom. 18:9."
+    },
+    {
+      "id": 418,
+      "text": "(420) Cassian: Conference 2:24."
+    },
+    {
+      "id": 419,
+      "text": "(421) In Jer. hom. 18:10."
+    },
+    {
+      "id": 420,
+      "text": "(422) Thompson, Jeremiah, p. 440."
+    },
+    {
+      "id": 421,
+      "text": "(423) Thompson: Jeremiah, p. 448."
+    },
+    {
+      "id": 422,
+      "text": "(424) The Ninth Instruction."
+    },
+    {
+      "id": 423,
+      "text": "(425) John Guest: Jeremiah, p. 151."
+    },
+    {
+      "id": 424,
+      "text": "(426) Holladay, Jeremiah, vol. 1, p. 539."
+    },
+    {
+      "id": 425,
+      "text": "(427) Josephus: Wars of the Jews 6:3-4."
+    },
+    {
+      "id": 426,
+      "text": "(428) Thompson, p. 452; J.A. Wilson: The Culture of Ancient Egypt, 1951, p. 56-58."
+    },
+    {
+      "id": 427,
+      "text": "(429) In Jer. hom. 19:12."
+    },
+    {
+      "id": 428,
+      "text": "(430) أي أن الذين لا يأخذون من نبوات إرميا سوى الجانب الحرفي، يفعلون مثل فشحور الذي ألقى النبي في الجب السفلى."
+    },
+    {
+      "id": 429,
+      "text": "(431) In Jer. hom. 19:13."
+    },
+    {
+      "id": 430,
+      "text": "(432) Cf. Holladay: Jeremiah, p. 543-4."
+    },
+    {
+      "id": 431,
+      "text": "(433) City of God 16:26."
+    },
+    {
+      "id": 432,
+      "text": "(434) Paschal letters, 2:3."
+    },
+    {
+      "id": 433,
+      "text": "(435) Thompson: Jeremiah, p. 455."
+    },
+    {
+      "id": 434,
+      "text": "(436) Holladay, p. 552-3."
+    },
+    {
+      "id": 435,
+      "text": "(437) St. Chrysostom: In Colos., hom. 4."
+    },
+    {
+      "id": 436,
+      "text": "(438) Duties of the Clergy, 3:18."
+    },
+    {
+      "id": 437,
+      "text": "(439) Paschal Letters, 3."
+    },
+    {
+      "id": 438,
+      "text": "(440) Letter 18 b:2."
+    },
+    {
+      "id": 439,
+      "text": "(441) Paschal Letters, 10."
+    },
+    {
+      "id": 440,
+      "text": "(442) Dialogue, 117."
+    },
+    {
+      "id": 441,
+      "text": "(443) Apology, 1:13."
+    },
+    {
+      "id": 442,
+      "text": "(444) Letter 18a:6."
+    },
+    {
+      "id": 443,
+      "text": "(445) St. Ambrose: On belief in the Resurrection, 2:125."
+    },
+    {
+      "id": 444,
+      "text": "(446) راجع قاموس الكتاب المقدس ، ص 540-541 ."
+    },
+    {
+      "id": 445,
+      "text": "(447) R.C. Clements: Jeremiah, Atlanta Georgia, 1988, p. 125-6."
+    },
+    {
+      "id": 446,
+      "text": "(448) Ibid, p.127."
+    },
+    {
+      "id": 447,
+      "text": "(449) Josephus: Antiquities of the Jews, Grand Rapids, Mich., Baker Book House, 1984, vol. 3, p. 68."
+    },
+    {
+      "id": 448,
+      "text": "(450) John Guest: Jeremiah, Texas 1988, p. 159."
+    },
+    {
+      "id": 449,
+      "text": "(451) cf R.C. Clements, p 127 ; Holladay: Jeremiah, p. 570."
+    },
+    {
+      "id": 450,
+      "text": "(452) Thompson: Jeremiah, p. 467."
+    },
+    {
+      "id": 451,
+      "text": "(453) Holladay, p. 571."
+    },
+    {
+      "id": 452,
+      "text": "(454) Ibid, p. 571."
+    },
+    {
+      "id": 453,
+      "text": "(455) Works of Hyppolitus, 48."
+    },
+    {
+      "id": 454,
+      "text": "(456) Ep. 54: 3 (Oxford 49."
+    },
+    {
+      "id": 455,
+      "text": "(457) Select Demonstration 5: 2."
+    },
+    {
+      "id": 456,
+      "text": "(458) R.C. Clements, p. 128."
+    },
+    {
+      "id": 457,
+      "text": "(459) Holladay, p. 587."
+    },
+    {
+      "id": 458,
+      "text": "(460) On Ps. 101, 1."
+    },
+    {
+      "id": 459,
+      "text": "(461) الحب الرعوي، ص 326."
+    },
+    {
+      "id": 460,
+      "text": "(462) Thompson, Jeremiah, p. 475."
+    },
+    {
+      "id": 461,
+      "text": "(463) D.J. Wiseman: Chromicle of Chaldaean Kings, p. 63."
+    },
+    {
+      "id": 462,
+      "text": "(464) See J. Bright: A History of Israel, p. 303, Thompson, p. 476."
+    },
+    {
+      "id": 463,
+      "text": "(465) Thompson, Jeremiah, p. 478."
+    },
+    {
+      "id": 464,
+      "text": "(466) Against Aruis, 16."
+    },
+    {
+      "id": 465,
+      "text": "(467) Sermons on the N. T. Lessons, 19: 4."
+    },
+    {
+      "id": 466,
+      "text": "(468) Holladay, Jeremiah, vol. 2, p. 595."
+    },
+    {
+      "id": 467,
+      "text": "(469) Ibid, 597."
+    },
+    {
+      "id": 468,
+      "text": "(470) John guest, p. 167."
+    },
+    {
+      "id": 469,
+      "text": "(471) Ibid, 168."
+    },
+    {
+      "id": 470,
+      "text": "(472) The Prayer of Job and David 5: 20."
+    },
+    {
+      "id": 471,
+      "text": "(473) Strom. 4: 26."
+    },
+    {
+      "id": 472,
+      "text": "(474) See Thompson: Jeremiah, p. 487."
+    },
+    {
+      "id": 473,
+      "text": "(475) Institutes 4: 38."
+    },
+    {
+      "id": 474,
+      "text": "(476) Thompson: Jeremiah, p. 489."
+    },
+    {
+      "id": 475,
+      "text": "(477) Holladay, Jeremiah, vol. 1, p. 620; 4 Q Flor 1.11; Q Bless 1.3-4."
+    },
+    {
+      "id": 476,
+      "text": "(478) George F. Moore, Judaism in the First Centuries of the Christian Era, The Age of Tannaim, Cambridge, Harvard University; 1950-59, 2: 325."
+    },
+    {
+      "id": 477,
+      "text": "(479) Thompson: Jeremiah, p. 490."
+    },
+    {
+      "id": 478,
+      "text": "(480) In Matt. hom. 54: 8."
+    },
+    {
+      "id": 479,
+      "text": "(481) R. E. Clements: Jeremiah, Atlanta 1988, p. 140; Thompson, Jeremiah, p. 493."
+    },
+    {
+      "id": 480,
+      "text": "(482) Holladay, Jeremiah, vol. 1, p. 628."
+    },
+    {
+      "id": 481,
+      "text": "(483) St. Cyprian: Ep. 39 (Oxford 43: 5)."
+    },
+    {
+      "id": 482,
+      "text": "(484) St. Cyprian on the lapsed, 27."
+    },
+    {
+      "id": 483,
+      "text": "(485) John Bright: Jeremiah, p. 152; Thompson: Jeremiah, p. 498."
+    },
+    {
+      "id": 484,
+      "text": "(486) St. Iraeneus: Adv. Haer."
+    },
+    {
+      "id": 485,
+      "text": "(487) St. Chrysostom: In Matt. hom., 54: 8."
+    },
+    {
+      "id": 486,
+      "text": "(488) Letter to the Fallen Theodore 1: 8."
+    },
+    {
+      "id": 487,
+      "text": "(489) Stromata 2: 2."
+    },
+    {
+      "id": 488,
+      "text": "(490) St. Augustine: in Joan. 36: 8."
+    },
+    {
+      "id": 489,
+      "text": "(491) St. Gergory Naz.: On his father's silence, 16."
+    },
+    {
+      "id": 490,
+      "text": "(492) On Prayer 10: 2."
+    },
+    {
+      "id": 491,
+      "text": "(493) In Gen. hom. 1: 7."
+    },
+    {
+      "id": 492,
+      "text": "(494) In Gen. hom. 12: 1."
+    },
+    {
+      "id": 493,
+      "text": "(495) St. Jerome: Ep., 122: 3."
+    },
+    {
+      "id": 494,
+      "text": "(496) The Collegeville Bible Comm., p. 466."
+    },
+    {
+      "id": 495,
+      "text": "(497) C. F. Keil. Jeremiah, Lamentations (Comm. on the Old Testament, vol. 8, p. 369.)."
+    },
+    {
+      "id": 496,
+      "text": "(498) Thompson: Jeremiah, p. 511."
+    },
+    {
+      "id": 497,
+      "text": "(499) Paschal Letters 6."
+    },
+    {
+      "id": 498,
+      "text": "(500) المؤلف: المسيح في سر الافخارستيا ، ص 379، 441."
+    },
+    {
+      "id": 499,
+      "text": "(501) In Joan. hom. 46."
+    },
+    {
+      "id": 500,
+      "text": "(502) In Heb. hom. 16: 7."
+    },
+    {
+      "id": 501,
+      "text": "(503) On Ps. 126."
+    },
+    {
+      "id": 502,
+      "text": "(504) Letter 18 a: 6."
+    },
+    {
+      "id": 503,
+      "text": "(505) Keil, p. 381."
+    },
+    {
+      "id": 504,
+      "text": "(506) Thompson: Jeremiah, p. 517."
+    },
+    {
+      "id": 505,
+      "text": "(507) Keil, p. 390."
+    },
+    {
+      "id": 506,
+      "text": "(508) Thompson: Jeremiah, p. 523."
+    },
+    {
+      "id": 507,
+      "text": "(509) New Jerome Bililical Comm., p. 286."
+    },
+    {
+      "id": 508,
+      "text": "(510) In Luc. Ser. 148."
+    },
+    {
+      "id": 509,
+      "text": "(511) Thompson: Jeremiah, p. 525."
+    },
+    {
+      "id": 510,
+      "text": "(512) للمؤلف: الإنجيل بحسب لوقا، 1985 ، ص 656."
+    },
+    {
+      "id": 511,
+      "text": "(513) International Bible Comm., Zondervan Publishing House, 1986 , p. 780."
+    },
+    {
+      "id": 512,
+      "text": "(514) In Matt. hom. 80: 4."
+    },
+    {
+      "id": 513,
+      "text": "(515) Sermon 107: 4."
+    },
+    {
+      "id": 514,
+      "text": "(516) Wiseman: Chronicles, 73-75."
+    },
+    {
+      "id": 515,
+      "text": "(517) Cf. Keil, Jeremiah, p. 399."
+    },
+    {
+      "id": 516,
+      "text": "(518) معناه \"إنسان الإله مردوخ\"."
+    },
+    {
+      "id": 517,
+      "text": "(519) نرجل اسم سوميري معناه \"حامي الملك\" أو \"ملك المدينة العظيمة\"، وهو إله الشمس عند البابليين؛ كما أنه إله الحرب وسيد العالم الآخر. كان نرجل شراصر أحد أمراء نبوخذ نصر، تزوج ابنته، ثم قتل أخوها ليتولى العرش (560-556 ق.م)."
+    },
+    {
+      "id": 518,
+      "text": "(520) The Bethany Parallel Comm. on the O.T., P.1591."
+    },
+    {
+      "id": 519,
+      "text": "(521) Ep. 60: 17."
+    },
+    {
+      "id": 520,
+      "text": "(522) In 1 Cor. hom. 83: 3."
+    },
+    {
+      "id": 521,
+      "text": "(523) New Jerome Biblical Comm., p. 287."
+    },
+    {
+      "id": 522,
+      "text": "(524) keil, p. 405."
+    },
+    {
+      "id": 523,
+      "text": "(525) R.k. Harrison: zereemialr aiz lomentations, 1973, p. 131."
+    },
+    {
+      "id": 524,
+      "text": "(526) ه.آ. ايرنسايد: النبي الباكي تعريب: س. ف. باز، الأردن."
+    },
+    {
+      "id": 525,
+      "text": "(527) City of God 19: 26."
+    },
+    {
+      "id": 526,
+      "text": "(528) On Idolotry 15."
+    },
+    {
+      "id": 527,
+      "text": "(529) The Statues 12: 16."
+    },
+    {
+      "id": 528,
+      "text": "(530) St. Jerome Ep 22: 4."
+    },
+    {
+      "id": 529,
+      "text": "(531) Keil, vol. 2, p. 2."
+    },
+    {
+      "id": 530,
+      "text": "(532) الكلمة se-but ترجع إلى swb وتعني \"عودة \" وليس إلى saba أي \"يسبي\" Thampson: Jeremiah, p. 554."
+    },
+    {
+      "id": 531,
+      "text": "(533) In Matt. hom. 57: 1."
+    },
+    {
+      "id": 532,
+      "text": "(534) In Matt. hom 2: 6."
+    },
+    {
+      "id": 533,
+      "text": "(535) مناظرات كاسيان 11: 6 ."
+    },
+    {
+      "id": 534,
+      "text": "(536) Sermon 130: 3."
+    },
+    {
+      "id": 535,
+      "text": "(537) Keil, p.16."
+    },
+    {
+      "id": 536,
+      "text": "(538) The Pastor, bok 1, vision 3."
+    },
+    {
+      "id": 537,
+      "text": "(539) St. Gregory Thaum.: Four hom. 2."
+    },
+    {
+      "id": 538,
+      "text": "(540) In Matt. hom 9: 2."
+    },
+    {
+      "id": 539,
+      "text": "(541) Cassian: Confer. 20: 7."
+    },
+    {
+      "id": 540,
+      "text": "(542) St. Ambrose: Conc. Repentance 2: 5."
+    },
+    {
+      "id": 541,
+      "text": "(543) Thompson: Jeremiah, p. 576."
+    },
+    {
+      "id": 542,
+      "text": "(544) Against Jovinianus 1: 32."
+    },
+    {
+      "id": 543,
+      "text": "(545) St. Jerome, Aganist Javinions 1: 32."
+    },
+    {
+      "id": 544,
+      "text": "(546) The Prayer of Job and David, 4: 3: 11."
+    },
+    {
+      "id": 545,
+      "text": "(547) In Luc. Serm. 133."
+    },
+    {
+      "id": 546,
+      "text": "(548) Tertullian: An Answer to the Jews 3."
+    },
+    {
+      "id": 547,
+      "text": "(549) Tertullian: Adv. Marcion 4: 1."
+    },
+    {
+      "id": 548,
+      "text": "(550) St. Clem. Alex: Exhort. 11."
+    },
+    {
+      "id": 549,
+      "text": "(551) Stromata 6: 51."
+    },
+    {
+      "id": 550,
+      "text": "(552) Funeral Oration on Meletuis"
+    },
+    {
+      "id": 551,
+      "text": "(553) St. Chrysostom: In 2 Tim. hom. 2."
+    },
+    {
+      "id": 552,
+      "text": "(554) E.W. Nicholas: Jeremiah 26-52, p.79."
+    },
+    {
+      "id": 553,
+      "text": "(555) St. Chrysostom: Concerning Statues, 19: 11."
+    },
+    {
+      "id": 554,
+      "text": "(556) Thompson: Jeremiah, 589."
+    },
+    {
+      "id": 555,
+      "text": "(557) Thompson: Jeremiah, p.588."
+    },
+    {
+      "id": 556,
+      "text": "(558) On Ps. hom 8"
+    },
+    {
+      "id": 557,
+      "text": "(559) Cassian: Conference 3: 18."
+    },
+    {
+      "id": 558,
+      "text": "(560) Thompson: Jermiah, p. 598"
+    },
+    {
+      "id": 559,
+      "text": "(561) St. Augustine: On Ps. 9."
+    },
+    {
+      "id": 560,
+      "text": "(562) On Ps. 9."
+    },
+    {
+      "id": 561,
+      "text": "(563) T. Bethany Parallel Comm. on O.T., p. 1609 (Adam Clarke)."
+    },
+    {
+      "id": 562,
+      "text": "(564) 170 نصًا عن حياة القداسة: 37."
+    },
+    {
+      "id": 563,
+      "text": "(565) توجيهات منتخبة عن أحاديثه الأخرى 8."
+    },
+    {
+      "id": 564,
+      "text": "(566) مقالتان عن لناموس الروحي، 7."
+    },
+    {
+      "id": 565,
+      "text": "(567) Paidagogos 1: 2: 6."
+    },
+    {
+      "id": 566,
+      "text": "(568) Paidagogos 1: 2: 6"
+    },
+    {
+      "id": 567,
+      "text": "(569) I lid 1: 6: 41."
+    },
+    {
+      "id": 568,
+      "text": "(570) Ibid 1: 6: 41, 42."
+    },
+    {
+      "id": 569,
+      "text": "(571) Thompson, Jeremiah, p. 601"
+    },
+    {
+      "id": 570,
+      "text": "(572) Stromata 4: 25."
+    },
+    {
+      "id": 571,
+      "text": "(573) Stromata 7: 7."
+    },
+    {
+      "id": 572,
+      "text": "(574) R.K. Harrison: Jeremiah and Lamentations, Illinios 1973, p.145."
+    },
+    {
+      "id": 573,
+      "text": "(575) New Westminster Dict. of the Bible, 1969, p. 546; Unger’s Bible Dict., 1966,p. 639."
+    },
+    {
+      "id": 574,
+      "text": "(576) Thompson: Jeremiah, p.608."
+    },
+    {
+      "id": 575,
+      "text": "(577) See J. Bright: A History of Israel, p. 329; M.Noth: The History of Israel, p. 284."
+    },
+    {
+      "id": 576,
+      "text": "(578) Westminster Dict of the Bible, p 81; Unger’s Bible Dict. , p. 111."
+    },
+    {
+      "id": 577,
+      "text": "(579) قدَّمنا تفسيرًا آخر للأصحاح الخامس عشر في كتاب: \"التكوين\" ."
+    },
+    {
+      "id": 578,
+      "text": "(580) Thompson, p. 613; W.F. Albright: Archiology of Palestine, 1960, p. 160."
+    },
+    {
+      "id": 579,
+      "text": "(581) Cassian: Conferences 21: 4."
+    },
+    {
+      "id": 580,
+      "text": "(582) Thompson: Jeremiah, p. 620; D. Wiseman: Chronicles of Chaldaen Kings, p. 69."
+    },
+    {
+      "id": 581,
+      "text": "(583) See Thompson, p. 620."
+    },
+    {
+      "id": 582,
+      "text": "(584) Cf Thompson: Jeremiah, p. 623."
+    },
+    {
+      "id": 583,
+      "text": "(585) المؤلف: مزمور 119 . [غنى كلمة اللَّه ولذتها]."
+    },
+    {
+      "id": 584,
+      "text": "(586) المرجع السابق ."
+    },
+    {
+      "id": 585,
+      "text": "(587) Antiq. 10: 9: 1."
+    },
+    {
+      "id": 586,
+      "text": "(588) Josephus: Antiq. 10: 9: 1."
+    },
+    {
+      "id": 587,
+      "text": "(589) St. Jerome: On Isa. 30: 6,7."
+    },
+    {
+      "id": 588,
+      "text": "(590) Syriac Apoc. Baruch 2: 1: 5: 5."
+    },
+    {
+      "id": 589,
+      "text": "(591) Ibid 6: 7."
+    },
+    {
+      "id": 590,
+      "text": "(592) The Jewish Encyclopedia, vol 2, p. 548."
+    },
+    {
+      "id": 591,
+      "text": "(593) Ep. 31: 2."
+    },
+    {
+      "id": 592,
+      "text": "(594) المؤلف: مزمور 119. [غنى كلمة اللَّه ولذتها] ."
+    },
+    {
+      "id": 593,
+      "text": "(595) للمؤلف: مز 119 [غنى كلمة اللَّه ولذتها] ."
+    },
+    {
+      "id": 594,
+      "text": "(596) Cf. Buhm: Das Buch Jeremiah, 1910, p. 310."
+    },
+    {
+      "id": 595,
+      "text": "(597) للمؤلف: مز 119 [غنى كلمة اللَّه ولذتها] ."
+    },
+    {
+      "id": 596,
+      "text": "(598) Thompson, Jeremiah, p. 643."
+    },
+    {
+      "id": 597,
+      "text": "(599) Cf. Thompson: Jeremiah, p. 636-7."
+    },
+    {
+      "id": 598,
+      "text": "(600) Hom, 54 on Ps. 143 (144)."
+    },
+    {
+      "id": 599,
+      "text": "(601) Comm. on Song, book 2: 1."
+    },
+    {
+      "id": 600,
+      "text": "(602) الكلمة العبرية كالعربية تعني \"عبد للملك\" وليس للملوك."
+    },
+    {
+      "id": 601,
+      "text": "(603) Comm. on Song. book 2: 1."
+    },
+    {
+      "id": 602,
+      "text": "(604) نرجل اسم سوميري معناه \"ملك المدينة العظيمة\"، وهو إله الشمس عند البابليين، وكان يُوصف بالقوة والقدرة على التدمير مثل أشعة الشمس المحرقة (2 مل 17: 30). وكان نرجل أيضًا إله الحرب وسيد العالم الآخر، وهو مثل مارس في العالم الروماني."
+    },
+    {
+      "id": 603,
+      "text": "(605) Pastoral Rule 3: 19"
+    },
+    {
+      "id": 604,
+      "text": "(606) Letter 7."
+    },
+    {
+      "id": 605,
+      "text": "(607) Against Jovinanus 1: 33."
+    },
+    {
+      "id": 606,
+      "text": "(608) يرى Keil أنه ليس من الضروري أن يكون من دمٍ ملوكي، فقد يكون أحد الأشراف الملكيين، أي من طبقة الأشراف الذين كانوا في خدمة الملك (Keil, p. 131.)."
+    },
+    {
+      "id": 607,
+      "text": "(609) See K. kenyin: Archaehogy in the Holy land, London 1960, p. 390; Thompson, Jereniiah, p.653."
+    },
+    {
+      "id": 608,
+      "text": "(610) W.F. Albright: Frim the Stone Age to chnistianity, 1946, p 246; g.e. Wright; Biblical Archaeo logy, lindin. 1962,p 177-9."
+    },
+    {
+      "id": 609,
+      "text": "(611) Keil: Jeremiah, p. 130."
+    },
+    {
+      "id": 610,
+      "text": "(612) Keil: Jeremiah, p. 136."
+    },
+    {
+      "id": 611,
+      "text": "(613) المؤلف: الحب الأخوى 1964، ص 397."
+    },
+    {
+      "id": 612,
+      "text": "(614) المرجع السابق ص 398، 399."
+    },
+    {
+      "id": 613,
+      "text": "(615) المرجع السابق ص 401."
+    },
+    {
+      "id": 614,
+      "text": "(616) المرجع السابق ص 404."
+    },
+    {
+      "id": 615,
+      "text": "(617) المرجع السابق ص 407."
+    },
+    {
+      "id": 616,
+      "text": "(618) Keil: Jeremiah, p. 136."
+    },
+    {
+      "id": 617,
+      "text": "(619) Keil: Jeremiah, p. 136."
+    },
+    {
+      "id": 618,
+      "text": "(620) Derek Kindner: The Message of Jeremiah, p. 131."
+    },
+    {
+      "id": 619,
+      "text": "(621) Ibid 132."
+    },
+    {
+      "id": 620,
+      "text": "(622) Unger’s Bible Dictionary, 1966, p. 1068"
+    },
+    {
+      "id": 621,
+      "text": "(623) Ibid 132."
+    },
+    {
+      "id": 622,
+      "text": "(624) Thompson, p. 672."
+    },
+    {
+      "id": 623,
+      "text": "(625) A New Catholic Commentary on Holy Scripture, Nelson 1969, p. 621."
+    },
+    {
+      "id": 624,
+      "text": "(626) Bethany Parallel Commentary on the Old Testament, p. 1628 (Adam Clarke)."
+    },
+    {
+      "id": 625,
+      "text": "(627) E.G. Krealing (Buttrick: Interpreter’s Dictionary of the Bible, vol. 2, p. 83-5.)"
+    },
+    {
+      "id": 626,
+      "text": "(628) In Rom. hom. 14."
+    },
+    {
+      "id": 627,
+      "text": "(629) History 2: 161-63, 196; 4: 159."
+    },
+    {
+      "id": 628,
+      "text": "(630) O. Eissfeldt: The Old Testament; An Intrdoduction, 1965, p. 354."
+    },
+    {
+      "id": 629,
+      "text": "(631) R.K. Harrison: Jeremiah and Lamentation, Illinois 1973, p. 169."
+    },
+    {
+      "id": 630,
+      "text": "(632) الحب الرعوي، ص 198، 199."
+    },
+    {
+      "id": 631,
+      "text": "(633) Derek Kidner: The Message of Jeremiah, Illinois 1990, p. 137."
+    },
+    {
+      "id": 632,
+      "text": "(634) In Num. Hom. 11: 14."
+    },
+    {
+      "id": 633,
+      "text": "(635) On Ps. 83."
+    },
+    {
+      "id": 634,
+      "text": "(636) Derek Kidner: The Message of Jeremiah, Illinois 1990, p. 137."
+    },
+    {
+      "id": 635,
+      "text": "(637) راجع للمؤلف: إشعياء ، ص 139."
+    },
+    {
+      "id": 636,
+      "text": "(638) راجع تفسير إرميا 22 : 8."
+    },
+    {
+      "id": 637,
+      "text": "(639) Thompson: Jeremiah, p. 692."
+    },
+    {
+      "id": 638,
+      "text": "(640) Thompson, p. 692."
+    },
+    {
+      "id": 639,
+      "text": "(641) R.K. Harrison: Jeremiah and Lamentions, Illinois 1973, p. 173."
+    },
+    {
+      "id": 640,
+      "text": "(642) Derek Kidner: The Message of Jeremiah, p. 140 - 1."
+    },
+    {
+      "id": 641,
+      "text": "(643) للمؤلف: القديس يوحنا الذهبي الفم، 1980 ، ص 318-321."
+    },
+    {
+      "id": 642,
+      "text": "(644) On Ps. Hom 15."
+    },
+    {
+      "id": 643,
+      "text": "(645) PL. 25: 240."
+    },
+    {
+      "id": 644,
+      "text": "(646) للمؤلف: حزقيال، 1993 ، ص 259."
+    },
+    {
+      "id": 645,
+      "text": "(647) On Ps. hom. 34."
+    },
+    {
+      "id": 646,
+      "text": "(648) بستان الرهبان، ص 441."
+    },
+    {
+      "id": 647,
+      "text": "(649) Josephus: Antiquities 10: 9: 7."
+    },
+    {
+      "id": 648,
+      "text": "(650) Bethany Parrallel Commentary on the Old Testament, p. 1634."
+    },
+    {
+      "id": 649,
+      "text": "(651) Bethany, p. 1634."
+    },
+    {
+      "id": 650,
+      "text": "(652) Paschal Letters, 3."
+    },
+    {
+      "id": 651,
+      "text": "(653) The Detailed Canons, Question 41."
+    },
+    {
+      "id": 652,
+      "text": "(654) Pastoral rule, 3: 25."
+    },
+    {
+      "id": 653,
+      "text": "(655) Cassian: Conference, 20: 8"
+    },
+    {
+      "id": 654,
+      "text": "(656) Sermon On N.T. Lessons, 6: 9."
+    },
+    {
+      "id": 655,
+      "text": "(657) المطران أبيفانيوس: الأماني الذهبية من مقالات إكليل القديس يوحنا ذهبي الفم، 1972، ص49."
+    },
+    {
+      "id": 656,
+      "text": "(658) Thompson: Jeremiah, P. 716."
+    },
+    {
+      "id": 657,
+      "text": "(659) Thompson: Jeremiah, P. 716"
+    },
+    {
+      "id": 658,
+      "text": "(660) Ep. 22: 8."
+    },
+    {
+      "id": 659,
+      "text": "(661) Fawzi Zayadine: Recent Excavations on the Citadel of Amman (Annual of the Dept. of Jordan, 17, 1973, p. 17 -53)."
+    },
+    {
+      "id": 660,
+      "text": "(662) للمؤلف: إشعيا، 1990 ، ص 308."
+    },
+    {
+      "id": 661,
+      "text": "(663) Thompson: Jeremiah, P.721."
+    },
+    {
+      "id": 662,
+      "text": "(664) R.K. Harrison: Jeremiah and Lamentations, p. 181."
+    },
+    {
+      "id": 663,
+      "text": "(665) See Harrison, p.181."
+    },
+    {
+      "id": 664,
+      "text": "(666) Hom. 30 on Ps. 103 (104)."
+    },
+    {
+      "id": 665,
+      "text": "(667) للمؤلف: إشعياء، 1990 ، ص191، 192."
+    },
+    {
+      "id": 666,
+      "text": "(668) In Josh. hom 14: 2."
+    },
+    {
+      "id": 667,
+      "text": "(669) Thompson: Jeremiah, p. 731."
+    },
+    {
+      "id": 668,
+      "text": "(670) Augustine: Homilies on Psalms: Ps 26."
+    },
+    {
+      "id": 669,
+      "text": "(671) حاولت بعض الطوائف تأكيد أن بابل الزانية هي الباباوية الرومانية وأن هناك سيكون مركز الدجال، لكن كثيرًا منهم نفوا هذا الفكر. ونحن لا نجد لهذا الفكر مكانًا."
+    },
+    {
+      "id": 670,
+      "text": "(672) See Comm. on Song of Songs: Prolog."
+    },
+    {
+      "id": 671,
+      "text": "(673) Letter 21: 11"
+    },
+    {
+      "id": 672,
+      "text": "(674) Sermon 132: 4."
+    },
+    {
+      "id": 673,
+      "text": "(675) Sermon LI: 1. (translated by Jakline Samir Kosta)."
+    },
+    {
+      "id": 674,
+      "text": "(676) Ibid."
+    },
+    {
+      "id": 675,
+      "text": "(677) Ibid."
+    },
+    {
+      "id": 676,
+      "text": "(678) Ibid"
+    },
+    {
+      "id": 677,
+      "text": "(679) Ibid."
+    },
+    {
+      "id": 678,
+      "text": "(680) Ibid."
+    },
+    {
+      "id": 679,
+      "text": "(681) Ibid."
+    },
+    {
+      "id": 680,
+      "text": "(682) Ibid."
+    },
+    {
+      "id": 681,
+      "text": "(683) Ibid."
+    },
+    {
+      "id": 682,
+      "text": "(684) Ibid,2."
+    },
+    {
+      "id": 683,
+      "text": "(685) Ibid."
+    },
+    {
+      "id": 684,
+      "text": "(686) Ibid."
+    },
+    {
+      "id": 685,
+      "text": "(687) Ibid."
+    },
+    {
+      "id": 686,
+      "text": "(688) Ibid."
+    },
+    {
+      "id": 687,
+      "text": "(689) Ibid."
+    },
+    {
+      "id": 688,
+      "text": "(690) Ibid, 2, 3."
+    },
+    {
+      "id": 689,
+      "text": "(691) Ibid, 3."
+    },
+    {
+      "id": 690,
+      "text": "(692) Ibid, 4."
+    },
+    {
+      "id": 691,
+      "text": "(693) Ibid, 5,6."
+    },
+    {
+      "id": 692,
+      "text": "(694) Thompson: Jeremiah, p.747."
+    },
+    {
+      "id": 693,
+      "text": "(695) Sermon LII: 1."
+    },
+    {
+      "id": 694,
+      "text": "(696) Sermon LII: 1."
+    },
+    {
+      "id": 695,
+      "text": "(697) Sermon LII: 1."
+    },
+    {
+      "id": 696,
+      "text": "(698) Sermon LII: 2."
+    },
+    {
+      "id": 697,
+      "text": "(699) Ep. 108: 32."
+    },
+    {
+      "id": 698,
+      "text": "(700) Sermon LII: 3."
+    },
+    {
+      "id": 699,
+      "text": "(701) Sermon LII: 4."
+    },
+    {
+      "id": 700,
+      "text": "(702) Sermon LII: 5."
+    },
+    {
+      "id": 701,
+      "text": "(703) Sermon LII: 6."
+    },
+    {
+      "id": 702,
+      "text": "(704) Hom. 11 on Ps. 77 (78)."
+    },
+    {
+      "id": 703,
+      "text": "(705) St. Jerome: On Ps. hom. 11."
+    },
+    {
+      "id": 704,
+      "text": "(706) Hom. 62 on Ps 82 (82)."
+    },
+    {
+      "id": 705,
+      "text": "(707) Sermon LII: 7-11."
+    },
+    {
+      "id": 706,
+      "text": "(708) مناظرات يوحنا كاسيان 31:7 ."
+    },
+    {
+      "id": 707,
+      "text": "(709) Joseph 3: 17"
+    },
+    {
+      "id": 708,
+      "text": "(710) Gregory the Great: Pastoral Care 3: 13."
+    },
+    {
+      "id": 709,
+      "text": "(711) Sermon LII: 12."
+    },
+    {
+      "id": 710,
+      "text": "(712) Hom. 73 on Ps. 96 (97)."
+    },
+    {
+      "id": 711,
+      "text": "(713) Ibid"
+    },
+    {
+      "id": 712,
+      "text": "(714) Dahe’s Annotated Reference Bible, p. 797."
+    },
+    {
+      "id": 713,
+      "text": "(715) راجع تفسير إر 26 : 25."
+    },
+    {
+      "id": 714,
+      "text": "(716) Bethany Parallel Comm. on Old Testament, p.1648."
+    },
+    {
+      "id": 715,
+      "text": "(717) Keil: Jeremiah, p.322."
+    },
+    {
+      "id": 716,
+      "text": "(718) Thompson: Jeremiah, p. 774."
+    },
+    {
+      "id": 717,
+      "text": "(719) Keil, p. 324."
+    },
+    {
+      "id": 718,
+      "text": "(720) History of the People of Israel III, p. 748, (edition2)."
+    },
+    {
+      "id": 719,
+      "text": "يرى العلامة أوريجينوس أن كلمة ترشيش تعني بحرًا أو تأملًا في الفرح أو جمالًا، وقد أراد يونان النبي أن ينزل إليها، أي إلى بحر حكمته البشرية وجمالها والفرح بها عوض الطاعة للوصية الإلهية الصعبة الخاصة بخلاص أهل نينوى ( راجع كتابنا عن سفر يونان )."
+    },
+    {
+      "id": 720,
+      "text": "شعب ترشيش جاء عن ياوان (تك 10: 4)، وُيعتقد أنها ترتيسوس الواقعة في جنوب أسبانيا قرب جبل طارق، ولعلها هي قرطاجنة المدينة الواقعة شمال غرب أفريقيا. كانت غنية جدًا بالمعادن كالفضة المطرقة، والمصنوعة ألواحًا (إر 10: 9) والحديد والقصدير والرصاص. إن كانت شبا وددان تمثلان التجارة في الشرق، فإن ترشيش تمثل التجارة في الغرب، لهذا جاء في حزقيال النبي: \"شبا وددان وتجار ترشيش وكل أشبالها يقولون لك: هل لسلبِ سلبٍ أنتَ جاءٍ؟! هل لغنم غنيمةٍ جمعت جماعتك لحمل الفضة والذهب؟! لأخذ الماشية والقنية لنهب نهبٍ عظيمٍ؟!\" (38: 13)."
+    },
+    {
+      "id": 721,
+      "text": "[i] St. Jerome: Ep. 31:3."
+    },
+    {
+      "id": 722,
+      "text": "[ii] The Bethany Parallel Comm. of the O.T., 1985, P. 1584."
+    },
+    {
+      "id": 723,
+      "text": "(40) Ibid."
+    },
+    {
+      "id": 724,
+      "text": "(362) Enchiridion 114."
+    },
+    {
+      "id": 725,
+      "text": "(395) للمؤلف: المسيح في سفر الأفخارستيا، 1973 ، ص225 ."
+    },
+    {
+      "id": 726,
+      "text": "(1) St. Jerome: Ep. 31:3."
+    },
+    {
+      "id": 727,
+      "text": "(2) The Bethany Parallel Comm. of the O.T., 1985, P. 1584."
+    },
+    {
+      "id": 728,
+      "text": "(638) راجع تفسير إرميا 22: 8 ."
+    },
+    {
+      "id": 729,
+      "text": "(715) راجع تفسير إر 25: 26 ."
     }
   ]
 }

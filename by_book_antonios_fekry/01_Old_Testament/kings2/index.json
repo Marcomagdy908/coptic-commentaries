@@ -3,7 +3,7 @@
   "book_title": "تفسير سفر الملوك الثاني",
   "testament": "Old Testament",
   "chapters_count": 25,
-  "has_intro": true,
+  "has_intro": false,
   "table_of_contents": [
     {
       "chapter_id": 1,
@@ -11,7 +11,7 @@
     },
     {
       "chapter_id": 2,
-      "topic": "شق نهر الأردن بثوب إيليا"
+      "topic": "الأصحاح 2"
     },
     {
       "chapter_id": 3,
@@ -19,19 +19,19 @@
     },
     {
       "chapter_id": 4,
-      "topic": "الأصحاح 4"
+      "topic": "٤-معجزة إمتلاء الآنية بالزيت"
     },
     {
       "chapter_id": 5,
-      "topic": "الأصحاح 5"
+      "topic": "٩- إبراء نعمان من برصه"
     },
     {
       "chapter_id": 6,
-      "topic": "الأصحاح 6"
+      "topic": "١٠- طفو الحديد"
     },
     {
       "chapter_id": 7,
-      "topic": "الأصحاح 7"
+      "topic": "١٣- نبوة إليشع بإنتهاء المجاعة"
     },
     {
       "chapter_id": 8,
@@ -63,15 +63,15 @@
     },
     {
       "chapter_id": 15,
-      "topic": "عزريا ملك يهوذا"
+      "topic": "الأصحاح 15"
     },
     {
       "chapter_id": 16,
-      "topic": "الأصحاح 16"
+      "topic": "هوشع يملك فى السنة ١٢ لأحاز (١:١٧"
     },
     {
       "chapter_id": 17,
-      "topic": "هوشع الملك والسبي النهائي لإسرائيل"
+      "topic": "الأصحاح 17"
     },
     {
       "chapter_id": 18,
@@ -79,7 +79,7 @@
     },
     {
       "chapter_id": 19,
-      "topic": "الأصحاح 19"
+      "topic": "ملحوظة"
     },
     {
       "chapter_id": 20,
@@ -87,7 +87,7 @@
     },
     {
       "chapter_id": 21,
-      "topic": "الأصحاح 21"
+      "topic": "رفض حزقيا الموت وطلب الشفاء ليعيش فماذا حدث فى فترة الـ ١٥ سنة"
     },
     {
       "chapter_id": 22,
@@ -99,11 +99,12 @@
     },
     {
       "chapter_id": 24,
-      "topic": "يهوياقيم وتمرده"
+      "topic": "الأصحاح 24"
     },
     {
       "chapter_id": 25,
       "topic": "الأصحاح 25"
     }
-  ]
+  ],
+  "references": []
 }

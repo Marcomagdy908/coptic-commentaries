@@ -2,2102 +2,2038 @@
   "book_id": 8,
   "book_title": "تفسير سفر الخروج",
   "testament": "Old Testament",
-  "chapters_count": 35,
+  "chapters_count": 40,
   "has_intro": true,
   "table_of_contents": [
     {
       "chapter_id": 1,
-      "topic": "الحاجة إلى مخلص"
+      "topic": "الأصحاح 1"
     },
     {
       "chapter_id": 2,
-      "topic": "إعداد موسى للخدمة"
+      "topic": "الأصحاح 2"
     },
     {
       "chapter_id": 3,
-      "topic": "العُلِّيقة المُتَّقدة نارًا"
+      "topic": "الأصحاح 3"
     },
     {
       "chapter_id": 4,
-      "topic": "موسى يلتقي بشعبه"
+      "topic": "الأصحاح 4"
+    },
+    {
+      "chapter_id": 5,
+      "topic": "الأصحاح 5"
+    },
+    {
+      "chapter_id": 6,
+      "topic": "٤. تأكيدات الرب لموسى[٦: ١-١٣]. ٥. رؤساء بيوت الآباء[٦: ١٤-٢٨]. ٦. أنا أغلف الشفتين[٦: ٢٩-٣٠]."
+    },
+    {
+      "chapter_id": 7,
+      "topic": "الأصحاح 7"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "٣. ضربة الضفادع[٨: ١-١٥]. ٤. ضربة البعوض[٨: ١٦-١٩]. ٥. ضربة الذباب[٨: ٢٠-٣٢]."
+    },
+    {
+      "chapter_id": 9,
+      "topic": "٦. ضربة المواشي[٩: ١-٧]. ٧. ضربة البثور[٩: ٨-١٢]. ٨. ضربة البرد والنار[٩: ١٣-٣٠]."
+    },
+    {
+      "chapter_id": 10,
+      "topic": "٩. ضربة الجراد[١٠: ١-٢٠]. ١٠. ضربة الظلام[١٠: ٢١-٢٩]. ١١. موقف فرعون من الضربات"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "الأصحاح 11"
     },
     {
       "chapter_id": 12,
-      "topic": "خروج الشعب"
+      "topic": "الأصحاح 12"
     },
     {
       "chapter_id": 13,
-      "topic": "تقديس البكر"
+      "topic": "الأصحاح 13"
     },
     {
       "chapter_id": 14,
-      "topic": "عبور البحر الأحمر"
+      "topic": "الأصحاح 14"
     },
     {
       "chapter_id": 15,
-      "topic": "تسبحة النصرة"
+      "topic": "الأصحاح 15"
     },
     {
       "chapter_id": 16,
-      "topic": "تجربة الطعام"
+      "topic": "الأصحاح 16"
     },
     {
       "chapter_id": 17,
-      "topic": "تجربة الشراب"
+      "topic": "١. في رفيديم[١]. ٢. تذمر الشعب [٢-٤]. ٣. الصخرة المتفجِّرة ماءً [٥-٧]. ٤. حرب مع عماليق [٨-١٦]."
     },
     {
       "chapter_id": 18,
-      "topic": "مقابلة يثرون لموسى"
+      "topic": "١. يثرون يلتقي بموسى النبي[١-٧]. ٢. حديث في الله [٨-١٢]. ٣. مشورة يثرون [١٣-٢٧]."
     },
     {
       "chapter_id": 19,
-      "topic": "الاستعداد للشريعة"
+      "topic": "الأصحاح 19"
     },
     {
       "chapter_id": 20,
-      "topic": "الوصايا العشر"
+      "topic": "الأصحاح 20"
+    },
+    {
+      "chapter_id": 21,
+      "topic": "الأصحاح 21"
+    },
+    {
+      "chapter_id": 22,
+      "topic": "١. السرقة[١-١٥]. ٢. الزنا [١٦-٢٠]. ٣. الظلم [٢١-٢٧]. ٤. السب [٢٨]. ٥. سلب الله حقوقه [٢٩-٣١]."
+    },
+    {
+      "chapter_id": 23,
+      "topic": "الأصحاح 23"
+    },
+    {
+      "chapter_id": 24,
+      "topic": "الأصحاح 24"
+    },
+    {
+      "chapter_id": 25,
+      "topic": "الأصحاح 25"
+    },
+    {
+      "chapter_id": 26,
+      "topic": "الأصحاح 26"
+    },
+    {
+      "chapter_id": 27,
+      "topic": "١. المذبح النحاسي[١-٨].مادة المذبح وأبعاده ٢. دار المسكن[٩-١٩]. ٣. إضاءة المنارة[٢٠-٢١]."
+    },
+    {
+      "chapter_id": 28,
+      "topic": "الأصحاح 28"
+    },
+    {
+      "chapter_id": 29,
+      "topic": "الأصحاح 29"
+    },
+    {
+      "chapter_id": 30,
+      "topic": "الأصحاح 30"
+    },
+    {
+      "chapter_id": 31,
+      "topic": "الأصحاح 31"
+    },
+    {
+      "chapter_id": 32,
+      "topic": "الأصحاح 32"
+    },
+    {
+      "chapter_id": 33,
+      "topic": "الأصحاح 33"
+    },
+    {
+      "chapter_id": 34,
+      "topic": "الأصحاح 34"
+    },
+    {
+      "chapter_id": 35,
+      "topic": "صنع الخيمة وإقامتها وتكريسها (35-40)"
+    },
+    {
+      "chapter_id": 36,
+      "topic": "صنع الخيمة وإقامتها وتكريسها (35-40)"
+    },
+    {
+      "chapter_id": 37,
+      "topic": "صنع الخيمة وإقامتها وتكريسها (35-40)"
+    },
+    {
+      "chapter_id": 38,
+      "topic": "صنع الخيمة وإقامتها وتكريسها (35-40)"
+    },
+    {
+      "chapter_id": 39,
+      "topic": "صنع الخيمة وإقامتها وتكريسها (35-40)"
+    },
+    {
+      "chapter_id": 40,
+      "topic": "صنع الخيمة وإقامتها وتكريسها (35-40)"
     }
   ],
   "references": [
     {
       "id": 1,
-      "text": "خروج 1 : 8."
+      "text": "(2) Origen: In Exodus, hom 1: 5."
     },
     {
       "id": 2,
-      "text": "Origen: In Exodus, hom 1: 5."
+      "text": "(3) Ibid 2: 1"
     },
     {
       "id": 3,
-      "text": "Ibid 2: 1"
+      "text": "(4) Origen: Comm. In Ps. PG 12; 1084. St. Jerome, Ep. 32: 1."
     },
     {
       "id": 4,
-      "text": "Origen: Comm. In Ps. PG 12; 1084. St. Jerome, Ep. 32: 1."
+      "text": "(5) لدراسة هذه الآراء بأكثر توسع راجع:"
     },
     {
       "id": 5,
-      "text": "لدراسة هذه الآراء بأكثر توسع راجع:"
+      "text": "(6) The Jerome Biblical Commentary, London 1970, p. 47."
     },
     {
       "id": 6,
-      "text": "H. H. Rowley: From Joseph to Joshua, London 1948."
+      "text": "(7) رعمسيس: بيت رمسيس، وهي المدينة الملكية في الدلتا في ذلك الوقت."
     },
     {
       "id": 7,
-      "text": "The Jerome Biblical Commentary, London 1970, p. 47."
+      "text": "(8) هي تل المسخوطة في وادي طميلات تبعد حوالي 32 ميلًا جنوب شرقي تانيس، 11 ميلًا غرب الإسماعيلية."
     },
     {
       "id": 8,
-      "text": "رعمسيس: بيت رمسيس، وهي المدينة الملكية في الدلتا في ذلك الوقت."
+      "text": "(9) The New Westminster Dictionaryog the Bible, Philadelphia 1969."
     },
     {
       "id": 9,
-      "text": "هي تل المسخوطة في وادي طميلات تبعد حوالي 32 ميلًا جنوب شرقي تانيس، 11 ميلًا غرب الإسماعيلية."
+      "text": "(10) J. Danielou: From Shadow to Reality, London 1960. p 153-226. The Jerome Biblical Commentary, p. 47- 8"
     },
     {
       "id": 10,
-      "text": "The New Westminster Dictionaryog the Bible, Philadelphia 1969."
+      "text": "(11) Strom1: 29."
     },
     {
       "id": 11,
-      "text": "J. Danielou: From Shadow to Reality, London 1960. p 153-226. The Jerome Biblical Commentary, p. 47- 8"
+      "text": "(12) Strom 1: 23."
     },
     {
       "id": 12,
-      "text": "Strom1: 29."
+      "text": "(13) Strom 1: 25."
     },
     {
       "id": 13,
-      "text": "Strom 1: 23."
+      "text": "(14) Strom 1: 26."
     },
     {
       "id": 14,
-      "text": "Strom 1: 25."
+      "text": "(15) Strom 1: 28."
     },
     {
       "id": 15,
-      "text": "Strom 1: 26."
+      "text": "(16) J. Danielou: Gregoire de Nysse, la vie de Moise, Source Chret., bis, Paris 1955."
     },
     {
       "id": 16,
-      "text": "Strom 1: 28."
+      "text": "(17) بمشيئة الله سنتحدث عن أنصاف الحلول في الأصحاحات 7 - 10 ."
     },
     {
       "id": 17,
-      "text": "J. Danielou: Gregoire de Nysse, la vie de Moise, Source Chret., bis, Paris 1955."
+      "text": "(18) St. John Chrysostom: in Colos. Hom 4."
     },
     {
       "id": 18,
-      "text": "A. J. Malherbe, E. Ferguson: Gregory of Nyssa, the Life of Moses, N.Y. 1978. PG.44."
+      "text": "(19) راجع الموعظة على الجبل للقديس أوغسطينوس ."
     },
     {
       "id": 19,
-      "text": "بمشيئة الله سنتحدث عن أنصاف الحلول في الأصحاحات 7 - 10 ."
+      "text": "(21) Origen: In Exod. Hom 1: 3."
     },
     {
       "id": 20,
-      "text": "St. John Chrysostom: in Colos. Hom 4."
+      "text": "(22) أي الرسول بولس."
     },
     {
       "id": 21,
-      "text": "راجع الموعظة على الجبل للقديس أوغسطينوس ."
+      "text": "(23) Oregen: In Exode, hom 1: 4."
     },
     {
       "id": 22,
-      "text": "On the Gospel of St. John, tractate 41: 2."
+      "text": "(24) Ibid 1: 5."
     },
     {
       "id": 23,
-      "text": "Origen: In Exod. Hom 1: 3."
+      "text": "(25) القمص تادرس يعقوب: القديس يوحنا ذهبي الفم: هل للشيطان سلطان عليك؟ طبعة 1972م، ص 27."
     },
     {
       "id": 24,
-      "text": "أي الرسول بولس."
+      "text": "(26) يبدو أن المصريين كانوا يطلقون كلمة عابر aperu على كل شخص يأتي من دول الشرق الأوسط إلى مصر أسيرًا. Nelson: A New Catholic Comm. On the Holy Scrip., P. 208."
     },
     {
       "id": 25,
-      "text": "Oregen: In Exode, hom 1: 4."
+      "text": "(27) St. Gregory of Nyssa: The Life of Moses 2: 5."
     },
     {
       "id": 26,
-      "text": "Ibid 1: 5."
+      "text": "(28) In Exode, hom 2: 1, 2."
     },
     {
       "id": 27,
-      "text": "القمص تادرس يعقوب: القديس يوحنا ذهبي الفم: هل للشيطان سلطان عليك؟ طبعة 1972م، ص 27."
+      "text": "(29) Methodius: Banquet of the ten Virgins 4: 2."
     },
     {
       "id": 28,
-      "text": "يبدو أن المصريين كانوا يطلقون كلمة عابر aperu على كل شخص يأتي من دول الشرق الأوسط إلى مصر أسيرًا . Nelson: A New Catholic Comm. On the Holy Scrip., P. 208."
+      "text": "(30) On lying 7."
     },
     {
       "id": 29,
-      "text": "St. Gregory of Nyssa: The Life of Moses 2: 5."
+      "text": "(31) To Consentus, against lying 32."
     },
     {
       "id": 30,
-      "text": "In Exode, hom 2: 1, 2."
+      "text": "(32) In Exod, hom 2: 3."
     },
     {
       "id": 31,
-      "text": "Methodius: Banquet of the ten Virgins 4: 2."
+      "text": "(33) St. Chrysostom: In Act. Hom 54."
     },
     {
       "id": 32,
-      "text": "On lying 7."
+      "text": "(34) Life of Moses 2:7."
     },
     {
       "id": 33,
-      "text": "To Consentus, against lying 32."
+      "text": "(35) Ibid 2: 8."
     },
     {
       "id": 34,
-      "text": "In Exod, hom 2: 3."
+      "text": "(36) 1bid 2: 9."
     },
     {
       "id": 35,
-      "text": "St. Chrysostom: In Act. Hom 54."
+      "text": "(37) Ibid 2: 11."
     },
     {
       "id": 36,
-      "text": "Life of Moses 2:7."
+      "text": "(38) Schaff, vol. 2, p. 77."
     },
     {
       "id": 37,
-      "text": "Ibid 2: 8."
-    },
-    {
-      "id": 1,
-      "text": "bid 2: 9."
-    },
-    {
-      "id": 2,
-      "text": "Ibid 2: 11."
-    },
-    {
-      "id": 3,
-      "text": "Schaff, vol. 2, p. 77."
-    },
-    {
-      "id": 4,
-      "text": "القمص تادرس يعقوب: آباء مدرسة الإسكندرية الأولون طبعة 1980. ص 14، 15، 48-49، 72-76، 181-184."
-    },
-    {
-      "id": 5,
-      "text": "آباء مدرسة الإسكندرية الأولون طبعة ص 73-76 ."
-    },
-    {
-      "id": 6,
-      "text": "Strom 1: 13."
-    },
-    {
-      "id": 7,
-      "text": "Ibid 1: 4."
-    },
-    {
-      "id": 8,
-      "text": "In Exod, hom 2: 4."
-    },
-    {
-      "id": 9,
-      "text": "Answer to Eunomius, Second Book. N.P.N.F., Series 2, vol 5, 79."
-    },
-    {
-      "id": 10,
-      "text": "Strom 1: 23."
-    },
-    {
-      "id": 11,
-      "text": "St. John Chrysostom: in 2 Car. Hom 15."
-    },
-    {
-      "id": 12,
-      "text": "In Act. Hom 54."
-    },
-    {
-      "id": 13,
-      "text": "J. Hastings: Dict. Of the Bibe, p. 496."
-    },
-    {
-      "id": 14,
-      "text": "Strom 1: 23."
-    },
-    {
-      "id": 15,
-      "text": "In Jerm. Hom 5: 6."
-    },
-    {
-      "id": 16,
-      "text": "Philo: Vita Mos. 1: 12: 65.; St. Clem. Alex., Paed 2: 8: 75."
-    },
-    {
-      "id": 17,
-      "text": "Midrash Rabbah: Exod 2: 5; Philo: Vita Moses 1: 12: 65."
-    },
-    {
-      "id": 18,
-      "text": "Ad Gnost."
-    },
-    {
-      "id": 19,
-      "text": "Tract. Myst. 1: 30."
-    },
-    {
-      "id": 20,
-      "text": "Ben Mos."
-    },
-    {
-      "id": 21,
-      "text": "N.P.N.F., vol 1, p. 229 (n)."
-    },
-    {
-      "id": 22,
-      "text": "Adu. Anthropom 26 P.G. 76: 1129 A."
-    },
-    {
-      "id": 23,
-      "text": "Vita Mos. 2: 21."
-    },
-    {
-      "id": 24,
-      "text": "N.P.N.F., vol. 1, p. 229 (n)."
-    },
-    {
-      "id": 25,
-      "text": "In Exod."
-    },
-    {
-      "id": 26,
-      "text": "Vita Mos. 2: 20."
-    },
-    {
-      "id": 27,
-      "text": "In 1 cor. Hom 38."
-    },
-    {
-      "id": 28,
-      "text": "Ep 76: 2."
-    },
-    {
-      "id": 29,
-      "text": "المؤلف: الكنيسة بيت الله 1979، ص 96، 97."
-    },
-    {
-      "id": 30,
-      "text": "St. Augustine: Sermons on N. T. Lessons, Sermon 52: 7."
-    },
-    {
-      "id": 31,
-      "text": "Greg. Naz.: Second Oration on Easten, 19."
-    },
-    {
-      "id": 32,
-      "text": "St. Ambrose: of The Christian Faith 3: 10."
-    },
-    {
-      "id": 33,
-      "text": "Vita Mos. 2: 22."
-    },
-    {
-      "id": 34,
-      "text": "De beat. 8 P.G. 44: 1292 B."
-    },
-    {
-      "id": 35,
-      "text": "تحدث القديس عن ثوبيّ الجلد في كثير من أعماله، منها:"
-    },
-    {
-      "id": 36,
-      "text": "In Inscrip Ps 1: 7 P.G. 44: 456 C;"
-    },
-    {
-      "id": 37,
-      "text": "Or. Cat. 8 P.G. 45: 33 C, D;"
+      "text": "(39) آباء مدرسة الإسكندرية الأولون طبعة ص 73-76."
     },
     {
       "id": 38,
-      "text": "De Virg. 12, 13 P.G. 46: 373 D, 376 B;"
+      "text": "(40) Strom 1: 13."
     },
     {
       "id": 39,
-      "text": "De Mel. Epis. P.G. 46: 861 B;"
+      "text": "(41) Ibid 1: 4."
     },
     {
       "id": 40,
-      "text": "St. Ambrose: Can. Virgins 1:1. In Cant. 11 P.G. 44: 1004 D, 1005 C."
+      "text": "(42) In Exod, hom 2: 4."
     },
     {
       "id": 41,
-      "text": "Philo: Vita Mos. 1: 14: 75."
+      "text": "(43) Answer to Eunomius, Second Book. N.P.N.F., Series 2, vol 5, 79."
     },
     {
       "id": 42,
-      "text": "St. Augustine: On Ps. 144."
+      "text": "(44) Strom 1: 23."
     },
     {
       "id": 43,
-      "text": "St. Augustine: City of God 12: 2; On Christian Doctrine 1: 32."
+      "text": "(45) St. John Chrysostom: in 2 Car. Hom 15."
     },
     {
       "id": 44,
-      "text": "كثير من الآباء فسروا هذه العبارة على أن الله غير مدرك وأنه إذا قورنت الخليقة به تحسب كأنها غير موجودة (القديس جيروم رسالة 48: 14)."
+      "text": "(46) In Act. Hom 54."
     },
     {
       "id": 45,
-      "text": "St. Augustine: on Ps. 90."
+      "text": "(47) J. Hastings: Dict. Of the Bibe, p. 496."
     },
     {
       "id": 46,
-      "text": "St Augustine: On Ps. 39."
+      "text": "(48) Strom 1: 23."
     },
     {
       "id": 47,
-      "text": "Methidius: Disc. 8, ch 8."
+      "text": "(49) In Jerm. Hom 5: 6."
     },
     {
       "id": 48,
-      "text": "Aphrahat: Demon. 17 of Christ the Son of God, ch. 5."
+      "text": "(50) Philo: Vita Mos. 1: 12: 65.; St. Clem. Alex., Paed 2: 8: 75."
     },
     {
       "id": 49,
-      "text": "On Ps. 110."
+      "text": "(51) Midrash Rabbah: Exod 2: 5; Philo: Vita Moses 1: 12: 65."
     },
     {
       "id": 50,
-      "text": "للقديس يوحنا الذهبي الفم حديث شيق في هذا، راجع كتابنا \"الكنيسة تحبك\"."
+      "text": "(52) Ad Gnost."
     },
     {
       "id": 51,
-      "text": "St. Aug,: On the Gospel of St. John, tr. 12: 2."
+      "text": "(53) Tract. Myst. 1: 30."
     },
     {
       "id": 52,
-      "text": "Origen: In Exod, hom 3:3."
+      "text": "(54) Ben Mos."
     },
     {
       "id": 53,
-      "text": "Ibid."
+      "text": "(55) N.P.N.F., vol 1, p. 229 (n)."
     },
     {
       "id": 54,
-      "text": "يقول العلامة ترتليان (ضد مرقيان 4: 24) إن كان الله يأمر ألاّ نُكمّ ثورًا دارسًا فهل يترك هؤلاء محرومين من أجرة عملهم.؟!"
+      "text": "(56) Adu. Anthropom 26 P.G. 76: 1129 A."
     },
     {
       "id": 55,
-      "text": "للمؤلف: القديس كيرلس الأورشليمي."
+      "text": "(57) Vita Mos. 2: 21."
     },
     {
       "id": 56,
-      "text": "St. John Chrys.: In Matt., hom 31."
+      "text": "(58) N.P.N.F., vol. 1, p. 229 (n)."
     },
     {
       "id": 57,
-      "text": "Vita Mos. 2: 31-33."
+      "text": "(59) In Exod."
     },
     {
       "id": 58,
-      "text": "On Ps. 74."
+      "text": "(60) Vita Mos. 2: 20."
     },
     {
       "id": 59,
-      "text": "Adu. Haer 3: 28."
+      "text": "(61) In 1 cor. Hom 38."
     },
     {
       "id": 60,
-      "text": "Glaph in Ex. 2: 299."
+      "text": "(62) Ep 76: 2."
     },
     {
       "id": 61,
-      "text": "Dial. 86."
+      "text": "(63) المؤلف: الكنيسة بيت الله 1979، ص 96، 97."
     },
     {
       "id": 62,
-      "text": "Duties of Clergy 3: 15."
+      "text": "(64) St. Augustine: Sermons on N. T. Lessons, Sermon 52: 7."
     },
     {
       "id": 63,
-      "text": "De Res. Mort. 28."
+      "text": "(65) القديس إمبروسيوس: تفسير إنجيل لوقا. وفي حديثه \"بخصوص التوبة 2: 11\" يقول: [كم بالأولى يليق بنا نحن أيضًا أن نحرر أقدام نفوسنا عن رباطات الجسد وننقي خطواتنا من كل رباطات هذا العالم!!].."
     },
     {
       "id": 64,
-      "text": "On belief in the Resurrection."
+      "text": "(66) Greg. Naz.: Second Oration on Easten, 19."
     },
     {
       "id": 65,
-      "text": "On Ps. 74."
+      "text": "(67) St. Ambrose: of The Christian Faith 3: 10."
     },
     {
       "id": 66,
-      "text": "In Matt. Hom 28."
+      "text": "(68) Vita Mos. 2: 22."
     },
     {
       "id": 67,
-      "text": "Vita Mos. 2: 36."
+      "text": "(69) De beat. 8 P.G. 44: 1292 B."
     },
     {
       "id": 68,
-      "text": "Duties of the Clergy 3: 15"
+      "text": "(70) تحدث القديس عن ثوبيّ الجلد في كثير من أعماله، منها:"
     },
     {
       "id": 69,
-      "text": "Ibid."
+      "text": "(71) St. Ambrose: Can. Virgins 1:1. In Cant. 11 P.G. 44: 1004 D, 1005 C."
     },
     {
       "id": 70,
-      "text": "To Pammachius against John of Jerusalem 33."
+      "text": "(72) Philo: Vita Mos. 1: 14: 75."
     },
     {
       "id": 71,
-      "text": "On Ps 74."
+      "text": "(73) St. Augustine: On Ps. 144."
     },
     {
       "id": 72,
-      "text": "Origen: In Exod. Hom 3: 1."
+      "text": "(74) St. Augustine: City of God 12: 2; On Christian Doctrine 1: 32."
     },
     {
       "id": 73,
-      "text": "Clem. 17."
+      "text": "(75) St. Augustine: on Ps. 90."
     },
     {
       "id": 74,
-      "text": "Greg. Naz.: Orat. 1: 1."
+      "text": "(76) St Augustine: On Ps. 39."
     },
     {
       "id": 75,
-      "text": "Orat. 2: 114."
+      "text": "(77) Methidius: Disc. 8, ch 8."
     },
     {
       "id": 76,
-      "text": "Ibid 3: 2."
+      "text": "(78) Aphrahat: Demon. 17 of Christ the Son of God, ch. 5."
     },
     {
       "id": 77,
-      "text": "Ibid 3: 2."
+      "text": "(79) On Ps. 110."
     },
     {
       "id": 78,
-      "text": "Ibid 3: 2."
+      "text": "(80) للقديس يوحنا الذهبي الفم حديث شيق في هذا، راجع كتابنا \"الكنيسة تحبك\"."
     },
     {
       "id": 79,
-      "text": "Ibid 3: 2"
+      "text": "(81) St. Aug,: On the Gospel of St. John, tr. 12: 2."
     },
     {
       "id": 80,
-      "text": "Against two letters of the Pelagians, ch 20."
+      "text": "(82) Origen: In Exod, hom 3:3."
     },
     {
       "id": 81,
-      "text": "Vita Mos. 2: 45. 46."
+      "text": "(83) Ibid."
     },
     {
       "id": 82,
-      "text": "Vita Mos. 2: 37."
+      "text": "(84) يقول العلامة ترتليان (ضد مرقيان 4: 24) إن كان الله يأمر ألاّ نُكمّ ثورًا دارسًا فهل يترك هؤلاء محرومين من أجرة عملهم.؟!"
     },
     {
       "id": 83,
-      "text": "Ibid 2: 38."
+      "text": "(85) للمؤلف: القديس كيرلس الأورشليمي."
     },
     {
       "id": 84,
-      "text": "In Gen., hom 11: 2."
+      "text": "(86) St. John Chrys.: In Matt., hom 31."
     },
     {
       "id": 85,
-      "text": "In Exod, hom 3: 3."
+      "text": "(87) Vita Mos. 2: 31-33."
     },
     {
       "id": 86,
-      "text": "Ibid."
+      "text": "(88) On Ps. 74."
     },
     {
       "id": 87,
-      "text": "In Matt, hom 3: 1."
+      "text": "(89) Adu. Haer 3: 28."
     },
     {
       "id": 88,
-      "text": "St. Basil, Epis. 189: 7."
+      "text": "(90) Glaph in Ex. 2: 299."
     },
     {
       "id": 89,
-      "text": "للمؤلف: القديس يوحنا الذهبي الفم: هل للشيطان سلطان عليك؟"
+      "text": "(91) Dial. 86."
     },
     {
       "id": 90,
-      "text": "Vita Mos. 2: 64."
+      "text": "(92) Duties of Clergy 3: 15."
     },
     {
       "id": 91,
-      "text": "للمؤلف: رؤيا القديس يوحنا اللاهوتي، طبعة 1979."
+      "text": "(93) De Res. Mort. 28."
     },
     {
       "id": 92,
-      "text": "يقصد هنا الشريعة الإلهية بوجه عام أو الوصية الإلهية."
+      "text": "(94) On belief in the Resurrection."
     },
     {
       "id": 93,
-      "text": "Origen: In Exod, hom 4: 8."
+      "text": "(95) On Ps. 74."
     },
     {
       "id": 94,
-      "text": "St. Augustine: On Ps. 78."
+      "text": "(96) In Matt. Hom 28."
     },
     {
       "id": 95,
-      "text": "Vita Moses 2: 66."
+      "text": "(97) Vita Mos. 2: 36."
     },
     {
       "id": 96,
-      "text": "On Ps. 78."
+      "text": "(98) Duties of the Clergy 3: 15"
     },
     {
       "id": 97,
-      "text": "St. Augustine: on Ps. 8."
+      "text": "(99) Ibid."
     },
     {
       "id": 98,
-      "text": "يفهم الآباء إصبع الله التي أوجدت السموات (مز 8: 3)، بأنه الروح القدس الذي يجعل من البشر سموات مقدسة، كما يفهمون ذراع الرب ويمينه بأنه الابن الكلمة."
+      "text": "(100) To Pammachius against John of Jerusalem 33."
     },
     {
       "id": 99,
-      "text": "On the Gospel of St. John, tr. 1: 15."
+      "text": "(101) On Ps 74."
     },
     {
       "id": 100,
-      "text": "On Ps. 78."
+      "text": "(102) Origen: In Exod. Hom 3: 1."
     },
     {
       "id": 101,
-      "text": "Ibid."
+      "text": "(103) Clem. 17."
     },
     {
       "id": 102,
-      "text": "Ibid."
+      "text": "(104) Greg. Naz.: Orat. 1: 1."
     },
     {
       "id": 103,
-      "text": "للمؤلف: القديس كيرلس الأورشليمي."
+      "text": "(105) Orat. 2: 114."
     },
     {
       "id": 104,
-      "text": "تعني \"سلوك\" أو \"الطريق\"، وهو عمل يحوي تفسيرًا للناموس بطريقة يستنبط منها قواعد سلوكية (راجع للمؤلف: التقليد والأرثوذكسية 1980، ص 29)."
+      "text": "(106) Ibid 3: 2."
     },
     {
       "id": 105,
-      "text": "المشنة Mishnah تعني \"التكرار \" أو \"الشريعة الثانية\"، وهي عبارة عن تجميع للتقليد اليهودي القانونية الشفوية، جمعها الحاخام يهوذا الأمير عام 200م، وهي تشمل آراء الحاخامات والمعلمين. ( للمؤلف: التقليد والأرثوذكسية ص 28) ."
+      "text": "(107) Ibid 3: 2."
     },
     {
       "id": 106,
-      "text": "للمؤلف: المسيح في سرّ الإفخارستيا 1973، ص 89-91."
+      "text": "(108) Ibid 3: 2."
     },
     {
       "id": 107,
-      "text": "المرجع السابق ص 93."
+      "text": "(109) Ibid 3: 2"
     },
     {
       "id": 108,
-      "text": "من رجال القرن الثاني."
+      "text": "(110) Against two letters of the Pelagians, ch 20."
     },
     {
       "id": 109,
-      "text": "Mileto of Sardis: Paschal Homily."
+      "text": "(111) Vita Mos. 2: 45. 46."
     },
     {
       "id": 110,
-      "text": "Hyp. of Rome: Spiritual Pasch."
+      "text": "(112) Vita Mos. 2: 37."
     },
     {
       "id": 111,
-      "text": "للمؤلف: الحب الإلهي."
+      "text": "(113) Ibid 2: 38."
     },
     {
       "id": 112,
-      "text": "الحب الإلهي ص 643، 605، 646، 648."
+      "text": "(114) In Gen., hom 11: 2."
     },
     {
       "id": 113,
-      "text": "The Paschal Homily."
+      "text": "(115) In Exod, hom 3: 3."
     },
     {
       "id": 114,
-      "text": "The Paschal History.."
+      "text": "(116) Ibid."
     },
     {
       "id": 115,
-      "text": "The Spiritual Pasch."
+      "text": "(117) In Matt, hom 3: 1."
     },
     {
       "id": 116,
-      "text": "رسائل القيامة للقديس أثناسيوس الرسولي: ترجمة القمص تادرس يعقوب، وأمال إبراهيم 1967. ص 170."
+      "text": "(118) St. Basil, Epis. 189: 7."
     },
     {
       "id": 117,
-      "text": "The Spiritual Pasch."
+      "text": "(119) للمؤلف: القديس يوحنا الذهبي الفم: هل للشيطان سلطان عليك؟"
     },
     {
       "id": 118,
-      "text": "In Joan, hom 14."
+      "text": "(120) Vita Mos. 2: 64."
     },
     {
       "id": 119,
-      "text": "The Spiritual Pasch."
+      "text": "(121) للمؤلف: رؤيا القديس يوحنا اللاهوتي، طبعة 1979."
     },
     {
       "id": 120,
-      "text": "The Pasch History."
+      "text": "(122) يقصد هنا الشريعة الإلهية بوجه عام أو الوصية الإلهية."
     },
     {
       "id": 121,
-      "text": "Lactantius: Divine Institutes 4: 26."
+      "text": "(123) Origen: In Exod, hom 4: 8."
     },
     {
       "id": 122,
-      "text": "Pasch Hist."
+      "text": "(124) St. Augustine: On Ps. 78."
     },
     {
       "id": 123,
-      "text": "Vita Mos. 2: 96."
+      "text": "(125) Vita Moses 2: 66."
     },
     {
       "id": 124,
-      "text": "رسائل الفصح 3-6."
+      "text": "(126) On Ps. 78."
     },
     {
       "id": 125,
-      "text": "On Christian Doctrine 2: 41."
+      "text": "(127) St. Augustine: on Ps. 8."
     },
     {
       "id": 126,
-      "text": "Vita Mos. 2: 109."
+      "text": "(128) On the Gospel of St. John, tr. 1: 15."
     },
     {
       "id": 127,
-      "text": "Origen: Comm. Joan 13."
+      "text": "(129) On Ps. 78."
     },
     {
       "id": 128,
-      "text": "The Pasch Hist."
+      "text": "(130) Ibid."
     },
     {
       "id": 129,
-      "text": "الحب الإلهي ص 640."
+      "text": "(131) Ibid."
     },
     {
       "id": 130,
-      "text": "الحب الإلهي ص 641."
+      "text": "(132) للمؤلف: القديس كيرلس الأورشليمي."
     },
     {
       "id": 131,
-      "text": "St. Jerome: Ep. 128: 2."
+      "text": "(133) تعني \"سلوك\" أو \"الطريق\"، وهو عمل يحوي تفسيرًا للناموس بطريقة يستنبط منها قواعد سلوكية (راجع للمؤلف: التقليد والأرثوذكسية 1980، ص 29)."
     },
     {
       "id": 132,
-      "text": "On Ps. 34."
+      "text": "(134) المشنة Mishnah تعني \"التكرار\" أو \"الشريعة الثانية\"، وهي عبارة عن تجميع للتقليد اليهودي القانونية الشفوية، جمعها الحاخام يهوذا الأمير عام 200م، وهي تشمل آراء الحاخامات والمعلمين. ( للمؤلف: التقليد والأرثوذكسية ص 28)."
     },
     {
       "id": 133,
-      "text": "In Eph. Hom 23."
+      "text": "(135) للمؤلف: المسيح في سرّ الإفخارستيا 1973، ص 89-91."
     },
     {
       "id": 134,
-      "text": "Instit 1: 11."
+      "text": "(136) المرجع السابق ص 93."
     },
     {
       "id": 135,
-      "text": "Conc. Rep. 2: 3."
+      "text": "(137) من رجال القرن الثاني."
     },
     {
       "id": 136,
-      "text": "القديس أثناسيوس الرسولي: رسائل القيامة (ترجمة القس تادرس يعقوب وأمال إبراهيم 1967، ص 169."
+      "text": "(138) Mileto of Sardis: Paschal Homily."
     },
     {
       "id": 137,
-      "text": "Pasch Hist."
+      "text": "(139) Hyp. of Rome: Spiritual Pasch."
     },
     {
       "id": 138,
-      "text": "رسائل القيامة 6: 11."
+      "text": "(140) للمؤلف: الحب الإلهي."
     },
     {
       "id": 139,
-      "text": "Cf. Origen: Comm. Joan 12; Athanasius: Paschal letters 6: 2."
+      "text": "(141) الحب الإلهي ص 643، 605، 646، 648."
     },
     {
       "id": 140,
-      "text": "Tertullian: Adv. Marc. 2: 20."
+      "text": "(142) The Paschal Homily."
     },
     {
       "id": 141,
-      "text": "Vita Mos. 2: 92-94."
+      "text": "(143) The Paschal History.."
     },
     {
       "id": 142,
-      "text": "راجع تفسير الأصحاح الثالث (فقرة 3)، العلامة ترتليان : ضد مرقيرون 4: 24."
+      "text": "(144) The Spiritual Pasch."
     },
     {
       "id": 143,
-      "text": "Vita Mos. 2: 115."
+      "text": "(145) رسائل القيامة للقديس أثناسيوس الرسولي: ترجمة القمص تادرس يعقوب، وأمال إبراهيم 1967. ص 170."
     },
     {
       "id": 144,
-      "text": "Ibid 2: 116."
+      "text": "(146) The Spiritual Pasch."
     },
     {
       "id": 145,
-      "text": "In Exod, hom 5: 2."
+      "text": "(147) In Joan, hom 14."
     },
     {
       "id": 146,
-      "text": "Ibid."
+      "text": "(148) The Spiritual Pasch."
     },
     {
       "id": 147,
-      "text": "للمؤلف: رؤيا يوحنا اللاهوتي، طبعة 1980 ."
+      "text": "(149) The Pasch History."
     },
     {
       "id": 148,
-      "text": "Aphrahat: Dem. 8, on the Resurrection of the Dead."
+      "text": "(150) Lactantius: Divine Institutes 4: 26."
     },
     {
       "id": 149,
-      "text": "In Exod, hom 5: 2."
+      "text": "(151) Pasch Hist."
     },
     {
       "id": 150,
-      "text": "St. Basil: On the Holy Spirit, ch 14."
+      "text": "(152) Vita Mos. 2: 96."
     },
     {
       "id": 151,
-      "text": "Origen: In Exod, hom 5: 3."
+      "text": "(153) رسائل الفصح 3-6."
     },
     {
       "id": 152,
-      "text": "Origen: In Exod, hom 5: 4."
+      "text": "(154) On Christian Doctrine 2: 41."
     },
     {
       "id": 153,
-      "text": "Ibid 5: 5."
+      "text": "(155) Vita Mos. 2: 109."
     },
     {
       "id": 154,
-      "text": "Origen: Comm. Joan 6: 10."
+      "text": "(156) Origen: Comm. Joan 13."
     },
     {
       "id": 155,
-      "text": "St. Chrysostom: In Colos, hom 9."
+      "text": "(157) The Pasch Hist."
     },
     {
       "id": 156,
-      "text": "St. Chrysostom: In Mat, hom 19: 4."
+      "text": "(158) الحب الإلهي ص 640."
     },
     {
       "id": 157,
-      "text": "Greg. Nssa: Answen to Eunomius, Second Book."
+      "text": "(159) الحب الإلهي ص 641."
     },
     {
       "id": 158,
-      "text": "Baptism of Christ."
+      "text": "(160) St. Jerome: Ep. 128: 2."
     },
     {
       "id": 159,
-      "text": "On Ps. 107."
+      "text": "(161) On Ps. 34."
     },
     {
       "id": 160,
-      "text": "Epist 69: 6."
+      "text": "(162) In Eph. Hom 23."
     },
     {
       "id": 161,
-      "text": "Vita Mos. 2: 125."
+      "text": "(163) Instit 1: 11."
     },
     {
       "id": 162,
-      "text": "Ibid 2: 126, 127."
+      "text": "(164) Conc. Rep. 2: 3."
     },
     {
       "id": 163,
-      "text": "رسائل القيامة 29."
+      "text": "(165) القديس أثناسيوس الرسولي: رسائل القيامة (ترجمة القس تادرس يعقوب وأمال إبراهيم 1967، ص 169."
     },
     {
       "id": 164,
-      "text": "In Exod, hom 5: 5."
+      "text": "(166) Pasch Hist."
     },
     {
       "id": 165,
-      "text": "Ibid."
+      "text": "(167) رسائل القيامة 6: 11."
     },
     {
       "id": 166,
-      "text": "مدارس أحد العذراء - محرم بك إسكندرية: أقوال الآباء في شرح التسبحة والقداس."
+      "text": "(168) Cf. Origen: Comm. Joan 12; Athanasius: Paschal letters 6: 2."
     },
     {
       "id": 167,
-      "text": "Vita Mos. 2: 130."
+      "text": "(169) Tertullian: Adv. Marc. 2: 20."
     },
     {
       "id": 168,
-      "text": "كلمة هوس تعني (تسبحة)."
+      "text": "(170) Vita Mos. 2: 92-94."
     },
     {
       "id": 169,
-      "text": "رسائل القيامة: 14."
+      "text": "(171) راجع تفسير الأصحاح الثالث (فقرة 3)، العلامة ترتليان : ضد مرقيرون 4: 24."
     },
     {
       "id": 170,
-      "text": "رسائل القيامة: 3."
+      "text": "(172) Vita Mos. 2: 115."
     },
     {
       "id": 171,
-      "text": "On Virginity, 18."
+      "text": "(173) Ibid 2: 116."
     },
     {
       "id": 172,
-      "text": "In Exod, hom 6."
+      "text": "(174) In Exod, hom 5: 2."
     },
     {
       "id": 173,
-      "text": "On the Holy Spirit 3: 10."
+      "text": "(175) Ibid."
     },
     {
       "id": 174,
-      "text": "St. Ambrose: On Myst, 3."
+      "text": "(176) للمؤلف: رؤيا يوحنا اللاهوتي، طبعة 1980 ."
     },
     {
       "id": 175,
-      "text": "Apologia de Fuga."
+      "text": "(177) Aphrahat: Dem. 8, on the Resurrection of the Dead."
     },
     {
       "id": 176,
-      "text": "Vita Antonii 24."
+      "text": "(178) In Exod, hom 5: 2."
     },
     {
       "id": 177,
-      "text": "In Exod, hom. 6."
+      "text": "(179) St. Basil: On the Holy Spirit, ch 14."
     },
     {
       "id": 178,
-      "text": "In Exod, hom. 6: 10."
+      "text": "(180) Origen: In Exod, hom 5: 3."
     },
     {
       "id": 179,
-      "text": "Ibid 6: 12."
+      "text": "(181) Origen: In Exod, hom 5: 4."
     },
     {
       "id": 180,
-      "text": "Ibid 6: 14."
+      "text": "(182) Ibid 5: 5."
     },
     {
       "id": 181,
-      "text": "Epist. 54: 14."
+      "text": "(183) Origen: Comm. Joan 6: 10."
     },
     {
       "id": 182,
-      "text": "Comc. Virg. 1:3."
+      "text": "(184) St. Chrysostom: In Colos, hom 9."
     },
     {
       "id": 183,
-      "text": "Ibid 2: 2."
+      "text": "(185) St. Chrysostom: In Mat, hom 19: 4."
     },
     {
       "id": 184,
-      "text": "كثيرًا ما أشار العهد القديم إلى السيد المسيح كغصن شجر (إش 53: 2؛ 11: 1؛ زك 6: 12؛ إر 23: 5)."
+      "text": "(186) Greg. Nssa: Answen to Eunomius, Second Book."
     },
     {
       "id": 185,
-      "text": "Origen: In Exod, hom. 7: 1."
+      "text": "(187) Baptism of Christ."
     },
     {
       "id": 186,
-      "text": "Ibid."
+      "text": "(188) On Ps. 107."
     },
     {
       "id": 187,
-      "text": "Ibid 7: 2."
+      "text": "(189) Epist 69: 6."
     },
     {
       "id": 188,
-      "text": "Jusin: Dial 86, Cyril of Jer: Cat. Lect 13: 20, Aphraates: Demons 21: 10. Greg. Nyss. Adv. Eos qui diff bapt."
+      "text": "(190) Vita Mos. 2: 125."
     },
     {
       "id": 189,
-      "text": "للمؤلف: الحب الإلهي ص 859، عن الأسرار 3."
+      "text": "(191) Ibid 2: 126, 127."
     },
     {
       "id": 190,
-      "text": "Vita Mos. 2: 132."
+      "text": "(192) رسائل القيامة 29."
     },
     {
       "id": 191,
-      "text": "In Exod, hom. 7: 3."
+      "text": "(193) In Exod, hom 5: 5."
     },
     {
       "id": 192,
-      "text": "Vita Mos. 2: 133."
+      "text": "(194) Ibid."
     },
     {
       "id": 193,
-      "text": "Origen: In Num. hom 27."
+      "text": "(195) مدارس أحد العذراء - محرم بك إسكندرية: أقوال الآباء في شرح التسبحة والقداس."
     },
     {
       "id": 194,
-      "text": "Ibid."
+      "text": "(196) Vita Mos. 2: 130."
     },
     {
       "id": 195,
-      "text": "In Mat., hom 8: 6."
+      "text": "(197) كلمة هوس تعني (تسبحة)."
     },
     {
       "id": 196,
-      "text": "إلى أناتوليوس عن الأفكار الثمانية."
+      "text": "(198) رسائل القيامة: 14."
     },
     {
       "id": 197,
-      "text": "سلم السماء أو درجات الفضائل: درجة 14."
+      "text": "(199) رسائل القيامة: 3."
     },
     {
       "id": 198,
-      "text": "In Colos., hom 4."
+      "text": "(200) On Virginity, 18."
     },
     {
       "id": 199,
-      "text": "St. Jerome: Against Jovanianus. 2: 15."
+      "text": "(201) In Exod, hom 6."
     },
     {
       "id": 200,
-      "text": "St. Ambrose: Duties of the Clergy 2: 4."
+      "text": "(202) On the Holy Spirit 3: 10."
     },
     {
       "id": 201,
-      "text": "In Exod, hom 7: 8."
+      "text": "(203) St. Ambrose: On Myst, 3."
     },
     {
       "id": 202,
-      "text": "Ibid."
+      "text": "(204) Apologia de Fuga."
     },
     {
       "id": 203,
-      "text": "In 1 Cor, hom 20: 5."
+      "text": "(205) Vita Antonii 24."
     },
     {
       "id": 204,
-      "text": "Vita Mos. 2: 144."
+      "text": "(206) In Exod, hom. 6."
     },
     {
       "id": 205,
-      "text": "In Exod, hom 7: 5."
+      "text": "(207) In Exod, hom. 6: 10."
     },
     {
       "id": 206,
-      "text": "Ibid 7: 6."
+      "text": "(208) Ibid 6: 12."
     },
     {
       "id": 207,
-      "text": "يرى البعض أنها تعني \"سوق المواشي\"، موضعها الحالي ربما سرابية الخادم، أو موضع بالقرب من وادي المغارة."
+      "text": "(209) Ibid 6: 14."
     },
     {
       "id": 208,
-      "text": "Origen: In Num. hom 27."
+      "text": "(210) Epist. 54: 14."
     },
     {
       "id": 209,
-      "text": "In Num, hom 27, in Exod, hom 11."
+      "text": "(211) Comc. Virg. 1:3."
     },
     {
       "id": 210,
-      "text": "يرى البعض أنها تعني متسعات، وهي مدينة ربما في وادي رفايه شمال غربي جبل موسى."
+      "text": "(212) Ibid 2: 2."
     },
     {
       "id": 211,
-      "text": "In Exod, hom 11."
+      "text": "(213) كثيرًا ما أشار العهد القديم إلى السيد المسيح كغصن شجر (إش 53: 2؛ 11: 1؛ زك 6: 12؛ إر 23: 5)."
     },
     {
       "id": 212,
-      "text": "St. Ambrose: De Myst. 9."
+      "text": "(214) Origen: In Exod, hom. 7: 1."
     },
     {
       "id": 213,
-      "text": "Vita Mos. 2: 136."
+      "text": "(215) Ibid."
     },
     {
       "id": 214,
-      "text": "On Ps 81."
+      "text": "(216) Ibid 7: 2."
     },
     {
       "id": 215,
-      "text": "Tertullian: An Answer to the Jews, 10."
+      "text": "(217) Jusin: Dial 86, Cyril of Jer: Cat. Lect 13: 20, Aphraates: Demons 21: 10. Greg. Nyss. Adv. Eos qui diff bapt."
     },
     {
       "id": 216,
-      "text": "Victorinus: On the Creation of the World."
+      "text": "(218) للمؤلف: الحب الإلهي ص 859، عن الأسرار 3."
     },
     {
       "id": 217,
-      "text": "A. N. F., vol. 5, p 524."
+      "text": "(219) Vita Mos. 2: 132."
     },
     {
       "id": 218,
-      "text": "In Exod, hom 11: 4."
+      "text": "(220) In Exod, hom. 7: 3."
     },
     {
       "id": 219,
-      "text": "Origen: In Exod, hom 3: 3."
+      "text": "(221) Vita Mos. 2: 133."
     },
     {
       "id": 220,
-      "text": "Ibid 11: 4."
+      "text": "(222) Origen: In Num. hom 27."
     },
     {
       "id": 221,
-      "text": "Ambrose: Duties of the Clergy, 3: 1."
+      "text": "(223) Ibid."
     },
     {
       "id": 222,
-      "text": "Origen: In Exod, hom 11: 5."
+      "text": "(224) In Mat., hom 8: 6."
     },
     {
       "id": 223,
-      "text": "Ibid."
+      "text": "(225) إلى أناتوليوس عن الأفكار الثمانية."
     },
     {
       "id": 224,
-      "text": "In 1 Cor, hom 1: 4."
+      "text": "(226) سلم السماء أو درجات الفضائل: درجة 14."
     },
     {
       "id": 225,
-      "text": "In 2 Cor, hom 18: 3."
+      "text": "(227) In Colos., hom 4."
     },
     {
       "id": 226,
-      "text": "In Exod, hom 11: 6."
+      "text": "(228) St. Jerome: Against Jovanianus. 2: 15."
     },
     {
       "id": 227,
-      "text": "In Num., hom 27."
+      "text": "(229) St. Ambrose: Duties of the Clergy 2: 4."
     },
     {
       "id": 228,
-      "text": "St. Chrys.: In Mat., hom 67."
+      "text": "(230) In Exod, hom 7: 8."
     },
     {
       "id": 229,
-      "text": "In Exod, hom 11: 7."
+      "text": "(231) Ibid."
     },
     {
       "id": 230,
-      "text": "Duties of the Clergy 1: 50."
+      "text": "(232) In 1 Cor, hom 20: 5."
     },
     {
       "id": 231,
-      "text": "رسائل القيامة 10: 4."
+      "text": "(233) Vita Mos. 2: 144."
     },
     {
       "id": 232,
-      "text": "راجع كتابنا: المسيح في سر الإفخارستيا، 1973 ."
+      "text": "(234) In Exod, hom 7: 5."
     },
     {
       "id": 233,
-      "text": "On the Spirit a the letter, 29."
+      "text": "(235) Ibid 7: 6."
     },
     {
       "id": 234,
-      "text": "In Eph, hom 3."
+      "text": "(236) يرى البعض أنها تعني \"سوق المواشي\"، موضعها الحالي ربما سرابية الخادم، أو موضع بالقرب من وادي المغارة."
     },
     {
       "id": 235,
-      "text": "Paschal letters 1: 2."
+      "text": "(237) Origen: In Num. hom 27."
     },
     {
       "id": 236,
-      "text": "Vita Mos. 2: 158."
+      "text": "(238) In Num, hom 27, in Exod, hom 11."
     },
     {
       "id": 237,
-      "text": "St. Jerome: On Psalms, hom 24."
+      "text": "(239) يرى البعض أنها تعني متسعات، وهي مدينة ربما في وادي رفايه شمال غربي جبل موسى."
     },
     {
       "id": 238,
-      "text": "Artiq. 3: 5: 5."
+      "text": "(240) In Exod, hom 11."
     },
     {
       "id": 239,
-      "text": "Philo: Decalogue."
+      "text": "(241) St. Ambrose: De Myst. 9."
     },
     {
       "id": 240,
-      "text": "On The Spirit & The Letter, ch. 8."
+      "text": "(242) Vita Mos. 2: 136."
     },
     {
       "id": 241,
-      "text": "Ibid ch. 6."
+      "text": "(243) On Ps 81."
     },
     {
       "id": 242,
-      "text": "bid ch. 9."
+      "text": "(244) Tertullian: An Answer to the Jews, 10."
     },
     {
       "id": 243,
-      "text": "Ibid 15."
+      "text": "(245) Victorinus: On the Creation of the World."
     },
     {
       "id": 244,
-      "text": "bid 24."
+      "text": "(246) A. N. F., vol. 5, p 524."
     },
     {
       "id": 245,
-      "text": "bid 26."
+      "text": "(247) In Exod, hom 11: 4."
     },
     {
       "id": 246,
-      "text": "Ibid 33, 34.."
+      "text": "(248) Origen: In Exod, hom 3: 3."
     },
     {
       "id": 247,
-      "text": "Ibid 35."
+      "text": "(249) Ibid 11: 4."
     },
     {
       "id": 248,
-      "text": "Ibid 42."
+      "text": "(250) Ambrose: Duties of the Clergy, 3: 1."
     },
     {
       "id": 249,
-      "text": "المؤلف: الفيلوكاليا، 1966 ، صفحة 130."
+      "text": "(251) Origen: In Exod, hom 11: 5."
     },
     {
       "id": 250,
-      "text": "راجع كتاب البابا شنودة الثالث: الوصايا العشر في المفهوم المسيحي، صفحة 7، 8."
+      "text": "(252) Ibid."
     },
     {
       "id": 251,
-      "text": "St. Athan. Contra Gentes."
+      "text": "(253) In 1 Cor, hom 1: 4."
     },
     {
       "id": 252,
-      "text": "St. Chrys. In Rom, hom 23."
+      "text": "(254) In 2 Cor, hom 18: 3."
     },
     {
       "id": 253,
-      "text": "In Exod, hom 8: 5."
+      "text": "(255) In Exod, hom 11: 6."
     },
     {
       "id": 254,
-      "text": "المؤلف: الكنيسة بيت الله، 1979، صفحة 171-179."
+      "text": "(256) In Num., hom 27."
     },
     {
       "id": 255,
-      "text": "John Damascene: On Icons."
+      "text": "(257) St. Chrys.: In Mat., hom 67."
     },
     {
       "id": 256,
-      "text": "لدراسة الأيقونات راجع كتابنا: الكنيسة بيت الله صفحة 167-300."
+      "text": "(258) In Exod, hom 11: 7."
     },
     {
       "id": 257,
-      "text": "In Mat, hom 74: 2."
+      "text": "(259) Duties of the Clergy 1: 50."
     },
     {
       "id": 258,
-      "text": "On Ps. 109."
+      "text": "(260) رسائل القيامة 10: 4."
     },
     {
       "id": 259,
-      "text": "البابا شنوده الثالث: الوصايا العشر في المفهوم المسيحي، الوصية الثالثة."
+      "text": "(261) راجع كتابنا: المسيح في سر الإفخارستيا، 1973 ."
     },
     {
       "id": 260,
-      "text": "المسيح في سر الافخارستيا 1973م ، صفحة 115-136."
+      "text": "(262) On the Spirit a the letter, 29."
     },
     {
       "id": 261,
-      "text": "Epis. Of Barnabas. 15."
+      "text": "(263) In Eph, hom 3."
     },
     {
       "id": 262,
-      "text": "Strom 6: 16; hib. Of Frs. Of the Church, vol. 43."
+      "text": "(264) Paschal letters 1: 2."
     },
     {
       "id": 263,
-      "text": "Magnes 5: 1."
+      "text": "(265) Vita Mos. 2: 158."
     },
     {
       "id": 264,
-      "text": "Ep. 54: 3."
+      "text": "(266) St. Jerome: On Psalms, hom 24."
     },
     {
       "id": 265,
-      "text": "Ep. 123: 6."
+      "text": "(267) Artiq. 3: 5: 5."
     },
     {
       "id": 266,
-      "text": "Origen: Comm. Matt 9: 9."
+      "text": "(268) Philo: Decalogue."
     },
     {
       "id": 267,
-      "text": "Strom 6: 16."
+      "text": "(269) On The Spirit & The Letter, ch. 8."
     },
     {
       "id": 268,
-      "text": "Strom 6: 16."
+      "text": "(270) Ibid ch. 6."
     },
     {
       "id": 269,
-      "text": "البابا شنودة الثالث: الوصايا العشر في المفهوم المسيحي، الوصية السابعة ."
+      "text": "(271) bid ch. 9."
     },
     {
       "id": 270,
-      "text": "Strom 6: 16."
+      "text": "(272) Ibid 15."
     },
     {
       "id": 271,
-      "text": "سبق لي ترجمة كتاب \"العفة\" للقدِّيس أغسطينوس ، كما تحدثت عن العفة والطهارة في حياة الشاب في كتاب \"إليك يا أخي الشاب\"، وأيضًا في كتاب \"الحب، مفهومه ودرجاته\"."
+      "text": "(273) bid 24."
     },
     {
       "id": 272,
-      "text": "Strom 6: 16."
+      "text": "(274) bid 26."
     },
     {
       "id": 273,
-      "text": "يقول ا لقديس إكليمنضس الإسكندري : [الله دائمًا يقطع جذور الخطايا بطريقة عجيبة، فإذ يقول \"لا تزن\" [14]، يقول أيضًا \"لا تشته\" [17]، لأن الزنا هو ثمرة الشهوة التي هي جذرها الشرير."
+      "text": "(275) Ibid 33, 34.."
     },
     {
       "id": 274,
-      "text": "On Marriage & Concupscence."
+      "text": "(276) Ibid 35."
     },
     {
       "id": 275,
-      "text": "On the Spirit & the Letter 22."
+      "text": "(277) Ibid 42."
     },
     {
       "id": 276,
-      "text": "Duties of the Clergy 2: 26."
+      "text": "(278) المؤلف: الفيلوكاليا، 1966 ، صفحة 130."
     },
     {
       "id": 277,
-      "text": "On the Spirit & the Letter 29."
+      "text": "(279) راجع كتاب البابا شنودة الثالث: الوصايا العشر في المفهوم المسيحي، صفحة 7، 8."
     },
     {
       "id": 278,
-      "text": "القمص شنودة السرياني (نيافة الأنبا يؤنس): الكيسة المسيحية في عصر الرسل، 1971، صفحة 41)."
+      "text": "(280) St. Athan. Contra Gentes."
     },
     {
       "id": 279,
-      "text": "Schaff: History of the Christian Church, vol. 1, p. 445-6."
+      "text": "(281) St. Chrys. In Rom, hom 23."
     },
     {
       "id": 280,
-      "text": "The New Westminster Dictionary of the Bible, p. 889."
+      "text": "(282) In Exod, hom 8: 5."
     },
     {
       "id": 281,
-      "text": "J. Hastings: Dictionary of the Apostolic Church, 1954, vol. 2, p. 509."
+      "text": "(283) المؤلف: الكنيسة بيت الله، 1979، صفحة 171-179."
     },
     {
       "id": 282,
-      "text": "Fr. Tadros Y. Malaty: The Coptic Church \"Church of Alexandria,” Melbourne, 1975, p. 77."
+      "text": "(284) John Damascene: On Icons."
     },
     {
       "id": 283,
-      "text": "Frend: Martyrdom and Persecution in the Early Church, 1965, p. 297."
+      "text": "(285) لدراسة الأيقونات راجع كتابنا: الكنيسة بيت الله صفحة 167-300."
     },
     {
       "id": 284,
-      "text": "قوانين الرسل القديسين 7، 4، 46."
+      "text": "(286) In Mat, hom 74: 2."
     },
     {
       "id": 285,
-      "text": "فصل 4، (راجع للمؤلف: قانون الإيمان للرسل والديداكية ص 36)."
+      "text": "(287) On Ps. 109."
     },
     {
       "id": 286,
-      "text": "Paed. 3: 12."
+      "text": "(288) البابا شنوده الثالث: الوصايا العشر في المفهوم المسيحي، الوصية الثالثة."
     },
     {
       "id": 287,
-      "text": "Lactantus: Instit. 5: 16."
+      "text": "(289) المسيح في سر الافخارستيا 1973م ، صفحة 115-136."
     },
     {
       "id": 288,
-      "text": "Epl. ad Polycar. 4."
+      "text": "(290) Epis. Of Barnabas. 15."
     },
     {
       "id": 289,
-      "text": "De Civ. Dei. 19: 15."
+      "text": "(291) Strom 6: 16; hib. Of Frs. Of the Church, vol. 43."
     },
     {
       "id": 290,
-      "text": "In Cor., hom. 40."
+      "text": "(292) Magnes 5: 1."
     },
     {
       "id": 291,
-      "text": "القديس أغسطينوس: الموعظة على الجبل ."
+      "text": "(293) Ep. 54: 3."
     },
     {
       "id": 292,
-      "text": "In Exod, hom 10: 3."
+      "text": "(294) Ep. 123: 6."
     },
     {
       "id": 293,
-      "text": "Ibid 10: 4."
+      "text": "(295) Origen: Comm. Matt 9: 9."
     },
     {
       "id": 294,
-      "text": "Chrys: In 1 Cor, hom 44: 5."
+      "text": "(296) Strom 6: 16."
     },
     {
       "id": 295,
-      "text": "Chrys: To those who had not attended the assembly, 4."
+      "text": "(297) Strom 6: 16."
     },
     {
       "id": 296,
-      "text": "Against Eunomius, 11: 3."
+      "text": "(298) البابا شنودة الثالث: الوصايا العشر في المفهوم المسيحي، الوصية السابعة."
     },
     {
       "id": 297,
-      "text": "المؤلف: الحب الرعوي، 1965، صفحة 771."
+      "text": "(299) Strom 6: 16."
     },
     {
       "id": 298,
-      "text": "بمشيئة الله سيصدر كتيب عن: دور المعلمين في الكنيسة."
+      "text": "(300) سبق لي ترجمة كتاب \"العفة\" للقدِّيس أغسطينوس ، كما تحدثت عن العفة والطهارة في حياة الشاب في كتاب \"إليك يا أخي الشاب\"، وأيضًا في كتاب \"الحب، مفهومه ودرجاته\"."
     },
     {
       "id": 299,
-      "text": "St. Ambrose: Duties of the Clergy 2: 20."
+      "text": "(301) Strom 6: 16."
     },
     {
       "id": 300,
-      "text": "يعتقد يوسيفوس أن حور هو زوج أخت موسى النبي وهرون."
+      "text": "(302) يقول القديس إكليمنضس الإسكندري : [الله دائمًا يقطع جذور الخطايا بطريقة عجيبة، فإذ يقول \"لا تزن\" [14]، يقول أيضًا \"لا تشته\" [17]، لأن الزنا هو ثمرة الشهوة التي هي جذرها الشرير."
     },
     {
       "id": 301,
-      "text": "Tertullian: On the Resur. Of the Flesh, 11."
+      "text": "(303) On Marriage & Concupscence."
     },
     {
       "id": 302,
-      "text": "للمؤلف: الكنيسة بيت الله، طبعة 1979."
+      "text": "(304) On the Spirit & the Letter 22."
     },
     {
       "id": 303,
-      "text": "Methoudius: Banquet of the Ten Vergins. 5: 8."
+      "text": "(305) Duties of the Clergy 2: 26."
     },
     {
       "id": 304,
-      "text": "Ibid 5: 7."
+      "text": "(306) On the Spirit & the Letter 29."
     },
     {
       "id": 305,
-      "text": "Origin: In Exod, hom 13: 2."
+      "text": "(307) القمص شنودة السرياني (نيافة الأنبا يؤنس): الكيسة المسيحية في عصر الرسل، 1971، صفحة 41)."
     },
     {
       "id": 306,
-      "text": "Banquet of the Ten Virgins 5: 8."
+      "text": "(308) The New Westminster Dictionary of the Bible, p. 889."
     },
     {
       "id": 307,
-      "text": "Origin: In Exod, hom 9: 3."
+      "text": "(309) J. Hastings: Dictionary of the Apostolic Church, 1954, vol. 2, p. 509."
     },
     {
       "id": 308,
-      "text": "Ibid 13: 5."
+      "text": "(310) Fr. Tadros Y. Malaty: The Coptic Church \"Church of Alexandria,” Melbourne, 1975, p. 77."
     },
     {
       "id": 309,
-      "text": "Ibid 9: 3."
+      "text": "(311) Frend: Martyrdom and Persecution in the Early Church, 1965, p. 297."
     },
     {
       "id": 310,
-      "text": "Ibid 13: 4."
+      "text": "(312) قوانين الرسل القديسين 7، 4، 46."
     },
     {
       "id": 311,
-      "text": "Ibid 13: 5."
+      "text": "(313) فصل 4، (راجع للمؤلف: قانون الإيمان للرسل والديداكية ص 36)."
     },
     {
       "id": 312,
-      "text": "Ibid 13: 3."
+      "text": "(314) Paed. 3: 12."
     },
     {
       "id": 313,
-      "text": "Letter to Greg. Thaum."
+      "text": "(315) Lactantus: Instit. 5: 16."
     },
     {
       "id": 314,
-      "text": "In Exod, hom 9: 4."
+      "text": "(316) Epl. ad Polycar. 4."
     },
     {
       "id": 315,
-      "text": "Ibid 9: 3."
+      "text": "(317) De Civ. Dei. 19: 15."
     },
     {
       "id": 316,
-      "text": "للمؤلف: الكنيسة بيت الله، طبعة 1979، صفحة 110، 111."
+      "text": "(318) In Cor., hom. 40."
     },
     {
       "id": 317,
-      "text": "أي لا يحوي ألواح أخرى إلاَّ لوحي الشريعة... أما وعاء المن و عصا هرون وكتاب التوراة فهذه جميعها تدخل في نطاق الشريعة وكلمة الله."
+      "text": "(319) القديس أغسطينوس: الموعظة على الجبل ."
     },
     {
       "id": 318,
-      "text": "Epis. 22: 24."
+      "text": "(320) In Exod, hom 10: 3."
     },
     {
       "id": 319,
-      "text": "للاستزادة راجع للمؤلف: القديسة مريم في المفهوم الأرثوذكسي، 1978 ، صفحة 61، 62."
+      "text": "(321) Ibid 10: 4."
     },
     {
       "id": 320,
-      "text": "J. Hastings: Dict of the Bible, 1963, p. 911-913."
+      "text": "(322) Chrys: In 1 Cor, hom 44: 5."
     },
     {
       "id": 321,
-      "text": "Antiq. 3: 6: 6."
+      "text": "(323) نتحدث عنها بأكثر تفصيل إن شاء الرب في تفسير سفر اللاويين ."
     },
     {
       "id": 322,
-      "text": "Ibid 3: 10: 7."
+      "text": "(324) Chrys: To those who had not attended the assembly, 4."
     },
     {
       "id": 323,
-      "text": "Ibid 3: 6: 6."
+      "text": "(325) Against Eunomius, 11: 3."
     },
     {
       "id": 324,
-      "text": "الكنيسة بيت الله، صفحة 143."
+      "text": "(326) المؤلف: الحب الرعوي، 1965، صفحة 771."
     },
     {
       "id": 325,
-      "text": "المرجع السابق صفحة 127."
+      "text": "(327) بمشيئة الله سيصدر كتيب عن: دور المعلمين في الكنيسة."
     },
     {
       "id": 326,
-      "text": "J. G. David: Dict. of Liturgy & Worship. P. 112."
+      "text": "(328) St. Ambrose: Duties of the Clergy 2: 20."
     },
     {
       "id": 327,
-      "text": "St. Jerome: Contra Vigilantium."
+      "text": "(329) يعتقد يوسيفوس أن حور هو زوج أخت موسى النبي وهرون."
     },
     {
       "id": 328,
-      "text": "Acta Proconsularia S. Capriani, 5."
+      "text": "(330) Tertullian: On the Resur. Of the Flesh, 11."
     },
     {
       "id": 329,
-      "text": "St. Greg. Nyss.: Vita S. Macrinae."
+      "text": "(331) للمؤلف: الكنيسة بيت الله، طبعة 1979."
     },
     {
       "id": 330,
-      "text": "Euseb.: Vita Contan. 4: 66."
+      "text": "(332) Methoudius: Banquet of the Ten Vergins. 5: 8."
     },
     {
       "id": 331,
-      "text": "Edersheim: Bible History, Old Testament. 1977, vol 2, p 122-123."
+      "text": "(333) Ibid 5: 7."
     },
     {
       "id": 332,
-      "text": "لأن هذا الطول سيمثل عرض الستارة الكلية، فيغطي السقف (10 أذرع) وتسعة أذرع من كل جانب (9+9) فيكون هناك ذراع من كل جانب غير مغطى بالستارة الداخلية."
+      "text": "(334) Origin: In Exod, hom 13: 2."
     },
     {
       "id": 333,
-      "text": "يبدو ليّ أن كل عمو يتكء على قاعدتين من الفضة، هما كلمة الله (العهد القديم والعهد الجديد)، إذ ربما قصد بهما الناموس والنبوات بكونهما قاعدة العمل الكنسي الرسولي."
+      "text": "(335) Banquet of the Ten Virgins 5: 8."
     },
     {
       "id": 334,
-      "text": "Origin: In Exod, hom 9: 3."
+      "text": "(336) Origin: In Exod, hom 9: 3."
     },
     {
       "id": 335,
-      "text": "للمؤلف: رؤيا يوحنا اللاهوتي، 1979 ، صفحة 20، 21."
+      "text": "(337) Ibid 13: 5."
     },
     {
       "id": 336,
-      "text": "سنتحدث عنها بمشيئة الله عند الحديث عن المذبح النحاسي ( ص 27 )."
+      "text": "(338) Ibid 9: 3."
     },
     {
       "id": 337,
-      "text": "راجع أقوال الآباء في هذا الشأن في كتابنا الحب الرعوي صفحة 23-31."
+      "text": "(339) Ibid 13: 4."
     },
     {
       "id": 338,
-      "text": "للمؤلف: الحب الرعوي، 1965، صفحة 17."
+      "text": "(340) Ibid 13: 5."
     },
     {
       "id": 339,
-      "text": "المرجع السابق صفحة 46، 47."
+      "text": "(341) Ibid 13: 3."
     },
     {
       "id": 340,
-      "text": "Disc. Against the Arians 2: 7, 8."
+      "text": "(342) Letter to Greg. Thaum."
     },
     {
       "id": 341,
-      "text": "الحب الرعوي، صفحة 147."
+      "text": "(343) In Exod, hom 9: 4."
     },
     {
       "id": 342,
-      "text": "الحب الرعوي، صفحة 145."
+      "text": "(344) Ibid 9: 3."
     },
     {
       "id": 343,
-      "text": "الحب الرعوي، صفحة 145."
+      "text": "(345) للمؤلف: الكنيسة بيت الله، طبعة 1979، صفحة 110، 111."
     },
     {
       "id": 344,
-      "text": "راجع أقواله في هذا الشأن في كتابنا: القديس يوحنا ذهبي الفم، الفصل الخاص بمنهجة الرعوي ."
+      "text": "(346) أي لا يحوي ألواح أخرى إلاَّ لوحي الشريعة... أما وعاء المن و عصا هرون وكتاب التوراة فهذه جميعها تدخل في نطاق الشريعة وكلمة الله."
     },
     {
       "id": 345,
-      "text": "الحب الرعوي، صفحة 546."
+      "text": "(347) Epis. 22: 24."
     },
     {
       "id": 346,
-      "text": "الحب الرعوي، صفحة 560."
+      "text": "(348) للاستزادة راجع للمؤلف: القديسة مريم في المفهوم الأرثوذكسي، 1978 ، صفحة 61، 62."
     },
     {
       "id": 347,
-      "text": "الحب الرعوي، صفحة 643-650."
+      "text": "(349) J. Hastings: Dict of the Bible, 1963, p. 911-913."
     },
     {
       "id": 348,
-      "text": "الحب الرعوي، صفحة 654."
+      "text": "(350) Antiq. 3: 6: 6."
     },
     {
       "id": 349,
-      "text": "In Exod. Hom 9: 4."
+      "text": "(351) Ibid 3: 10: 7."
     },
     {
       "id": 350,
-      "text": "الحب الرعوي، صفحة 27."
+      "text": "(352) Ibid 3: 6: 6."
     },
     {
       "id": 351,
-      "text": "الحب الرعوي، صفحة 27."
+      "text": "(353) الكنيسة بيت الله، صفحة 143."
     },
     {
       "id": 352,
-      "text": "Ambrose: Duties of the Clergy 1: 18."
+      "text": "(354) المرجع السابق صفحة 127."
     },
     {
       "id": 353,
-      "text": "الحب الرعوي، صفحة 666."
+      "text": "(355) J. G. David: Dict. of Liturgy & Worship. P. 112."
     },
     {
       "id": 354,
-      "text": "الحب الرعوي، صفحة 668."
+      "text": "(356) St. Jerome: Contra Vigilantium."
     },
     {
       "id": 355,
-      "text": "القداس الباسيلي: صلاة الاستعداد."
+      "text": "(357) Acta Proconsularia S. Capriani, 5."
     },
     {
       "id": 356,
-      "text": "الحب الرعوي طبعة 1965، صفحة 137."
+      "text": "(358) St. Greg. Nyss.: Vita S. Macrinae."
     },
     {
       "id": 357,
-      "text": "راجع تفسير الأصحاح 12 ."
+      "text": "(359) Euseb.: Vita Contan. 4: 66."
     },
     {
       "id": 358,
-      "text": "الحب الرعوي، صفحة 655."
+      "text": "(360) Edersheim: Bible History, Old Testament. 1977, vol 2, p 122-123."
     },
     {
       "id": 359,
-      "text": "الحب الرعوي، صفحة 655."
+      "text": "(361) لأن هذا الطول سيمثل عرض الستارة الكلية، فيغطي السقف (10 أذرع) وتسعة أذرع من كل جانب (9+9) فيكون هناك ذراع من كل جانب غير مغطى بالستارة الداخلية."
     },
     {
       "id": 360,
-      "text": "Origen: In Exod, hom 9: 4."
+      "text": "(362) يبدو ليّ أن كل عمو يتكء على قاعدتين من الفضة، هما كلمة الله (العهد القديم والعهد الجديد)، إذ ربما قصد بهما الناموس والنبوات بكونهما قاعدة العمل الكنسي الرسولي."
     },
     {
       "id": 361,
-      "text": "Ibid."
+      "text": "(363) Origin: In Exod, hom 9: 3."
     },
     {
       "id": 362,
-      "text": "Methodius: Banquet of the Ten virgins 5: 6."
+      "text": "(364) للمؤلف: رؤيا يوحنا اللاهوتي، 1979 ، صفحة 20، 21."
     },
     {
       "id": 363,
-      "text": "Vita Moses 2: 185."
+      "text": "(365) سنتحدث عنها بمشيئة الله عند الحديث عن المذبح النحاسي ( ص 27 )."
     },
     {
       "id": 364,
-      "text": "المؤلف: نشيد الأناشيد، الطابعة الخامسة 1980 ، صفحة 25-27."
+      "text": "(366) راجع أقوال الآباء في هذا الشأن في كتابنا الحب الرعوي صفحة 23-31."
     },
     {
       "id": 365,
-      "text": "المؤلف: الحب الإلهي، صفحة 869."
+      "text": "(367) للمؤلف: الحب الرعوي، 1965، صفحة 17."
     },
     {
       "id": 366,
-      "text": "الحب الإلهي: صفحة 870."
+      "text": "(368) المرجع السابق صفحة 46، 47."
     },
     {
       "id": 367,
-      "text": "الحب الإلهي: صفحة 868."
+      "text": "(369) Disc. Against the Arians 2: 7, 8."
     },
     {
       "id": 368,
-      "text": "المؤلف: الكنيسة بيت الله، 1979، صفحة 373-379."
+      "text": "(370) الحب الرعوي، صفحة 147."
     },
     {
       "id": 369,
-      "text": "St. Chrys.: Conc. The Statues 17: 11."
+      "text": "(371) الحب الرعوي، صفحة 145."
     },
     {
       "id": 370,
-      "text": "St. Augustine: On the Spirit & the Letter, 28."
+      "text": "(372) الحب الرعوي، صفحة 145."
     },
     {
       "id": 371,
-      "text": "الترجمة الدقيقة \"إلهًا\" وليس آلهة."
+      "text": "(373) راجع أقواله في هذا الشأن في كتابنا: القديس يوحنا ذهبي الفم، الفصل الخاص بمنهجة الرعوي ."
     },
     {
       "id": 372,
-      "text": "Edersheim: Bible History, vol 2, P. 126."
+      "text": "(374) الحب الرعوي، صفحة 546."
     },
     {
       "id": 373,
-      "text": "Hom 2 on Our Lord 1: 17."
+      "text": "(375) الحب الرعوي، صفحة 560."
     },
     {
       "id": 374,
-      "text": "Ibid 1: 42."
+      "text": "(376) الحب الرعوي، صفحة 643-650."
     },
     {
       "id": 375,
-      "text": "St. Chrys. In Matt, hom 57: 5."
+      "text": "(377) الحب الرعوي، صفحة 654."
     },
     {
       "id": 376,
-      "text": "In Acts, hom 27."
+      "text": "(378) In Exod. Hom 9: 4."
     },
     {
       "id": 377,
-      "text": "Ep. 22: 8."
+      "text": "(379) الحب الرعوي، صفحة 27."
     },
     {
       "id": 378,
-      "text": "Against Jovan. 2: 15."
+      "text": "(380) الحب الرعوي، صفحة 27."
     },
     {
       "id": 379,
-      "text": "Ibid."
+      "text": "(381) Ambrose: Duties of the Clergy 1: 18."
     },
     {
       "id": 380,
-      "text": "On John 10: 11."
+      "text": "(382) الحب الرعوي، صفحة 666."
     },
     {
       "id": 381,
-      "text": "Apis. Of Barnabas 4."
+      "text": "(383) الحب الرعوي، صفحة 668."
     },
     {
       "id": 382,
-      "text": "Augustine: On the Gospel of St. John, yr 49: 22."
+      "text": "(384) القداس الباسيلي: صلاة الاستعداد."
     },
     {
       "id": 383,
-      "text": "On Ps 62."
+      "text": "(385) الحب الرعوي طبعة 1965، صفحة 137."
     },
     {
       "id": 384,
-      "text": "On Ps.74."
+      "text": "(386) راجع تفسير الأصحاح 12 ."
     },
     {
       "id": 385,
-      "text": "On Ps.74."
+      "text": "(387) الحب الرعوي، صفحة 655."
     },
     {
       "id": 386,
-      "text": "يرى القديس يوحنا الذهبي الفم أن الفرصة قد سنحت لموسى ليتخلص من هذا الشعب القاسي العنيد بأمر إلهي، لكنه كراعٍ قديس وأب محب لم يحتمل ولا قبل أن يتخلى عن أولاده الضعفاء ليبحث عن أولاد آخرين. هذا ما يليق براعي النفوس On St. Johm, hom 13: 1. ."
+      "text": "(388) الحب الرعوي، صفحة 655."
     },
     {
       "id": 387,
-      "text": "St. Augustine: Sermons on N.T. Lessons, 38: 24."
+      "text": "(389) Origen: In Exod, hom 9: 4."
     },
     {
       "id": 388,
-      "text": "St. Clement of Rome: Ep. 1: 53."
+      "text": "(390) Ibid."
     },
     {
       "id": 389,
-      "text": "St. Clem. Alex.: Strom 4: 19."
+      "text": "(391) Methodius: Banquet of the Ten virgins 5: 6."
     },
     {
       "id": 390,
-      "text": "Chrys,: In Eph, hom 7."
+      "text": "(392) Vita Moses 2: 185."
     },
     {
       "id": 391,
-      "text": "Chrys.: In Rom. Hom 27."
+      "text": "(393) المؤلف: نشيد الأناشيد، الطابعة الخامسة 1980 ، صفحة 25-27."
     },
     {
       "id": 392,
-      "text": "Chrys.: In 1 Cor, hom 25."
+      "text": "(394) المؤلف: الحب الإلهي، صفحة 869."
     },
     {
       "id": 393,
-      "text": "Chrys.: In 1 Cor, hom 34."
+      "text": "(395) الحب الإلهي: صفحة 870."
     },
     {
       "id": 394,
-      "text": "Chrys.: Conc. The Statues hom 3: 2."
+      "text": "(396) الحب الإلهي: صفحة 868."
     },
     {
       "id": 395,
-      "text": "St. Augustine: On Ps. 78."
+      "text": "(397) المؤلف: الكنيسة بيت الله، 1979، صفحة 373-379."
     },
     {
       "id": 396,
-      "text": "St. Ambrose: On the Holy Spirit 3: 10."
+      "text": "(398) St. Chrys.: Conc. The Statues 17: 11."
     },
     {
       "id": 397,
-      "text": "St. Chry.: In Matt, hom 5: 7."
+      "text": "(399) St. Augustine: On the Spirit & the Letter, 28."
     },
     {
       "id": 398,
-      "text": "St. Jweome: Against Vigilantius, 6."
+      "text": "(400) الترجمة الدقيقة \"إلهًا\" وليس آلهة."
     },
     {
       "id": 399,
-      "text": "St. Chrys.: In Matt, 78: 4."
+      "text": "(401) Edersheim: Bible History, vol 2, P. 126."
     },
     {
       "id": 400,
-      "text": "Aphraat: Dom. 6: 5 on the Monks."
+      "text": "(402) Hom 2 on Our Lord 1: 17."
     },
     {
       "id": 401,
-      "text": "St. Greg. Nyssa: On the Making of Man 20: 1."
+      "text": "(403) Ibid 1: 42."
     },
     {
       "id": 402,
-      "text": "راجع تفسير هذا القول في الأصحاح التالي (بند 2)."
+      "text": "(404) St. Chrys. In Matt, hom 57: 5."
     },
     {
       "id": 403,
-      "text": "Strom 2: 2."
+      "text": "(405) In Acts, hom 27."
     },
     {
       "id": 404,
-      "text": "Strom 5: 11."
+      "text": "(406) Ep. 22: 8."
     },
     {
       "id": 405,
-      "text": "In Joan, hom 15: 1."
+      "text": "(407) Against Jovan. 2: 15."
     },
     {
       "id": 406,
-      "text": "In Joan, hom 74: 1."
+      "text": "(408) Ibid."
     },
     {
       "id": 407,
-      "text": "Strom 5: 1."
+      "text": "(409) On John 10: 11."
     },
     {
       "id": 408,
-      "text": "سبق أن تعرضنا لموضوع رؤية الله بأكثر توسع في كتابنا \"القديس يوحنا الذهبي الفم\" طبعة 1968، الفصل الخاص بأفكاره ولاهوتياته ."
+      "text": "(410) Apis. Of Barnabas 4."
     },
     {
       "id": 409,
-      "text": "St. Ambrose: On the Holy Spirit 3: 5."
+      "text": "(411) Augustine: On the Gospel of St. John, yr 49: 22."
     },
     {
       "id": 410,
-      "text": "St. Basil: On the Holy Speirit, 62."
+      "text": "(412) On Ps 62."
     },
     {
       "id": 411,
-      "text": "Enchiridion 98."
+      "text": "(413) On Ps.74."
     },
     {
       "id": 412,
-      "text": "سأعود لشرح هذا الأمر بأكثر تفصيل في شرحنا لرسالة بولس الرسول إلى أهل رومية إن شاء الرب."
+      "text": "(414) On Ps.74."
     },
     {
       "id": 413,
-      "text": "Strom 6: 12."
+      "text": "(415) يرى القديس يوحنا الذهبي الفم أن الفرصة قد سنحت لموسى ليتخلص من هذا الشعب القاسي العنيد بأمر إلهي، لكنه كراعٍ قديس وأب محب لم يحتمل ولا قبل أن يتخلى عن أولاده الضعفاء ليبحث عن أولاد آخرين. هذا ما يليق براعي النفوس On St. Johm, hom 13: 1.."
     },
     {
       "id": 414,
-      "text": "In Exod, hom 12: 4."
+      "text": "(416) St. Augustine: Sermons on N.T. Lessons, 38: 24."
     },
     {
       "id": 415,
-      "text": "On the Resurr. Of the Flesh, 55."
+      "text": "(417) St. Clement of Rome: Ep. 1: 53."
     },
     {
       "id": 416,
-      "text": "Ibid 12: 2."
+      "text": "(418) St. Clem. Alex.: Strom 4: 19."
     },
     {
       "id": 417,
-      "text": "Ibid 12: 4."
+      "text": "(419) Chrys,: In Eph, hom 7."
     },
     {
       "id": 418,
-      "text": "In Exod hom 13: 5. Prudentius."
+      "text": "(420) Chrys.: In Rom. Hom 27."
     },
     {
       "id": 419,
-      "text": "عظة 13: 7."
+      "text": "(421) Chrys.: In 1 Cor, hom 25."
     },
     {
       "id": 420,
-      "text": "[ خروج 1: 8 ]."
+      "text": "(422) Chrys.: In 1 Cor, hom 34."
     },
     {
       "id": 421,
-      "text": "Origen: In Exodus, hom 1: 5."
+      "text": "(423) Chrys.: Conc. The Statues hom 3: 2."
     },
     {
       "id": 422,
-      "text": "Ibid 2: 1"
+      "text": "(424) St. Augustine: On Ps. 78."
     },
     {
       "id": 423,
-      "text": "Origen: Comm. In Ps. PG 12; 1084. St. Jerome, Ep. 32: 1."
+      "text": "(425) St. Ambrose: On the Holy Spirit 3: 10."
     },
     {
       "id": 424,
-      "text": "لدراسة هذه الآراء بأكثر توسع راجع:"
+      "text": "(426) St. Chry.: In Matt, hom 5: 7."
     },
     {
       "id": 425,
-      "text": "The Jerome Biblical Commentary, London 1970, p. 47."
+      "text": "(427) St. Jweome: Against Vigilantius, 6."
     },
     {
       "id": 426,
-      "text": "رعمسيس: بيت رمسيس، وهي المدينة الملكية في الدلتا في ذلك الوقت."
+      "text": "(428) St. Chrys.: In Matt, 78: 4."
     },
     {
       "id": 427,
-      "text": "هي تل المسخوطة في وادي طميلات تبعد حوالي 32 ميلًا جنوب شرقي تانيس، 11 ميلًا غرب الإسماعيلية."
+      "text": "(429) Aphraat: Dom. 6: 5 on the Monks."
     },
     {
       "id": 428,
-      "text": "The New Westminster Dictionaryog the Bible, Philadelphia 1969."
+      "text": "(430) St. Greg. Nyssa: On the Making of Man 20: 1."
     },
     {
       "id": 429,
-      "text": "J. Danielou: From Shadow to Reality, London 1960. p 153-226. The Jerome Biblical Commentary, p. 47- 8"
+      "text": "(431) راجع تفسير هذا القول في الأصحاح التالي (بند 2)."
     },
     {
       "id": 430,
-      "text": "Strom1: 29."
+      "text": "(432) Strom 2: 2."
     },
     {
       "id": 431,
-      "text": "Strom 1: 23."
+      "text": "(433) Strom 5: 11."
     },
     {
       "id": 432,
-      "text": "Strom 1: 25."
+      "text": "(434) In Joan, hom 15: 1."
     },
     {
       "id": 433,
-      "text": "Strom 1: 26."
+      "text": "(435) In Joan, hom 74: 1."
     },
     {
       "id": 434,
-      "text": "Strom 1: 28."
+      "text": "(436) Strom 5: 1."
     },
     {
       "id": 435,
-      "text": "J. Danielou: Gregoire de Nysse, la vie de Moise, Source Chret., bis, Paris 1955."
+      "text": "(437) St. Ambrose: On the Holy Spirit 3: 5."
     },
     {
       "id": 436,
-      "text": "بمشيئة الله سنتحدث عن أنصاف الحلول في الأصحاحات 7 - 10 ."
+      "text": "(438) St. Basil: On the Holy Speirit, 62."
     },
     {
       "id": 437,
-      "text": "St. John Chrysostom: in Colos. Hom 4."
+      "text": "(439) Enchiridion 98."
     },
     {
       "id": 438,
-      "text": "راجع الموعظة على الجبل للقديس أوغسطينوس ."
+      "text": "(440) سأعود لشرح هذا الأمر بأكثر تفصيل في شرحنا لرسالة بولس الرسول إلى أهل رومية إن شاء الرب."
     },
     {
       "id": 439,
-      "text": "Philo: Vita Mos. 1: 12: 65.; St. Clem. Alex., Paed 2: 8: 75."
+      "text": "(441) Strom 6: 12."
     },
     {
       "id": 440,
-      "text": "Midrash Rabbah: Exod 2: 5; Philo: Vita Moses 1: 12: 65."
+      "text": "(442) In Exod, hom 12: 4."
     },
     {
       "id": 441,
-      "text": "Ad Gnost."
+      "text": "(443) On the Resurr. Of the Flesh, 55."
     },
     {
       "id": 442,
-      "text": "Tract. Myst. 1: 30."
+      "text": "(444) Ibid 12: 2."
     },
     {
       "id": 443,
-      "text": "Ben Mos."
+      "text": "(445) Ibid 12: 4."
     },
     {
       "id": 444,
-      "text": "N.P.N.F., vol 1, p. 229 (n)."
+      "text": "(446) In Exod hom 13: 5. Prudentius."
     },
     {
       "id": 445,
-      "text": "Adu. Anthropom 26 P.G. 76: 1129 A."
+      "text": "(447) عظة 13: 7."
     },
     {
       "id": 446,
-      "text": "Vita Mos. 2: 21."
+      "text": "H. H. Rowley: From Joseph to Joshua, London 1948."
     },
     {
       "id": 447,
-      "text": "N.P.N.F., vol. 1, p. 229 (n)."
+      "text": "A. J. Malherbe, E. Ferguson: Gregory of Nyssa, the Life of Moses, N.Y. 1978. PG.44."
     },
     {
       "id": 448,
-      "text": "In Exod."
+      "text": "القمص تادرس يعقوب: آباء مدرسة الإسكندرية الأولون طبعة 1980. ص 14، 15، 48-49، 72-76، 181-184."
     },
     {
       "id": 449,
-      "text": "Vita Mos. 2: 20."
+      "text": "In Inscrip Ps 1: 7 P.G. 44: 456 C;"
     },
     {
       "id": 450,
-      "text": "In 1 cor. Hom 38."
+      "text": "Or. Cat. 8 P.G. 45: 33 C, D;"
     },
     {
       "id": 451,
-      "text": "Ep 76: 2."
+      "text": "De Virg. 12, 13 P.G. 46: 373 D, 376 B;"
     },
     {
       "id": 452,
-      "text": "المؤلف: الكنيسة بيت الله 1979، ص 96، 97."
+      "text": "De Mel. Epis. P.G. 46: 861 B;"
     },
     {
       "id": 453,
-      "text": "St. Augustine: Sermons on N. T. Lessons, Sermon 52: 7."
+      "text": "كثير من الآباء فسروا هذه العبارة على أن الله غير مدرك وأنه إذا قورنت الخليقة به تحسب كأنها غير موجودة (القديس جيروم رسالة 48: 14)."
     },
     {
       "id": 454,
-      "text": "Greg. Naz.: Second Oration on Easten, 19."
+      "text": "يفهم الآباء إصبع الله التي أوجدت السموات (مز 8: 3)، بأنه الروح القدس الذي يجعل من البشر سموات مقدسة، كما يفهمون ذراع الرب ويمينه بأنه الابن الكلمة."
     },
     {
       "id": 455,
-      "text": "St. Ambrose: of The Christian Faith 3: 10."
+      "text": "Schaff: History of the Christian Church, vol. 1, p. 445-6."
     },
     {
       "id": 456,
-      "text": "Vita Mos. 2: 22."
+      "text": "سبق أن تعرضنا لموضوع رؤية الله بأكثر توسع في كتابنا \"القديس يوحنا الذهبي الفم\" طبعة 1968، الفصل الخاص بأفكاره ولاهوتياته ."
     },
     {
       "id": 457,
-      "text": "De beat. 8 P.G. 44: 1292 B."
+      "text": "(44) Strom 1: 23 ."
     },
     {
       "id": 458,
-      "text": "تحدث القديس عن ثوبيّ الجلد في كثير من أعماله، منها:"
+      "text": "(48) Strom 1: 23 ."
     },
     {
       "id": 459,
-      "text": "St. Ambrose: Can. Virgins 1:1. In Cant. 11 P.G. 44: 1004 D, 1005 C."
+      "text": "(131) On Ps. 78."
     },
     {
       "id": 460,
-      "text": "Philo: Vita Mos. 1: 14: 75."
+      "text": "(183) Origen: Comm. John 6: 10 ."
     },
     {
       "id": 461,
-      "text": "St. Augustine: On Ps. 144."
+      "text": "(20) On the Gospel of St. John, tractate 41: 2."
     },
     {
       "id": 462,
-      "text": "St. Augustine: City of God 12: 2; On Christian Doctrine 1: 32."
+      "text": "(250) Ambrose: Duties of the Clergy, 3: 1 ."
     },
     {
       "id": 463,
-      "text": "St. Augustine: on Ps. 90."
+      "text": "(279) راجع كتاب البابا شنودة الثالث: الوصايا العشر في المفهوم المسيحي، صفحة 7-8 ."
     },
     {
       "id": 464,
-      "text": "St Augustine: On Ps. 39."
+      "text": "(288) البابا شنوده الثالث: الوصايا العشر في المفهوم المسيحي، الوصية الثالثة ."
     },
     {
       "id": 465,
-      "text": "Methidius: Disc. 8, ch 8."
+      "text": "(289) المسيح في سر الافخارستيا 1973م، صفحة 115-136 ."
     },
     {
       "id": 466,
-      "text": "Aphrahat: Demon. 17 of Christ the Son of God, ch. 5."
+      "text": "(298) البابا شنودة الثالث: الوصايا العشر في المفهوم المسيحي، الوصية السابعة ."
     },
     {
       "id": 467,
-      "text": "On Ps. 110."
-    },
-    {
-      "id": 468,
-      "text": "للقديس يوحنا الذهبي الفم حديث شيق في هذا، راجع كتابنا \"الكنيسة تحبك\"."
-    },
-    {
-      "id": 469,
-      "text": "St. Aug,: On the Gospel of St. John, tr. 12: 2."
-    },
-    {
-      "id": 470,
-      "text": "Origen: In Exod, hom 3:3."
-    },
-    {
-      "id": 471,
-      "text": "Ibid."
-    },
-    {
-      "id": 472,
-      "text": "يقول العلامة ترتليان (ضد مرقيان 4: 24) إن كان الله يأمر ألاّ نُكمّ ثورًا دارسًا فهل يترك هؤلاء محرومين من أجرة عملهم.؟!"
-    },
-    {
-      "id": 473,
-      "text": "للمؤلف: القديس كيرلس الأورشليمي."
+      "text": "(307) القمص شنودة السرياني (نيافة الأنبا يؤنس): الكنيسة المسيحية في عصر الرسل، 1971 ، صفحة 41)."
     }
   ]
 }

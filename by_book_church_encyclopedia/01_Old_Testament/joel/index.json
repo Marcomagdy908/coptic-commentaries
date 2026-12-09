@@ -1,0 +1,22 @@
+{
+  "book_id": 28,
+  "book_title": "تفسير سفر يوئيل",
+  "testament": "Old Testament",
+  "chapters_count": 3,
+  "has_intro": true,
+  "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "الجراد ونتائجه"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "التأديب والخلاص"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "معاقبة الأمم ومباركة شعب الله"
+    }
+  ],
+  "references": []
+}

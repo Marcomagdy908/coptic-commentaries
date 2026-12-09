@@ -2,16 +2,76 @@
   "book_id": 17,
   "book_title": "تفسير سفر أخبار الأيام الثاني",
   "testament": "Old Testament",
-  "chapters_count": 8,
+  "chapters_count": 36,
   "has_intro": true,
   "table_of_contents": [
+    {
+      "chapter_id": 1,
+      "topic": "الأصحاح 1"
+    },
+    {
+      "chapter_id": 2,
+      "topic": "الأصحاح 2"
+    },
+    {
+      "chapter_id": 3,
+      "topic": "الأصحاح 3"
+    },
     {
       "chapter_id": 4,
       "topic": "الأصحاح 4"
     },
     {
+      "chapter_id": 5,
+      "topic": "الأصحاح 5"
+    },
+    {
       "chapter_id": 6,
       "topic": "الأصحاح 6"
+    },
+    {
+      "chapter_id": 7,
+      "topic": "الأصحاح 7"
+    },
+    {
+      "chapter_id": 8,
+      "topic": "وَأَسْكَنَ فِيهَا بَنِي إِسْرَائِيلَ. [٢"
+    },
+    {
+      "chapter_id": 9,
+      "topic": "فَلَمَّا رَأَتْ مَلِكَةُ سَبَأ حِكْمَةَ سُلَيْمَانَ وَالْبَيْتَ الَّذِي بَنَاهُ [٣"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "الأصحاح 10"
+    },
+    {
+      "chapter_id": 11,
+      "topic": "الأصحاح 11"
+    },
+    {
+      "chapter_id": 12,
+      "topic": "الأصحاح 12"
+    },
+    {
+      "chapter_id": 13,
+      "topic": "الأصحاح 13"
+    },
+    {
+      "chapter_id": 14,
+      "topic": "الأصحاح 14"
+    },
+    {
+      "chapter_id": 15,
+      "topic": "الأصحاح 15"
+    },
+    {
+      "chapter_id": 16,
+      "topic": "الأصحاح 16"
+    },
+    {
+      "chapter_id": 17,
+      "topic": "الأصحاح 17"
     },
     {
       "chapter_id": 18,
@@ -22,12 +82,64 @@
       "topic": "الأصحاح 19"
     },
     {
+      "chapter_id": 20,
+      "topic": "الأصحاح 20"
+    },
+    {
+      "chapter_id": 21,
+      "topic": "الأصحاح 21"
+    },
+    {
+      "chapter_id": 22,
+      "topic": "الأصحاح 22"
+    },
+    {
       "chapter_id": 23,
       "topic": "الأصحاح 23"
     },
     {
+      "chapter_id": 24,
+      "topic": "الأصحاح 24"
+    },
+    {
+      "chapter_id": 25,
+      "topic": "الأصحاح 25"
+    },
+    {
+      "chapter_id": 26,
+      "topic": "الأصحاح 26"
+    },
+    {
       "chapter_id": 27,
       "topic": "الأصحاح 27"
+    },
+    {
+      "chapter_id": 28,
+      "topic": "الأصحاح 28"
+    },
+    {
+      "chapter_id": 29,
+      "topic": "الأصحاح 29"
+    },
+    {
+      "chapter_id": 30,
+      "topic": "الأصحاح 30"
+    },
+    {
+      "chapter_id": 31,
+      "topic": "الأصحاح 31"
+    },
+    {
+      "chapter_id": 32,
+      "topic": "الأصحاح 32"
+    },
+    {
+      "chapter_id": 33,
+      "topic": "الأصحاح 33"
+    },
+    {
+      "chapter_id": 34,
+      "topic": "الأصحاح 34"
     },
     {
       "chapter_id": 35,
@@ -35,17 +147,8 @@
     },
     {
       "chapter_id": 36,
-      "topic": "يهوآحاز (3 شهور، عَزَلَته مصر)"
+      "topic": "الأصحاح 36"
     }
   ],
-  "references": [
-    {
-      "id": 1,
-      "text": "Hard Sayings of the Bible, 1996 by Walter C. Kaiser Jr. ، Peter H. Davids ، F. F. Bruce ، Manfred T. Brauch ، published by InterVarsity Press."
-    },
-    {
-      "id": 2,
-      "text": "Geisler, N. L., & Howe, T. A. . When critics ask : A popular handbook on Bible difficulties . Wheaton, Ill., Victor Books."
-    }
-  ]
+  "references": []
 }

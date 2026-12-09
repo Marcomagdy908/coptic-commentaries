@@ -2,1422 +2,1470 @@
   "book_id": 6,
   "book_title": "تفسير سفر العدد",
   "testament": "Old Testament",
-  "chapters_count": 35,
+  "chapters_count": 36,
   "has_intro": true,
   "table_of_contents": [
     {
       "chapter_id": 1,
-      "topic": "إحصاء الشعب"
+      "topic": "الأصحاح 1"
     },
     {
       "chapter_id": 2,
-      "topic": "ترتيب المَحَلَّة"
+      "topic": "الأصحاح 2"
     },
     {
       "chapter_id": 3,
-      "topic": "اللاويّون فدية عن الشعب"
+      "topic": "الأصحاح 3"
     },
     {
       "chapter_id": 4,
-      "topic": "تنظيم خدمة اللاويّين"
+      "topic": "الأصحاح 4"
     },
     {
       "chapter_id": 5,
-      "topic": "تقديس المَحَلَّة"
+      "topic": "الأصحاح 5"
     },
     {
       "chapter_id": 6,
-      "topic": "نذير الرب"
+      "topic": "الأصحاح 6"
     },
     {
       "chapter_id": 7,
-      "topic": "قرابين الشعب"
+      "topic": "الأصحاح 7"
     },
     {
       "chapter_id": 8,
-      "topic": "سيامة اللاويّين"
+      "topic": "الأصحاح 8"
     },
     {
       "chapter_id": 9,
-      "topic": "القيادة الإلهيّة"
+      "topic": "الأصحاح 9"
+    },
+    {
+      "chapter_id": 10,
+      "topic": "الأصحاح 10"
     },
     {
       "chapter_id": 11,
-      "topic": "تذمر الشعب"
+      "topic": "الأصحاح 11"
     },
     {
       "chapter_id": 12,
-      "topic": "زواج موسى بالكوشيَّة"
+      "topic": "الأصحاح 12"
     },
     {
       "chapter_id": 13,
-      "topic": "التجسس على كنعان"
+      "topic": "الأصحاح 13"
     },
     {
       "chapter_id": 14,
-      "topic": "شهوة الرجوع إلى العبوديّة"
+      "topic": "الأصحاح 14"
     },
     {
       "chapter_id": 15,
-      "topic": "وصايا للتقديس"
+      "topic": "الأصحاح 15"
     },
     {
       "chapter_id": 16,
-      "topic": "اغتصاب الكهنوت"
+      "topic": "الأصحاح 16"
+    },
+    {
+      "chapter_id": 17,
+      "topic": "الأصحاح 17"
+    },
+    {
+      "chapter_id": 18,
+      "topic": "الأصحاح 18"
     },
     {
       "chapter_id": 19,
-      "topic": "فريضة البقرة الحمراء"
+      "topic": "الأصحاح 19"
     },
     {
       "chapter_id": 20,
-      "topic": "ماء مريبة"
+      "topic": "الأصحاح 20"
+    },
+    {
+      "chapter_id": 21,
+      "topic": "الأصحاح 21"
+    },
+    {
+      "chapter_id": 22,
+      "topic": "الأصحاح 22"
+    },
+    {
+      "chapter_id": 23,
+      "topic": "الأصحاح 23"
+    },
+    {
+      "chapter_id": 24,
+      "topic": "يحوي هذا الأصحاح: ١. نبوته الثالثة ١-١٤. ٢. نبوته الرابعة ١٥-١٩. ٣. نبوته الخامسة ٢٠-٢٥."
+    },
+    {
+      "chapter_id": 25,
+      "topic": "الأصحاح 25"
+    },
+    {
+      "chapter_id": 26,
+      "topic": "الأصحاح 26"
+    },
+    {
+      "chapter_id": 27,
+      "topic": "الأصحاح 27"
+    },
+    {
+      "chapter_id": 28,
+      "topic": "الأصحاح 28"
+    },
+    {
+      "chapter_id": 29,
+      "topic": "الأصحاح 29"
+    },
+    {
+      "chapter_id": 30,
+      "topic": "الأصحاح 30"
+    },
+    {
+      "chapter_id": 31,
+      "topic": "الأصحاح 31"
+    },
+    {
+      "chapter_id": 32,
+      "topic": "الأصحاح 32"
+    },
+    {
+      "chapter_id": 33,
+      "topic": "الأصحاح 33"
+    },
+    {
+      "chapter_id": 34,
+      "topic": "الأصحاح 34"
+    },
+    {
+      "chapter_id": 35,
+      "topic": "الأصحاح 35"
+    },
+    {
+      "chapter_id": 36,
+      "topic": "الأصحاح 36"
     }
   ],
   "references": [
     {
       "id": 1,
-      "text": "Origen: In Num, hom 1."
+      "text": "(1) Origen: In Num, hom 1."
     },
     {
       "id": 2,
-      "text": "Ibid."
+      "text": "(2) Ibid."
     },
     {
       "id": 3,
-      "text": "Ibid."
+      "text": "(3) Ibid."
     },
     {
       "id": 4,
-      "text": "Ibid."
+      "text": "(4) Ibid."
     },
     {
       "id": 5,
-      "text": "Origen: Comm. Matt. 11: 3."
+      "text": "(5) Origen: Comm. Matt. 11: 3."
     },
     {
       "id": 6,
-      "text": "In Num., hom 1."
+      "text": "(6) In Num., hom 1."
     },
     {
       "id": 7,
-      "text": "Ibid 1: 3."
+      "text": "(7) Ibid 1: 3."
     },
     {
       "id": 8,
-      "text": "لأن كلمة \"شِمْعون\" تعني \"مستمع\" أو \"طائع\"."
+      "text": "(8) لأن كلمة \"شِمْعون\" تعني \"مستمع\" أو \"طائع\"."
     },
     {
       "id": 9,
-      "text": "Ibid."
+      "text": "(9) Ibid."
     },
     {
       "id": 10,
-      "text": "Ibid 2: 1."
+      "text": "(10) Ibid 2: 1."
     },
     {
       "id": 11,
-      "text": "راجع تفسيرنا للصدرية في كتابنا \" سفر الخروج\"، 1980، أصحاح 39 ."
+      "text": "(11) راجع تفسيرنا للصدرية في كتابنا \" سفر الخروج\"، 1980، أصحاح 39 ."
     },
     {
       "id": 12,
-      "text": "راجع تفسير المركبة الناريّة في كتابنا: سفر حزقيال، 1981، أصحاح 1 ."
+      "text": "(12) راجع تفسير المركبة الناريّة في كتابنا: سفر حزقيال، 1981، أصحاح 1 ."
     },
     {
       "id": 13,
-      "text": "Ibid 2: 2."
+      "text": "(13) Ibid 2: 2."
     },
     {
       "id": 14,
-      "text": "Ibid 2: 2."
+      "text": "(14) Ibid 2: 2."
     },
     {
       "id": 15,
-      "text": "Ibid 2: 2."
+      "text": "(15) Ibid 2: 2."
     },
     {
       "id": 16,
-      "text": "Ibid, hom 3."
+      "text": "(16) Ibid, hom 3."
     },
     {
       "id": 17,
-      "text": "Ibid 3: 1."
+      "text": "(17) Ibid 3: 1."
     },
     {
       "id": 18,
-      "text": "راجع تفسيرنا لسفر الخروج، أصحاح 13 ."
+      "text": "(18) راجع تفسيرنا لسفر الخروج، أصحاح 13 ."
     },
     {
       "id": 19,
-      "text": "In Num, hom 3."
+      "text": "(19) In Num, hom 3."
     },
     {
       "id": 20,
-      "text": "Ibid."
+      "text": "(20) Ibid."
     },
     {
       "id": 21,
-      "text": "راجع للمؤلف: سفر الخروج، 1981 ."
+      "text": "(21) راجع للمؤلف: سفر الخروج، 1981 ."
     },
     {
       "id": 22,
-      "text": "In Num., hom 4."
+      "text": "(22) In Num., hom 4."
     },
     {
       "id": 23,
-      "text": "In Num., hom 5."
+      "text": "(24) للمؤلف: الحب الرعوي، 1965، ص 770."
     },
     {
       "id": 24,
-      "text": "للمؤلف: الحب الرعوي، 1965، ص 770."
+      "text": "(25) المرجع السابق، ص 775."
     },
     {
       "id": 25,
-      "text": "المرجع السابق، ص 775."
+      "text": "(26) In Num., hom 5."
     },
     {
       "id": 26,
-      "text": "In Num., hom 5."
+      "text": "(27) للمؤلف: الموعظة على الجبل للقديِّس أغسطينوس، طبعة 1981 ، ص 162."
     },
     {
       "id": 27,
-      "text": "للمؤلف: الموعظة على الجبل للقديِّس أغسطينوس، طبعة 1981 ، ص 162."
+      "text": "(28) للمؤلف: مناظرات يوحنا كاسيان 9: 34 ."
     },
     {
       "id": 28,
-      "text": "للمؤلف: مناظرات يوحنا كاسيان 9: 34 ."
+      "text": "(29) In Num., hom 4."
     },
     {
       "id": 29,
-      "text": "In Num., hom 4."
+      "text": "(30) Ibid 5."
     },
     {
       "id": 30,
-      "text": "Ibid 5."
+      "text": "(31) عظة واردة في الساعة الحادية عشر من يوم الاثنين من البصخة المقدسة"
     },
     {
       "id": 31,
-      "text": "عظة واردة في الساعة الحادية عشر من يوم الاثنين من البصخة المقدسة"
+      "text": "(32) Fr. Methodius: Banquet of The Ten Virgins, 5: 4."
     },
     {
       "id": 32,
-      "text": "Fr. Methodius: Banquet of The Ten Virgins, 5: 4."
+      "text": "(33) كنيسة مارجرجس بسبورتنج: دراسات في الكتاب المقدس: 3 سفر اللاويّين، تفسير أصحاحات 1-7 (أرجو في الرب أن أُعيد شرحها بتوسع)."
     },
     {
       "id": 33,
-      "text": "كنيسة مارجرجس بسبورتنج: دراسات في الكتاب المقدس: 3 سفر اللاويّين، تفسير أصحاحات 1-7 (أرجو في الرب أن أُعيد شرحها بتوسع)."
+      "text": "(34) راجع للمؤلف: سفر الخروج، 1981 ."
     },
     {
       "id": 34,
-      "text": "راجع للمؤلف: سفر الخروج، 1981 ."
+      "text": "(35) On Ps., hom 25"
     },
     {
       "id": 35,
-      "text": "On Ps., hom 25"
+      "text": "(36) Festal Letters 1: 2."
     },
     {
       "id": 36,
-      "text": "Festal Letters 1: 2."
+      "text": "(37) On Belief in the Resurr. 2: 111."
     },
     {
       "id": 37,
-      "text": "On Belief in the Resurr. 2: 111."
+      "text": "(38) للمؤلف: الكنيسة بيت الله، 1969، ص 415-418."
     },
     {
       "id": 38,
-      "text": "للمؤلف: الكنيسة بيت الله، 1969، ص 415-418."
+      "text": "(39) Conc. Statues 6: 8."
     },
     {
       "id": 39,
-      "text": "Conc. Statues 6: 8."
+      "text": "(40) Against Joirnuanus 2: 15."
     },
     {
       "id": 40,
-      "text": "Against Joirnuanus 2: 15."
+      "text": "(41) St.Jerome: Epistle 58: 1."
     },
     {
       "id": 41,
-      "text": "St.Jerome: Epistle 58: 1."
+      "text": "(42) Origen: In Num., hom 6: 2."
     },
     {
       "id": 42,
-      "text": "Origen: In Num., hom 6: 2."
+      "text": "(43) St. Augustin: On The Trinity 5: 15."
     },
     {
       "id": 43,
-      "text": "St. Augustin: On The Trinity 5: 15."
+      "text": "(44) In Num., hom 6: 3."
     },
     {
       "id": 44,
-      "text": "In Num., hom 6: 3."
+      "text": "(45) راجع القديس فيلوكسينوس: لا تطفئوا الروح (ترجمة وتعليق د. جورج بباوي، يونيو 1981)."
     },
     {
       "id": 45,
-      "text": "راجع القديس فيلوكسينوس: لا تطفئوا الروح (ترجمة وتعليق د. جورج بباوي، يونيو 1981)."
+      "text": "(46) راجع للمؤلف: الروح القدس بين الميلاد الجديد والتجديد المستمر، 1981 ."
     },
     {
       "id": 46,
-      "text": "راجع للمؤلف: الروح القدس بين الميلاد الجديد والتجديد المستمر، 1981 ."
+      "text": "(47) Cat. Lact 16: 26."
     },
     {
       "id": 47,
-      "text": "Cat. Lact 16: 26."
+      "text": "(48) Ibid 16: 25."
     },
     {
       "id": 48,
-      "text": "Ibid 16: 25."
+      "text": "(49) St. Jerome: Epistle 128: 2."
     },
     {
       "id": 49,
-      "text": "St. Jerome : Epistle 128: 2."
+      "text": "(50) In Num., hom 6: 1."
     },
     {
       "id": 50,
-      "text": "In Num., hom 6: 1."
+      "text": "(51) St. Greg. Nys.: Life of Moses 2: 260."
     },
     {
       "id": 51,
-      "text": "St. Greg. Nys.: Life of Moses 2: 260."
+      "text": "(52) Ibid 2: 256."
     },
     {
       "id": 52,
-      "text": "Ibid 2: 256."
+      "text": "(53) Ibid 2: 258."
     },
     {
       "id": 53,
-      "text": "Ibid 2: 258."
+      "text": "(54) للمؤلف: سفر الخروج، 1981 ، ص 113، 114."
     },
     {
       "id": 54,
-      "text": "للمؤلف: سفر الخروج، 1981 ، ص 113، 114."
+      "text": "(55) Ibid 2: 259, 260."
     },
     {
       "id": 55,
-      "text": "Ibid 2: 259, 260."
+      "text": "(56) Ibid 2: 261."
     },
     {
       "id": 56,
-      "text": "Ibid 2: 261."
+      "text": "(57) Ibid 2: 263."
     },
     {
       "id": 57,
-      "text": "Ibid 2: 263."
+      "text": "(58) Ad Magn. 12."
     },
     {
       "id": 58,
-      "text": "Ad Magn. 12."
-    },
-    {
-      "id": 17,
-      "text": ": 5."
-    },
-    {
-      "id": 18,
-      "text": "In Matt., hom 78: 4."
-    },
-    {
-      "id": 19,
-      "text": "Hexamrron hom 1: 1."
-    },
-    {
-      "id": 20,
-      "text": "Against Praxeas 14."
-    },
-    {
-      "id": 21,
-      "text": "Epis. 150."
-    },
-    {
-      "id": 22,
-      "text": "In. Num., hom 7."
-    },
-    {
-      "id": 23,
-      "text": "Ep. 22: 1."
-    },
-    {
-      "id": 24,
-      "text": "In Num, hom 6."
-    },
-    {
-      "id": 25,
-      "text": "Comm. On Cant. 2: 1."
-    },
-    {
-      "id": 26,
-      "text": "In Num, hom 7: 1."
-    },
-    {
-      "id": 27,
-      "text": "Ibid 7: 2."
-    },
-    {
-      "id": 28,
-      "text": "Fragm. 32."
-    },
-    {
-      "id": 29,
-      "text": "Origen: In Num, hom. 6. St. Ambrose: Ep. 63: 57."
-    },
-    {
-      "id": 30,
-      "text": "Ibid 7: 3."
-    },
-    {
-      "id": 31,
-      "text": "Conc. Statues 20: 10."
-    },
-    {
-      "id": 32,
-      "text": "Epis. 77."
-    },
-    {
-      "id": 33,
-      "text": "In Matt. hom.. 5: 7."
-    },
-    {
-      "id": 34,
-      "text": "St. Greg. Nyssa: Life of Moses 2: 265."
-    },
-    {
-      "id": 35,
-      "text": "On Ps., hom 10."
-    },
-    {
-      "id": 36,
-      "text": "Answer to the Jews 9."
-    },
-    {
-      "id": 37,
-      "text": "Reply to Faustus 16: 9."
-    },
-    {
-      "id": 38,
-      "text": "In Num., hom 6."
-    },
-    {
-      "id": 39,
-      "text": "للمؤلف: الحب الرعوي، ص 671."
-    },
-    {
-      "id": 40,
-      "text": "Mckenzie: Dict. Of Bible, p. 953."
-    },
-    {
-      "id": 41,
-      "text": "New Westminister Dict. Of Bible, p. 1024."
-    },
-    {
-      "id": 42,
-      "text": "New Westminister Dict. Of Bible, p. 375."
-    },
-    {
-      "id": 43,
-      "text": "Hastings , p. 375."
-    },
-    {
-      "id": 44,
-      "text": "Life of Moses 2: 267-268."
-    },
-    {
-      "id": 45,
-      "text": "Apol. 32, Dial 54."
-    },
-    {
-      "id": 46,
-      "text": "Adv. Hear. 4: 20: 2."
-    },
-    {
-      "id": 47,
-      "text": "De Chr. et Antichr 2: 11."
-    },
-    {
-      "id": 48,
-      "text": "Paed. 2: 2: 9."
-    },
-    {
-      "id": 49,
-      "text": "Comm. Jer. 8: 51."
-    },
-    {
-      "id": 50,
-      "text": "On Ps. 7."
-    },
-    {
-      "id": 51,
-      "text": "Of The Christian Faith 4: 12 ."
-    },
-    {
-      "id": 52,
-      "text": "Ad. Ephes., hom 23."
-    },
-    {
-      "id": 53,
-      "text": "Life of Moses 2: 266."
-    },
-    {
-      "id": 54,
-      "text": "In Num., hom 7."
-    },
-    {
-      "id": 55,
-      "text": "سبق أن ترجمت هذا المقال تحت عنوان \"من يقدر أن يؤذيك؟\"."
-    },
-    {
-      "id": 56,
-      "text": "Duties of the clergy 3: 8 ."
-    },
-    {
-      "id": 57,
-      "text": "Ibid 3: 8 ."
-    },
-    {
-      "id": 58,
-      "text": "In Num., hom 8: 1."
+      "text": "(60) In Matt., hom 78: 4."
     },
     {
       "id": 59,
-      "text": "Ibid."
+      "text": "(61) Hexamrron hom 1: 1."
     },
     {
       "id": 60,
-      "text": "Epis. 130: 9."
+      "text": "(62) Against Praxeas 14."
     },
     {
       "id": 61,
-      "text": "In Num., hom. 8."
+      "text": "(63) Epis. 150."
     },
     {
       "id": 62,
-      "text": "Ibid."
+      "text": "(64) In. Num., hom 7."
     },
     {
       "id": 63,
-      "text": "In Acts 18."
+      "text": "(65) Ep. 22: 1."
     },
     {
       "id": 64,
-      "text": "In Matt. 39: 3."
+      "text": "(66) In Num, hom 6."
     },
     {
       "id": 65,
-      "text": "Life of Moses 2: 280."
+      "text": "(67) Comm. On Cant. 2: 1."
     },
     {
       "id": 66,
-      "text": "Ibid 2: 281."
+      "text": "(68) In Num, hom 7: 1."
     },
     {
       "id": 67,
-      "text": "Ibid 2: 283."
+      "text": "(69) Ibid 7: 2."
     },
     {
       "id": 68,
-      "text": "Epis 1: 4: 11, 12."
+      "text": "(70) Fragm. 32."
     },
     {
       "id": 69,
-      "text": "Epis 1: 51, 3, 4."
+      "text": "(71) Origen: In Num, hom. 6. St. Ambrose: Ep. 63: 57."
     },
     {
       "id": 70,
-      "text": "Adv. Haer. 4: 16: 2."
+      "text": "(72) Ibid 7: 3."
     },
     {
       "id": 71,
-      "text": "Ep. 75: 8."
+      "text": "(73) Conc. Statues 20: 10."
     },
     {
       "id": 72,
-      "text": "Ibid."
+      "text": "(74) Epis. 77."
     },
     {
       "id": 73,
-      "text": "Treat. of Cyprian 7: 11."
+      "text": "(75) In Matt. hom.. 5: 7."
     },
     {
       "id": 74,
-      "text": "Epis. 67: 3."
+      "text": "(76) St. Greg. Nyssa: Life of Moses 2: 265."
     },
     {
       "id": 75,
-      "text": "On Ps. 47."
+      "text": "(77) On Ps., hom 10."
     },
     {
       "id": 76,
-      "text": "On Ps., hom 16."
+      "text": "(78) Answer to the Jews 9."
     },
     {
       "id": 77,
-      "text": "Origen: In Num., hom 9: 1."
+      "text": "(79) Reply to Faustus 16: 9."
     },
     {
       "id": 78,
-      "text": "In Num., hom 9: 2."
+      "text": "(80) In Num., hom 6."
     },
     {
       "id": 79,
-      "text": "Duties of the clergy 2: 4 ."
+      "text": "(81) للمؤلف: الحب الرعوي، ص 671."
     },
     {
       "id": 80,
-      "text": "لدراسة البخور والتبخير، راجع كتابنا: الكنيسة بيت الله، 1979، ص 373-380."
+      "text": "(82) Mckenzie: Dict. Of Bible, p. 953."
     },
     {
       "id": 81,
-      "text": "In Acts, hom 54."
+      "text": "(83) New Westminister Dict. Of Bible, p. 1024."
     },
     {
       "id": 82,
-      "text": "Epist. 63: 48."
+      "text": "(84) New Westminister Dict. Of Bible, p. 375."
     },
     {
       "id": 83,
-      "text": "القداس الباسيلي القبطي."
+      "text": "(85) Hastings, p. 375."
     },
     {
       "id": 84,
-      "text": "In Num., hom 9: 7."
+      "text": "(86) Life of Moses 2: 267-268."
     },
     {
       "id": 85,
-      "text": "Life of Moses 2: 284."
+      "text": "(87) Apol. 32, Dial 54."
     },
     {
       "id": 86,
-      "text": "Epis. 41: 3."
+      "text": "(88) Adv. Hear. 4: 20: 2."
     },
     {
       "id": 87,
-      "text": "Life of Moses 2: 285."
+      "text": "(89) De Chr. et Antichr 2: 11."
     },
     {
       "id": 88,
-      "text": "للتوسع في هذا الأمر راجع كتابنا: آباء مدرسة الإسكندرية، أوريجينوس (الكتاب المقدس)، طبعة 1979."
+      "text": "(90) Paed. 2: 2: 9."
     },
     {
       "id": 89,
-      "text": "Conc. Virgins 1: 1."
+      "text": "(91) Comm. Jer. 8: 51."
     },
     {
       "id": 90,
-      "text": "In Num., hom 9: 7."
+      "text": "(92) On Ps. 7."
     },
     {
       "id": 91,
-      "text": "In Num., hom 10."
+      "text": "(93) Of The Christian Faith 4: 12 (168)."
     },
     {
       "id": 92,
-      "text": "Origin: In Num., hom 10."
+      "text": "(94) Ad. Ephes., hom 23."
     },
     {
       "id": 93,
-      "text": "Ibid."
+      "text": "(95) Life of Moses 2: 266."
     },
     {
       "id": 94,
-      "text": "Ibid."
+      "text": "(96) In Num., hom 7."
     },
     {
       "id": 95,
-      "text": "Ibid."
+      "text": "(97) سبق أن ترجمت هذا المقال تحت عنوان \"من يقدر أن يؤذيك؟\"."
     },
     {
       "id": 96,
-      "text": "Epis. 52: 5."
+      "text": "(98) Duties of the clergy 3: 8 (54)."
     },
     {
       "id": 97,
-      "text": "In 1 cor., hom 38: 3."
+      "text": "(99) Ibid 3: 8 (56)."
     },
     {
       "id": 98,
-      "text": "راجع للمؤلف: المسيح في سرّ الإفخارستيا ، 1973، ص 43-63."
+      "text": "(100) In Num., hom 8: 1."
     },
     {
       "id": 99,
-      "text": "On the good of marriage 23."
+      "text": "(101) Ibid."
     },
     {
       "id": 100,
-      "text": "للمؤلف: الحب الإلهي، ص 1032."
+      "text": "(102) راجع تفسير سفر الخروج، 1981 ."
     },
     {
       "id": 101,
-      "text": "Dial. With Trypho 44."
+      "text": "(103) Epis. 130: 9."
     },
     {
       "id": 102,
-      "text": "Whitaker: Documents of Baptismal Liturgy, 1970, p. 36, 38."
+      "text": "(104) In Num., hom. 8."
     },
     {
       "id": 103,
-      "text": "De Ressurr. Carn. 8."
+      "text": "(105) Ibid."
     },
     {
       "id": 104,
-      "text": "Epist 75 (oxford ed. 69): 12."
+      "text": "(106) In Acts 18."
     },
     {
       "id": 105,
-      "text": "Tret.: De Baptismo 9; St. Hippolyt."
+      "text": "(107) In Matt. 39: 3."
     },
     {
       "id": 106,
-      "text": "See: J. Crehan: Early Christian Baptism and Creet,"
+      "text": "(108) Life of Moses 2: 280."
     },
     {
       "id": 107,
-      "text": "London 1945, p. 172 f."
+      "text": "(109) Ibid 2: 281."
     },
     {
       "id": 108,
-      "text": "Life of Moses 2: 269, 270."
+      "text": "(110) Ibid 2: 283."
     },
     {
       "id": 109,
-      "text": "Of The Christian Faith 2: 2 ."
+      "text": "(111) Epis 1: 4: 11, 12."
     },
     {
       "id": 110,
-      "text": "In Ioan, tr. 28: 9."
+      "text": "(112) Epis 1: 51, 3, 4."
     },
     {
       "id": 111,
-      "text": "On ps., 106."
+      "text": "(113) Adv. Haer. 4: 16: 2."
     },
     {
       "id": 112,
-      "text": "On Priesthood 4: 1."
+      "text": "(114) Ep. 75: 8."
     },
     {
       "id": 113,
-      "text": "راجع للمؤلف: حزقيال، أصحاح 25 ."
+      "text": "(115) Ibid."
     },
     {
       "id": 114,
-      "text": "On Spiritual Perfection, 73."
+      "text": "(116) Treat. of Cyprian 7: 11."
     },
     {
       "id": 115,
-      "text": "Epist. 67: 4."
+      "text": "(117) Epis. 67: 3."
     },
     {
       "id": 116,
-      "text": "On ps., 74."
+      "text": "(118) On Ps. 47."
     },
     {
       "id": 117,
-      "text": "On Ioan, tr. 12: 11."
+      "text": "(119) On Ps., hom 16."
     },
     {
       "id": 118,
-      "text": "Ad. Smyrneans 2."
+      "text": "(120) Origen: In Num., hom 9: 1."
     },
     {
       "id": 119,
-      "text": "رسالة برناباس 12: 5-7 (ترجمة المطران إلياس معوض)."
+      "text": "(121) In Num., hom 9: 2."
     },
     {
       "id": 120,
-      "text": "Life of Moses 2: 272, 277."
+      "text": "(122) Duties of the clergy 2: 4 (11)."
     },
     {
       "id": 121,
-      "text": "St. Augustine : On Forigiueness of sins and Baptism 1: 61."
+      "text": "(123) لدراسة البخور والتبخير، راجع كتابنا: الكنيسة بيت الله، 1979، ص 373-380."
     },
     {
       "id": 122,
-      "text": "In Num., hom 12."
+      "text": "(124) In Acts, hom 54."
     },
     {
       "id": 123,
-      "text": "الترجمة السبعينية ."
+      "text": "(125) Epist. 63: 48."
     },
     {
       "id": 124,
-      "text": "In Num., hom 12."
+      "text": "(126) القداس الباسيلي القبطي."
     },
     {
       "id": 125,
-      "text": "(أمثال 5: 15-16) ( الترجمة السبعينية )."
+      "text": "(127) In Num., hom 9: 7."
     },
     {
       "id": 126,
-      "text": "In Num., hom 12."
+      "text": "(128) Life of Moses 2: 284."
     },
     {
       "id": 127,
-      "text": "Ibid."
+      "text": "(129) Epis. 41: 3."
     },
     {
       "id": 128,
-      "text": "On Ps. 98."
+      "text": "(130) Life of Moses 2: 285."
     },
     {
       "id": 129,
-      "text": "On Ps., hom 25."
+      "text": "(131) للتوسع في هذا الأمر راجع كتابنا: آباء مدرسة الإسكندرية، أوريجينوس (الكتاب المقدس)، طبعة 1979."
     },
     {
       "id": 130,
-      "text": "In Num., hom 12."
+      "text": "(132) Conc. Virgins 1: 1."
     },
     {
       "id": 131,
-      "text": "Ibid."
+      "text": "(133) In Num., hom 9: 7."
     },
     {
       "id": 132,
-      "text": "Ibid."
+      "text": "(134) In Num., hom 10."
     },
     {
       "id": 133,
-      "text": "الترجمة السبعينية ."
+      "text": "(135) Origin: In Num., hom 10."
     },
     {
       "id": 134,
-      "text": "In Num., hom 12."
+      "text": "(136) Ibid."
     },
     {
       "id": 135,
-      "text": "Ibid."
+      "text": "(137) Ibid."
     },
     {
       "id": 136,
-      "text": "Ibid."
+      "text": "(138) Ibid."
     },
     {
       "id": 137,
-      "text": "Ibid."
+      "text": "(139) Epis. 52: 5."
     },
     {
       "id": 138,
-      "text": "Ibid."
+      "text": "(141) In 1 cor., hom 38: 3."
     },
     {
       "id": 139,
-      "text": "Ibid."
+      "text": "(142) راجع للمؤلف: المسيح في سرّ الإفخارستيا ، 1973، ص 43-63."
     },
     {
       "id": 140,
-      "text": "Ibid."
+      "text": "(143) On the good of marriage 23."
     },
     {
       "id": 141,
-      "text": "Ibid."
+      "text": "(144) للمؤلف: الحب الإلهي، ص 1032."
     },
     {
       "id": 142,
-      "text": "Ibid."
+      "text": "(145) Dial. With Trypho 44."
     },
     {
       "id": 143,
-      "text": "Ibid."
+      "text": "(146) Whitaker: Documents of Baptismal Liturgy, 1970, p. 36, 38."
     },
     {
       "id": 144,
-      "text": "راجع تفسير الأصحاح السابق ."
+      "text": "(147) De Ressurr. Carn. 8."
     },
     {
       "id": 145,
-      "text": "Panegyric on S. Caesarius, Or. 6: 8."
+      "text": "(148) Epist 75 (oxford ed. 69): 12."
     },
     {
       "id": 146,
-      "text": "Life of Moses 2: 287-289."
+      "text": "(149) Tret.: De Baptismo 9; St. Hippolyt."
     },
     {
       "id": 147,
-      "text": "New Westminister Dict. of Bible, p. 442."
+      "text": "(150) Life of Moses 2: 269, 270."
     },
     {
       "id": 148,
-      "text": "Joseph. Antiq 13: 15; 15: 8, 5."
+      "text": "(151) Of The Christian Faith 2: 2 (22)."
     },
     {
       "id": 149,
-      "text": "In Num., hom 13."
+      "text": "(152) In Ioan, tr. 28: 9."
     },
     {
       "id": 150,
-      "text": "In Num., hom 13."
+      "text": "(153) On ps., 106."
     },
     {
       "id": 151,
-      "text": "Ibid."
+      "text": "(154) On Priesthood 4: 1."
     },
     {
       "id": 152,
-      "text": "Ibid."
+      "text": "(155) راجع للمؤلف: حزقيال، أصحاح 25 ."
     },
     {
       "id": 153,
-      "text": "Ibid."
+      "text": "(156) On Spiritual Perfection, 73."
     },
     {
       "id": 154,
-      "text": "Life of Moses 2: 292, 294-6."
+      "text": "(157) Epist. 67: 4."
     },
     {
       "id": 155,
-      "text": "In Num., hom 13."
+      "text": "(158) On ps., 74."
     },
     {
       "id": 156,
-      "text": "Ibid."
+      "text": "(159) On Ioan, tr. 12: 11."
     },
     {
       "id": 157,
-      "text": "Ibid."
+      "text": "(160) Ad. Smyrneans 2."
     },
     {
       "id": 158,
-      "text": "Origin: In Num., hom 13."
+      "text": "(161) رسالة برناباس 12: 5-7 (ترجمة المطران إلياس معوض)."
     },
     {
       "id": 159,
-      "text": "Ibid."
+      "text": "(162) Life of Moses 2: 272, 277."
     },
     {
       "id": 160,
-      "text": "Ibid."
+      "text": "(163) St. Augustine: On Forigiueness of sins and Baptism 1: 61."
     },
     {
       "id": 161,
-      "text": "Ibid."
+      "text": "(164) In Num., hom 12."
     },
     {
       "id": 162,
-      "text": "On The Holy Trinity."
+      "text": "(165) الترجمة السبعينية ."
     },
     {
       "id": 163,
-      "text": "Epist. 41: 24."
+      "text": "(166) In Num., hom 12."
     },
     {
       "id": 164,
-      "text": "Epist. 139: 6."
+      "text": "(167) (أمثال 5: 15-16) ( الترجمة السبعينية )."
     },
     {
       "id": 165,
-      "text": "In Num., hom 14."
+      "text": "(168) In Num., hom 12."
     },
     {
       "id": 166,
-      "text": "Ibid."
+      "text": "(169) Ibid."
     },
     {
       "id": 167,
-      "text": "Ibid."
+      "text": "(170) On Ps. 98."
     },
     {
       "id": 168,
-      "text": "Life of Moses 2: 293."
+      "text": "(171) On Ps., hom 25."
     },
     {
       "id": 169,
-      "text": "In Num., hom 13, 14."
+      "text": "(172) In Num., hom 12."
     },
     {
       "id": 170,
-      "text": "In Num., hom 15."
+      "text": "(173) Ibid."
     },
     {
       "id": 171,
-      "text": "Ibid."
+      "text": "(174) Ibid."
     },
     {
       "id": 172,
-      "text": "Ibid."
+      "text": "(175) الترجمة السبعينية ."
     },
     {
       "id": 173,
-      "text": "Ibid."
+      "text": "(176) In Num., hom 12."
     },
     {
       "id": 174,
-      "text": "Ibid."
+      "text": "(177) Ibid."
     },
     {
       "id": 175,
-      "text": "Ibid."
+      "text": "(178) Ibid."
     },
     {
       "id": 176,
-      "text": "Ibid."
+      "text": "(179) Ibid."
     },
     {
       "id": 177,
-      "text": "Dial. With Heraclides, 171."
+      "text": "(180) Ibid."
     },
     {
       "id": 178,
-      "text": "On Belief in the Resurr. 2: 43."
+      "text": "(181) Ibid."
     },
     {
       "id": 179,
-      "text": "Fragments no. 45."
+      "text": "(182) Ibid."
     },
     {
       "id": 180,
-      "text": "In Num., hom 16."
+      "text": "(183) Ibid."
     },
     {
       "id": 181,
-      "text": "In Num., hom 17."
+      "text": "(184) Ibid."
     },
     {
       "id": 182,
-      "text": "In Num., hom 17."
+      "text": "(185) Ibid."
     },
     {
       "id": 183,
-      "text": "Ibid."
+      "text": "(186) راجع تفسير الأصحاح السابق ."
     },
     {
       "id": 184,
-      "text": "Ibid."
+      "text": "(187) Panegyric on S. Caesarius, Or. 6: 8."
     },
     {
       "id": 185,
-      "text": "Ibid."
+      "text": "(188) Life of Moses 2: 287-289."
     },
     {
       "id": 186,
-      "text": "Ibid."
+      "text": "(189) New Westminister Dict. of Bible, p. 442."
     },
     {
       "id": 187,
-      "text": "Ibid."
+      "text": "(190) Joseph. Antiq 13: 15; 15: 8, 5."
     },
     {
       "id": 188,
-      "text": "Ibid."
+      "text": "(191) In Num., hom 13."
     },
     {
       "id": 189,
-      "text": "In Num., hom 18."
+      "text": "(192) In Num., hom 13."
     },
     {
       "id": 190,
-      "text": "Ibid."
+      "text": "(193) Ibid."
     },
     {
       "id": 191,
-      "text": "Ibid."
+      "text": "(194) Ibid."
     },
     {
       "id": 192,
-      "text": "In Num., hom 19."
+      "text": "(195) Ibid."
     },
     {
       "id": 193,
-      "text": "Ibid."
+      "text": "(196) Life of Moses 2: 292, 294-6."
     },
     {
       "id": 194,
-      "text": "Ibid."
+      "text": "(197) In Num., hom 13."
     },
     {
       "id": 195,
-      "text": "Ibid."
+      "text": "(198) Ibid."
     },
     {
       "id": 196,
-      "text": "كلمة \"فغور\" تعني \"فجور\" أو قبائح."
+      "text": "(199) Ibid."
     },
     {
       "id": 197,
-      "text": "Origen: In Num., hom. 20."
+      "text": "(200) Origin: In Num., hom 13."
     },
     {
       "id": 198,
-      "text": "Ibid."
+      "text": "(201) Ibid."
     },
     {
       "id": 199,
-      "text": "Life of Moses 2: 297. 8."
+      "text": "(202) Ibid."
     },
     {
       "id": 200,
-      "text": "Ibid 2: 301. 4."
+      "text": "(203) Ibid."
     },
     {
       "id": 201,
-      "text": "In Num., hom. 20."
+      "text": "(204) On The Holy Trinity."
     },
     {
       "id": 202,
-      "text": "راجع نظرة العلامة أوريجينوس إلى الفلسفة في كتابنا: آباء مدرسة الإسكندرية."
+      "text": "(205) Epist. 41: 24."
     },
     {
       "id": 203,
-      "text": "In Num., hom. 20."
+      "text": "(206) Epist. 139: 6."
     },
     {
       "id": 204,
-      "text": "Ibid."
+      "text": "(207) In Num., hom 14."
     },
     {
       "id": 205,
-      "text": "Ibid."
+      "text": "(208) Ibid."
     },
     {
       "id": 206,
-      "text": "In Ioan, 7."
+      "text": "(209) Ibid."
     },
     {
       "id": 207,
-      "text": "On Ps. 106."
+      "text": "(210) Life of Moses 2: 293."
     },
     {
       "id": 208,
-      "text": "Origen: In Num., hom. 20."
+      "text": "(211) In Num., hom 13, 14."
     },
     {
       "id": 209,
-      "text": "On Marriage 32."
+      "text": "(212) In Num., hom 15."
     },
     {
       "id": 210,
-      "text": "Epis. 147: 9."
+      "text": "(213) Ibid."
     },
     {
       "id": 211,
-      "text": "Baptism of Christ."
+      "text": "(214) Ibid."
     },
     {
       "id": 212,
-      "text": "للمؤلف: سفر الخروج، 1981 ."
+      "text": "(215) Ibid."
     },
     {
       "id": 213,
-      "text": "In Num., hom. 21."
+      "text": "(216) Ibid."
     },
     {
       "id": 214,
-      "text": "Ibid."
+      "text": "(217) Ibid."
     },
     {
       "id": 215,
-      "text": "Ibid."
+      "text": "(218) Ibid."
     },
     {
       "id": 216,
-      "text": "In Num., hom. 22."
+      "text": "(219) Dial. With Heraclides, 171."
     },
     {
       "id": 217,
-      "text": "Ibid."
+      "text": "(220) On Belief in the Resurr. 2: 43."
     },
     {
       "id": 218,
-      "text": "Ibid."
+      "text": "(221) Fragments no. 45."
     },
     {
       "id": 219,
-      "text": "Euseb. Vita Constant. 4: 61; Tertullian: De Coron, 3 PL 2: 79."
+      "text": "(222) In Num., hom 16."
     },
     {
       "id": 220,
-      "text": "Origen: In Jos., hom. 24: 1 PG 22: 940."
+      "text": "(223) In Num., hom 17."
     },
     {
       "id": 221,
-      "text": "De Laps. 16."
+      "text": "(224) In Num., hom 17."
     },
     {
       "id": 222,
-      "text": "Paedag 3: 11."
+      "text": "(225) Ibid."
     },
     {
       "id": 223,
-      "text": "J. G. Duies: A Dict. Of Liturgy and Worship, p 189."
+      "text": "(226) Ibid."
     },
     {
       "id": 224,
-      "text": "Festal Letters 5: 4."
+      "text": "(227) Ibid."
     },
     {
       "id": 225,
-      "text": "Origen: In Num., hom. 23."
+      "text": "(228) Ibid."
     },
     {
       "id": 226,
-      "text": "In Num., hom. 23."
+      "text": "(229) Ibid."
     },
     {
       "id": 227,
-      "text": "راجع للمؤلف: سفر الخروج، الأصحاح 31 ."
+      "text": "(230) Ibid."
     },
     {
       "id": 228,
-      "text": "In Num., hom. 23."
+      "text": "(231) In Num., hom 18."
     },
     {
       "id": 229,
-      "text": "Ibid."
+      "text": "(232) Ibid."
     },
     {
       "id": 230,
-      "text": "Paschal Epis. 1."
+      "text": "(233) Ibid."
     },
     {
       "id": 231,
-      "text": "On Ps. 40: 14."
+      "text": "(234) In Num., hom 19."
     },
     {
       "id": 232,
-      "text": "To those who had not attended the assembly, 4."
+      "text": "(235) Ibid."
     },
     {
       "id": 233,
-      "text": "Joseph. Antiq."
+      "text": "(236) Ibid."
     },
     {
       "id": 234,
-      "text": "On the Gospel of St. John, tr 28: 9."
+      "text": "(237) Ibid."
     },
     {
       "id": 235,
-      "text": "In Num., hom. 24."
+      "text": "(238) كلمة \"فغور\" تعني \"فجور\" أو قبائح."
     },
     {
       "id": 236,
-      "text": "Ibid."
+      "text": "(239) Origen: In Num., hom. 20."
     },
     {
       "id": 237,
-      "text": "In Num., hom. 25."
+      "text": "(240) Ibid."
     },
     {
       "id": 238,
-      "text": "Ibid."
+      "text": "(241) Life of Moses 2: 297. 8."
     },
     {
       "id": 239,
-      "text": "Ibid."
+      "text": "(242) Ibid 2: 301. 4."
     },
     {
       "id": 240,
-      "text": "Ibid."
+      "text": "(243) In Num., hom. 20."
     },
     {
       "id": 241,
-      "text": "New Westminister Dict. Of Bible, p 797."
+      "text": "(244) راجع نظرة العلامة أوريجينوس إلى الفلسفة في كتابنا: آباء مدرسة الإسكندرية."
     },
     {
       "id": 242,
-      "text": "Sermons on N. T. Lessons 14: 4."
+      "text": "(245) In Num., hom. 20."
     },
     {
       "id": 243,
-      "text": "J. Hastings: Dict. Of Bible, p 1059."
+      "text": "(246) Ibid."
     },
     {
       "id": 244,
-      "text": "تفسير الأصحاح الرابع ."
+      "text": "(247) Ibid."
     },
     {
       "id": 245,
-      "text": "New Westminister Dict. of Bible, p 331."
+      "text": "(248) In Ioan, 7."
     },
     {
       "id": 246,
-      "text": "Mckenzie: Dict. of Bible, p 310."
+      "text": "(249) On Ps. 106."
     },
     {
       "id": 247,
-      "text": "New Westmininster, p 76."
+      "text": "(250) Origen: In Num., hom. 20."
     },
     {
       "id": 248,
-      "text": "Mckenzie: p 67."
+      "text": "(251) On Marriage 32."
     },
     {
       "id": 249,
-      "text": "Hastings , p 100."
+      "text": "(252) Epis. 147: 9."
     },
     {
       "id": 250,
-      "text": "J. Jastings, p 692."
+      "text": "(253) Baptism of Christ."
     },
     {
       "id": 251,
-      "text": "In Num., hom. 26."
+      "text": "(254) للمؤلف: سفر الخروج، 1981 ."
     },
     {
       "id": 252,
-      "text": "In Num., hom. 26."
+      "text": "(255) In Num., hom. 21."
     },
     {
       "id": 253,
-      "text": "للمؤلف: سفر الخروج، 1981 ، ص 81."
+      "text": "(256) Ibid."
     },
     {
       "id": 254,
-      "text": "أوريحينوس: تفسير العدد، عظة 27."
+      "text": "(257) Ibid."
     },
     {
       "id": 255,
-      "text": "المرجع السابق."
+      "text": "(258) In Num., hom. 22."
     },
     {
       "id": 256,
-      "text": "Hastings , p 942."
+      "text": "(259) Ibid."
     },
     {
       "id": 257,
-      "text": "In Exod, hom. 5: 2."
+      "text": "(260) Ibid."
     },
     {
       "id": 258,
-      "text": "In Num., hom. 27."
+      "text": "(261) Euseb. Vita Constant. 4: 61; Tertullian: De Coron, 3 PL 2: 79."
     },
     {
       "id": 259,
-      "text": "للمؤلف: سفر الخروج، 1981 ، ص 86، 87."
+      "text": "(262) Origen: In Jos., hom. 24: 1 PG 22: 940."
     },
     {
       "id": 260,
-      "text": "In Num., hom. 27."
+      "text": "(263) De Laps. 16."
     },
     {
       "id": 261,
-      "text": "للمؤلف: سفر الخروج، الأصحاح 13 ."
+      "text": "(264) Paedag 3: 11."
     },
     {
       "id": 262,
-      "text": "New Westminster Dict., p 751."
+      "text": "(265) J. G. Duies: A Dict. Of Liturgy and Worship, p 189."
     },
     {
       "id": 263,
-      "text": "اسم عبراني يعني \"بعل شمال\"، غالبًا كان مزارًا للإلهة \"بعلة الشمال\". أما موقعها فبالقرب من خليج السويس على الشاطئ الغربي من السويس."
+      "text": "(266) Festal Letters 5: 4."
     },
     {
       "id": 264,
-      "text": "للمؤلف: سفر الخروج ، ص 88-89."
+      "text": "(267) Origen: In Num., hom. 23."
     },
     {
       "id": 265,
-      "text": "New Westminster, p 586."
+      "text": "(268) In Num., hom. 23."
     },
     {
       "id": 266,
-      "text": "للمؤلف: سفر الخروج ، ص 99."
+      "text": "(269) راجع للمؤلف: سفر الخروج، الأصحاح 31 ."
     },
     {
       "id": 267,
-      "text": "المرجع السابق ، ص 100."
+      "text": "(270) In Num., hom. 23."
     },
     {
       "id": 268,
-      "text": "مقال افتتاحي 7."
+      "text": "(271) Ibid."
     },
     {
       "id": 269,
-      "text": "De Oratione. Ench. Patr. 208-314."
+      "text": "(272) Paschal Epis. 1."
     },
     {
       "id": 270,
-      "text": "In Num., hom. 27."
+      "text": "(273) On Ps. 40: 14."
     },
     {
       "id": 271,
-      "text": "New Westminster Dict., p 231."
+      "text": "(274) To those who had not attended the assembly, 4."
     },
     {
       "id": 272,
-      "text": "New Westminster Dict., p 798."
+      "text": "(275) Joseph. Antiq."
     },
     {
       "id": 273,
-      "text": "Ibid, p 799."
+      "text": "(276) On the Gospel of St. John, tr 28: 9."
     },
     {
       "id": 274,
-      "text": "Ibid, p 886-7."
+      "text": "(277) In Num., hom. 24."
     },
     {
       "id": 275,
-      "text": "In Num., hom. 27."
+      "text": "(278) Ibid."
     },
     {
       "id": 276,
-      "text": "New Westminster Dict., p 806."
+      "text": "(279) In Num., hom. 25."
     },
     {
       "id": 277,
-      "text": "In Num., hom. 27."
+      "text": "(280) Ibid."
     },
     {
       "id": 278,
-      "text": "New Westminster , p 534."
+      "text": "(281) Ibid."
     },
     {
       "id": 279,
-      "text": "Origen: In Num., hom. 27."
+      "text": "(282) Ibid."
     },
     {
       "id": 280,
-      "text": "Hastings , p 364."
+      "text": "(283) New Westminister Dict. Of Bible, p 797."
     },
     {
       "id": 281,
-      "text": "New Westminster Dict., p 581."
+      "text": "(284) Sermons on N. T. Lessons 14: 4."
     },
     {
       "id": 282,
-      "text": "In Num., hom. 27."
+      "text": "(285) J. Hastings: Dict. Of Bible, p 1059."
     },
     {
       "id": 283,
-      "text": "New Westminster Dict., p 289, 290."
+      "text": "(286) تفسير الأصحاح الرابع ."
     },
     {
       "id": 284,
-      "text": "Ibid, p 1024-5."
+      "text": "(287) New Westminister Dict. of Bible, p 331."
     },
     {
       "id": 285,
-      "text": "In Num., hom. 27."
+      "text": "(288) Mckenzie: Dict. of Bible, p 310."
     },
     {
       "id": 286,
-      "text": "Antiq. 4: 4, 7."
+      "text": "(289) New Westmininster, p 76."
     },
     {
       "id": 287,
-      "text": "In Num., hom. 22."
+      "text": "(290) Mckenzie: p 67."
     },
     {
       "id": 288,
-      "text": "Ibid."
+      "text": "(291) Hastings, p 100."
     },
     {
       "id": 289,
-      "text": "Ibid."
+      "text": "(292) J. Jastings, p 692."
     },
     {
       "id": 290,
-      "text": "Euseb. Vita Constant. 4: 61; Tertullian: De Coron, 3 PL 2: 79."
+      "text": "(293) In Num., hom. 26."
     },
     {
       "id": 291,
-      "text": "Origen: In Jos., hom. 24: 1 PG 22: 940."
+      "text": "(294) In Num., hom. 26."
     },
     {
       "id": 292,
-      "text": "De Laps. 16."
+      "text": "(295) للمؤلف: سفر الخروج، 1981 ، ص 81."
     },
     {
       "id": 293,
-      "text": "Paedag 3: 11."
+      "text": "(296) أوريحينوس: تفسير العدد، عظة 27."
     },
     {
       "id": 294,
-      "text": "J. G. Duies: A Dict. Of Liturgy and Worship, p 189."
+      "text": "(297) المرجع السابق."
+    },
+    {
+      "id": 295,
+      "text": "(298) Hastings, p 942."
+    },
+    {
+      "id": 296,
+      "text": "(299) In Exod, hom. 5: 2."
+    },
+    {
+      "id": 297,
+      "text": "(300) In Num., hom. 27."
+    },
+    {
+      "id": 298,
+      "text": "(301) للمؤلف: سفر الخروج، 1981 ، ص 86، 87."
+    },
+    {
+      "id": 299,
+      "text": "(302) In Num., hom. 27."
+    },
+    {
+      "id": 300,
+      "text": "(303) للمؤلف: سفر الخروج، الأصحاح 13 ."
+    },
+    {
+      "id": 301,
+      "text": "(304) New Westminster Dict., p 751."
+    },
+    {
+      "id": 302,
+      "text": "(305) اسم عبراني يعني \"بعل شمال\"، غالبًا كان مزارًا للإلهة \"بعلة الشمال\". أما موقعها فبالقرب من خليج السويس على الشاطئ الغربي من السويس."
+    },
+    {
+      "id": 303,
+      "text": "(306) للمؤلف: سفر الخروج ، ص 88-89."
+    },
+    {
+      "id": 304,
+      "text": "(307) New Westminster, p 586."
+    },
+    {
+      "id": 305,
+      "text": "(308) للمؤلف: سفر الخروج ، ص 99."
+    },
+    {
+      "id": 306,
+      "text": "(309) المرجع السابق ، ص 100."
+    },
+    {
+      "id": 307,
+      "text": "(310) مقال افتتاحي 7."
+    },
+    {
+      "id": 308,
+      "text": "(311) De Oratione. Ench. Patr. 208-314."
+    },
+    {
+      "id": 309,
+      "text": "(312) In Num., hom. 27."
+    },
+    {
+      "id": 310,
+      "text": "(313) New Westminster Dict., p 231."
+    },
+    {
+      "id": 311,
+      "text": "(314) New Westminster Dict., p 798."
+    },
+    {
+      "id": 312,
+      "text": "(315) Ibid, p 799."
+    },
+    {
+      "id": 313,
+      "text": "(316) Ibid, p 886-7."
+    },
+    {
+      "id": 314,
+      "text": "(317) In Num., hom. 27."
+    },
+    {
+      "id": 315,
+      "text": "(318) New Westminster Dict., p 806."
+    },
+    {
+      "id": 316,
+      "text": "(319) In Num., hom. 27."
+    },
+    {
+      "id": 317,
+      "text": "(320) New Westminster, p 534."
+    },
+    {
+      "id": 318,
+      "text": "(321) Origen: In Num., hom. 27."
+    },
+    {
+      "id": 319,
+      "text": "(322) Hastings, p 364."
+    },
+    {
+      "id": 320,
+      "text": "(323) New Westminster Dict., p 581."
+    },
+    {
+      "id": 321,
+      "text": "(324) In Num., hom. 27."
+    },
+    {
+      "id": 322,
+      "text": "(325) New Westminster Dict., p 289, 290."
+    },
+    {
+      "id": 323,
+      "text": "(326) Ibid, p 1024-5."
+    },
+    {
+      "id": 324,
+      "text": "(327) In Num., hom. 27."
+    },
+    {
+      "id": 325,
+      "text": "(328) Antiq. 4: 4, 7."
+    },
+    {
+      "id": 326,
+      "text": "See: J. Crehan: Early Christian Baptism and Creet,"
+    },
+    {
+      "id": 327,
+      "text": "London 1945, p. 172 f."
+    },
+    {
+      "id": 328,
+      "text": "(23) In Num., hom 5."
+    },
+    {
+      "id": 329,
+      "text": "(26) In Num., hom 5. (27) للمؤلف: الموعظة على الجبل للقديِّس أغسطينوس، طبعة 1981 ، ص 162."
     }
   ]
 }

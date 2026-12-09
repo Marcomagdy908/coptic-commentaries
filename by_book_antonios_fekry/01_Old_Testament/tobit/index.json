@@ -1,65 +1,66 @@
 {
   "book_id": 10,
-  "book_title": "تفسير سفر طوبيت",
+  "book_title": "تفسير سفر طوبيا",
   "testament": "Old Testament",
   "chapters_count": 14,
   "has_intro": true,
   "table_of_contents": [
     {
       "chapter_id": 1,
-      "topic": "طوبيت 1"
+      "topic": "الأصحاح 1"
     },
     {
       "chapter_id": 2,
-      "topic": "طوبيت 2"
+      "topic": "الأصحاح 2"
     },
     {
       "chapter_id": 3,
-      "topic": "طوبيت 3"
+      "topic": "الأصحاح 3"
     },
     {
       "chapter_id": 4,
-      "topic": "طوبيت 4"
+      "topic": "الأصحاح 4"
     },
     {
       "chapter_id": 5,
-      "topic": "طوبيت 5"
+      "topic": "الأصحاح 5"
     },
     {
       "chapter_id": 6,
-      "topic": "طوبيت 6"
+      "topic": "الآيات (١٠-١٣) الملاك يخبر طوبيا بأن رعوئيل له قرابة مع عائلة طوبيا."
     },
     {
       "chapter_id": 7,
-      "topic": "طوبيت 7"
+      "topic": "الأصحاح 7"
     },
     {
       "chapter_id": 8,
-      "topic": "طوبيت 8"
+      "topic": "الآيات (١٧-١٩) لاحظ أن الكل يصلي في هذا السفر."
     },
     {
       "chapter_id": 9,
-      "topic": "طوبيت 9"
+      "topic": "الأصحاح 9"
     },
     {
       "chapter_id": 10,
-      "topic": "طوبيت 10"
+      "topic": "الأصحاح 10"
     },
     {
       "chapter_id": 11,
-      "topic": "طوبيت 11"
+      "topic": "الأصحاح 11"
     },
     {
       "chapter_id": 12,
-      "topic": "طوبيت 12"
+      "topic": "الأصحاح 12"
     },
     {
       "chapter_id": 13,
-      "topic": "طوبيت 13"
+      "topic": "الأصحاح 13"
     },
     {
       "chapter_id": 14,
-      "topic": "طوبيت بعد أن استعاد بصره"
+      "topic": "الأصحاح 14"
     }
-  ]
+  ],
+  "references": []
 }
